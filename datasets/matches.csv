@@ -1,0 +1,989 @@
+id,season,city,date,team1,team2,toss_winner,toss_decision,result,dl_applied,winner,win_by_runs,win_by_wickets,player_of_match,venue,umpire1,umpire2
+1,2008,Chennai,2008-03-25,Chennai Super Kings,Mumbai Indians,Mumbai Indians,bat,runs,0,Mumbai Indians,21,0,Rohit Sharma,MA Chidambaram Stadium,Umpire A,Umpire B
+2,2008,Chennai,2008-03-26,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat,wickets,0,Delhi Capitals,0,2,Mitchell Marsh,MA Chidambaram Stadium,Umpire A,Umpire B
+3,2008,Mumbai,2008-03-27,Mumbai Indians,Delhi Capitals,Delhi Capitals,bat,runs,0,Delhi Capitals,9,0,Shikhar Dhawan,Wankhede Stadium,Umpire A,Umpire B
+4,2008,Mumbai,2008-03-28,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,runs,0,Mumbai Indians,23,0,Ishan Kishan,Wankhede Stadium,Umpire A,Umpire B
+5,2008,Hyderabad,2008-03-29,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,bat,wickets,0,Sunrisers Hyderabad,0,6,Nicholas Pooran,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+6,2008,Delhi,2008-03-30,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,bat,runs,1,Rajasthan Royals,9,0,Devdutt Padikkal,Arun Jaitley Stadium,Umpire A,Umpire B
+7,2008,Chennai,2008-03-31,Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,runs,0,Delhi Capitals,55,0,Rishabh Pant,MA Chidambaram Stadium,Umpire A,Umpire B
+8,2008,Kolkata,2008-04-01,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,wickets,0,Rajasthan Royals,0,2,Devdutt Padikkal,Eden Gardens,Umpire A,Umpire B
+9,2008,Hyderabad,2008-04-02,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat,wickets,0,Sunrisers Hyderabad,0,5,David Warner,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+10,2008,Bangalore,2008-04-03,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,21,0,Glenn Maxwell,M.Chinnaswamy Stadium,Umpire A,Umpire B
+11,2008,Kolkata,2008-04-04,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,42,0,Eoin Morgan,Eden Gardens,Umpire A,Umpire B
+12,2008,Jaipur,2008-04-05,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,field,runs,0,Royal Challengers Bangalore,41,0,Faf du Plessis,Sawai Mansingh Stadium,Umpire A,Umpire B
+13,2008,Jaipur,2008-04-06,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,wickets,0,Rajasthan Royals,0,3,Shimron Hetmyer,Sawai Mansingh Stadium,Umpire A,Umpire B
+14,2008,Delhi,2008-04-07,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,wickets,0,Sunrisers Hyderabad,0,6,Kane Williamson,Arun Jaitley Stadium,Umpire A,Umpire B
+15,2008,Mohali,2008-04-08,Punjab Kings,Mumbai Indians,Punjab Kings,bat,runs,0,Punjab Kings,2,0,Nicholas Pooran,Punjab Cricket Association Stadium,Umpire A,Umpire B
+16,2008,Chennai,2008-04-09,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,wickets,0,Kolkata Knight Riders,0,9,Shubman Gill,MA Chidambaram Stadium,Umpire A,Umpire B
+17,2008,Chennai,2008-04-10,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,runs,0,Chennai Super Kings,31,0,Ambati Rayudu,MA Chidambaram Stadium,Umpire A,Umpire B
+18,2008,Bangalore,2008-04-11,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,51,0,Shubman Gill,M.Chinnaswamy Stadium,Umpire A,Umpire B
+19,2008,Delhi,2008-04-12,Delhi Capitals,Rajasthan Royals,Delhi Capitals,bat,runs,0,Delhi Capitals,56,0,David Warner,Arun Jaitley Stadium,Umpire A,Umpire B
+20,2008,Mumbai,2008-04-13,Mumbai Indians,Delhi Capitals,Delhi Capitals,bat,wickets,0,Mumbai Indians,0,2,Suryakumar Yadav,Wankhede Stadium,Umpire A,Umpire B
+21,2008,Kolkata,2008-04-14,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,19,0,Shubman Gill,Eden Gardens,Umpire A,Umpire B
+22,2008,Bangalore,2008-04-15,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,bat,runs,0,Chennai Super Kings,12,0,Faf du Plessis,M.Chinnaswamy Stadium,Umpire A,Umpire B
+23,2008,Jaipur,2008-04-16,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,field,wickets,1,Rajasthan Royals,0,7,Yashasvi Jaiswal,Sawai Mansingh Stadium,Umpire A,Umpire B
+24,2008,Mohali,2008-04-17,Punjab Kings,Delhi Capitals,Punjab Kings,bat,wickets,0,Delhi Capitals,0,4,Rishabh Pant,Punjab Cricket Association Stadium,Umpire A,Umpire B
+25,2008,Kolkata,2008-04-18,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,53,0,Shubman Gill,Eden Gardens,Umpire A,Umpire B
+26,2008,Kolkata,2008-04-19,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,bat,runs,0,Mumbai Indians,23,0,Suryakumar Yadav,Eden Gardens,Umpire A,Umpire B
+27,2008,Mohali,2008-04-20,Punjab Kings,Chennai Super Kings,Punjab Kings,field,wickets,0,Punjab Kings,0,4,Nicholas Pooran,Punjab Cricket Association Stadium,Umpire A,Umpire B
+28,2008,Kolkata,2008-04-21,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,runs,0,Kolkata Knight Riders,8,0,Andre Russell,Eden Gardens,Umpire A,Umpire B
+29,2008,Mumbai,2008-04-22,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,bat,wickets,0,Sunrisers Hyderabad,0,7,David Warner,Wankhede Stadium,Umpire A,Umpire B
+30,2008,Kolkata,2008-04-23,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,bat,wickets,0,Kolkata Knight Riders,0,7,Andre Russell,Eden Gardens,Umpire A,Umpire B
+31,2008,Kolkata,2008-04-24,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,runs,0,Rajasthan Royals,3,0,Shimron Hetmyer,Eden Gardens,Umpire A,Umpire B
+32,2008,Mumbai,2008-04-25,Mumbai Indians,Punjab Kings,Mumbai Indians,field,runs,0,Punjab Kings,12,0,Mayank Agarwal,Wankhede Stadium,Umpire A,Umpire B
+33,2008,Jaipur,2008-04-26,Rajasthan Royals,Mumbai Indians,Mumbai Indians,bat,wickets,0,Rajasthan Royals,0,7,Devdutt Padikkal,Sawai Mansingh Stadium,Umpire A,Umpire B
+34,2008,Delhi,2008-04-27,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,bat,wickets,0,Delhi Capitals,0,4,Rishabh Pant,Arun Jaitley Stadium,Umpire A,Umpire B
+35,2008,Mumbai,2008-04-28,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,bat,runs,0,Mumbai Indians,30,0,Kieron Pollard,Wankhede Stadium,Umpire A,Umpire B
+36,2008,Bangalore,2008-04-29,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,bat,wickets,0,Mumbai Indians,0,2,Ishan Kishan,M.Chinnaswamy Stadium,Umpire A,Umpire B
+37,2008,Jaipur,2008-04-30,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,wickets,0,Mumbai Indians,0,2,Kieron Pollard,Sawai Mansingh Stadium,Umpire A,Umpire B
+38,2008,Hyderabad,2008-05-01,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,wickets,0,Sunrisers Hyderabad,0,5,Manish Pandey,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+39,2008,Mohali,2008-05-02,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,field,runs,0,Royal Challengers Bangalore,16,0,Dinesh Karthik,Punjab Cricket Association Stadium,Umpire A,Umpire B
+40,2008,Chennai,2008-05-03,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,runs,0,Mumbai Indians,53,0,Suryakumar Yadav,MA Chidambaram Stadium,Umpire A,Umpire B
+41,2008,Chennai,2008-05-04,Chennai Super Kings,Punjab Kings,Punjab Kings,bat,wickets,0,Chennai Super Kings,0,8,Devon Conway,MA Chidambaram Stadium,Umpire A,Umpire B
+42,2008,Mumbai,2008-05-05,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,49,0,Kane Williamson,Wankhede Stadium,Umpire A,Umpire B
+43,2008,Delhi,2008-05-06,Delhi Capitals,Mumbai Indians,Delhi Capitals,field,runs,0,Mumbai Indians,3,0,Ishan Kishan,Arun Jaitley Stadium,Umpire A,Umpire B
+44,2008,Hyderabad,2008-05-07,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,runs,0,Sunrisers Hyderabad,19,0,David Warner,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+45,2008,Chennai,2008-05-08,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,wickets,0,Chennai Super Kings,0,1,Ruturaj Gaikwad,MA Chidambaram Stadium,Umpire A,Umpire B
+46,2008,Delhi,2008-05-09,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,wickets,0,Chennai Super Kings,0,9,MS Dhoni,Arun Jaitley Stadium,Umpire A,Umpire B
+47,2008,Bangalore,2008-05-10,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,bat,runs,0,Delhi Capitals,1,0,Rishabh Pant,M.Chinnaswamy Stadium,Umpire A,Umpire B
+48,2008,Delhi,2008-05-11,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,33,0,Virat Kohli,Arun Jaitley Stadium,Umpire A,Umpire B
+49,2008,Hyderabad,2008-05-12,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,runs,0,Rajasthan Royals,8,0,Jos Buttler,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+50,2008,Bangalore,2008-05-13,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,bat,runs,0,Rajasthan Royals,14,0,Yashasvi Jaiswal,M.Chinnaswamy Stadium,Umpire A,Umpire B
+51,2008,Jaipur,2008-05-14,Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,wickets,0,Rajasthan Royals,0,3,Sanju Samson,Sawai Mansingh Stadium,Umpire A,Umpire B
+52,2008,Jaipur,2008-05-15,Rajasthan Royals,Punjab Kings,Punjab Kings,bat,runs,0,Punjab Kings,19,0,Nicholas Pooran,Sawai Mansingh Stadium,Umpire A,Umpire B
+53,2008,Hyderabad,2008-05-16,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,bat,wickets,0,Royal Challengers Bangalore,0,4,Glenn Maxwell,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+54,2008,Chennai,2008-05-17,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,runs,0,Chennai Super Kings,42,0,Faf du Plessis,MA Chidambaram Stadium,Umpire A,Umpire B
+55,2008,Hyderabad,2008-05-18,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,bat,runs,0,Mumbai Indians,15,0,Suryakumar Yadav,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+56,2008,Mumbai,2008-05-19,Mumbai Indians,Punjab Kings,Punjab Kings,field,wickets,0,Punjab Kings,0,6,Liam Livingstone,Wankhede Stadium,Umpire A,Umpire B
+57,2008,Chennai,2008-05-20,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,wickets,0,Chennai Super Kings,0,1,MS Dhoni,MA Chidambaram Stadium,Umpire A,Umpire B
+58,2008,Kolkata,2008-05-21,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,field,wickets,0,Kolkata Knight Riders,0,6,Shubman Gill,Eden Gardens,Umpire A,Umpire B
+59,2008,Delhi,2008-05-22,Delhi Capitals,Punjab Kings,Punjab Kings,field,runs,0,Delhi Capitals,33,0,Shikhar Dhawan,Arun Jaitley Stadium,Umpire A,Umpire B
+60,2008,Bangalore,2008-05-23,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,bat,runs,0,Chennai Super Kings,14,0,Devon Conway,M.Chinnaswamy Stadium,Umpire A,Umpire B
+61,2009,Jaipur,2009-03-25,Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,runs,0,Rajasthan Royals,44,0,Shimron Hetmyer,Sawai Mansingh Stadium,Umpire A,Umpire B
+62,2009,Hyderabad,2009-03-26,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,67,0,Venkatesh Iyer,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+63,2009,Chennai,2009-03-27,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,wickets,0,Chennai Super Kings,0,4,Ruturaj Gaikwad,MA Chidambaram Stadium,Umpire A,Umpire B
+64,2009,Kolkata,2009-03-28,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,runs,1,Kolkata Knight Riders,1,0,Dinesh Karthik,Eden Gardens,Umpire A,Umpire B
+65,2009,Chennai,2009-03-29,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,runs,0,Kolkata Knight Riders,21,0,Venkatesh Iyer,MA Chidambaram Stadium,Umpire A,Umpire B
+66,2009,Bangalore,2009-03-30,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,bat,wickets,0,Sunrisers Hyderabad,0,7,Nicholas Pooran,M.Chinnaswamy Stadium,Umpire A,Umpire B
+67,2009,Mohali,2009-03-31,Punjab Kings,Mumbai Indians,Punjab Kings,bat,wickets,0,Mumbai Indians,0,8,Hardik Pandya,Punjab Cricket Association Stadium,Umpire A,Umpire B
+68,2009,Hyderabad,2009-04-01,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,wickets,0,Rajasthan Royals,0,3,Devdutt Padikkal,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+69,2009,Mohali,2009-04-02,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,4,Virat Kohli,Punjab Cricket Association Stadium,Umpire A,Umpire B
+70,2009,Delhi,2009-04-03,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,runs,0,Delhi Capitals,52,0,Rishabh Pant,Arun Jaitley Stadium,Umpire A,Umpire B
+71,2009,Bangalore,2009-04-04,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,bat,wickets,0,Royal Challengers Bangalore,0,4,Faf du Plessis,M.Chinnaswamy Stadium,Umpire A,Umpire B
+72,2009,Hyderabad,2009-04-05,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,bat,wickets,0,Sunrisers Hyderabad,0,4,Jonny Bairstow,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+73,2009,Mumbai,2009-04-06,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,wickets,0,Rajasthan Royals,0,1,Yashasvi Jaiswal,Wankhede Stadium,Umpire A,Umpire B
+74,2009,Jaipur,2009-04-07,Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,runs,0,Punjab Kings,13,0,Nicholas Pooran,Sawai Mansingh Stadium,Umpire A,Umpire B
+75,2009,Mohali,2009-04-08,Punjab Kings,Mumbai Indians,Mumbai Indians,field,runs,0,Punjab Kings,12,0,Nicholas Pooran,Punjab Cricket Association Stadium,Umpire A,Umpire B
+76,2009,Bangalore,2009-04-09,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,field,runs,0,Delhi Capitals,6,0,Rishabh Pant,M.Chinnaswamy Stadium,Umpire A,Umpire B
+77,2009,Chennai,2009-04-10,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,wickets,0,Chennai Super Kings,0,3,Ambati Rayudu,MA Chidambaram Stadium,Umpire A,Umpire B
+78,2009,Hyderabad,2009-04-11,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,runs,0,Sunrisers Hyderabad,29,0,Jonny Bairstow,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+79,2009,Delhi,2009-04-12,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,bat,runs,0,Rajasthan Royals,35,0,Shimron Hetmyer,Arun Jaitley Stadium,Umpire A,Umpire B
+80,2009,Mumbai,2009-04-13,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,bat,wickets,0,Royal Challengers Bangalore,0,1,AB de Villiers,Wankhede Stadium,Umpire A,Umpire B
+81,2009,Mumbai,2009-04-14,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,wickets,0,Delhi Capitals,0,8,Mitchell Marsh,Wankhede Stadium,Umpire A,Umpire B
+82,2009,Kolkata,2009-04-15,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,runs,0,Kolkata Knight Riders,50,0,Dinesh Karthik,Eden Gardens,Umpire A,Umpire B
+83,2009,Chennai,2009-04-16,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat,runs,0,Rajasthan Royals,18,0,Yashasvi Jaiswal,MA Chidambaram Stadium,Umpire A,Umpire B
+84,2009,Jaipur,2009-04-17,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,wickets,0,Kolkata Knight Riders,0,4,Eoin Morgan,Sawai Mansingh Stadium,Umpire A,Umpire B
+85,2009,Chennai,2009-04-18,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,field,runs,0,Rajasthan Royals,20,0,Yashasvi Jaiswal,MA Chidambaram Stadium,Umpire A,Umpire B
+86,2009,Chennai,2009-04-19,Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,runs,0,Delhi Capitals,8,0,Axar Patel,MA Chidambaram Stadium,Umpire A,Umpire B
+87,2009,Chennai,2009-04-20,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,wickets,0,Chennai Super Kings,0,7,Faf du Plessis,MA Chidambaram Stadium,Umpire A,Umpire B
+88,2009,Delhi,2009-04-21,Delhi Capitals,Punjab Kings,Punjab Kings,field,wickets,0,Punjab Kings,0,7,Liam Livingstone,Arun Jaitley Stadium,Umpire A,Umpire B
+89,2009,Delhi,2009-04-22,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,field,wickets,0,Delhi Capitals,0,8,Axar Patel,Arun Jaitley Stadium,Umpire A,Umpire B
+90,2009,Jaipur,2009-04-23,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,3,Glenn Maxwell,Sawai Mansingh Stadium,Umpire A,Umpire B
+91,2009,Delhi,2009-04-24,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,39,0,AB de Villiers,Arun Jaitley Stadium,Umpire A,Umpire B
+92,2009,Chennai,2009-04-25,Chennai Super Kings,Punjab Kings,Punjab Kings,field,wickets,0,Punjab Kings,0,9,Nicholas Pooran,MA Chidambaram Stadium,Umpire A,Umpire B
+93,2009,Mohali,2009-04-26,Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,wickets,0,Punjab Kings,0,4,Mayank Agarwal,Punjab Cricket Association Stadium,Umpire A,Umpire B
+94,2009,Delhi,2009-04-27,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,runs,0,Delhi Capitals,19,0,Shikhar Dhawan,Arun Jaitley Stadium,Umpire A,Umpire B
+95,2009,Jaipur,2009-04-28,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,runs,0,Rajasthan Royals,25,0,Yashasvi Jaiswal,Sawai Mansingh Stadium,Umpire A,Umpire B
+96,2009,Delhi,2009-04-29,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,bat,wickets,0,Royal Challengers Bangalore,0,6,Dinesh Karthik,Arun Jaitley Stadium,Umpire A,Umpire B
+97,2009,Bangalore,2009-04-30,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,runs,0,Royal Challengers Bangalore,40,0,Dinesh Karthik,M.Chinnaswamy Stadium,Umpire A,Umpire B
+98,2009,Delhi,2009-05-01,Delhi Capitals,Mumbai Indians,Mumbai Indians,bat,runs,0,Mumbai Indians,3,0,Suryakumar Yadav,Arun Jaitley Stadium,Umpire A,Umpire B
+99,2009,Mumbai,2009-05-02,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,wickets,1,Mumbai Indians,0,1,Kieron Pollard,Wankhede Stadium,Umpire A,Umpire B
+100,2009,Delhi,2009-05-03,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,35,0,Nicholas Pooran,Arun Jaitley Stadium,Umpire A,Umpire B
+101,2009,Delhi,2009-05-04,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,runs,0,Delhi Capitals,3,0,Rishabh Pant,Arun Jaitley Stadium,Umpire A,Umpire B
+102,2009,Delhi,2009-05-05,Delhi Capitals,Rajasthan Royals,Delhi Capitals,bat,runs,0,Delhi Capitals,6,0,Rishabh Pant,Arun Jaitley Stadium,Umpire A,Umpire B
+103,2009,Mumbai,2009-05-06,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat,runs,1,Chennai Super Kings,1,0,MS Dhoni,Wankhede Stadium,Umpire A,Umpire B
+104,2009,Jaipur,2009-05-07,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,runs,0,Delhi Capitals,7,0,Axar Patel,Sawai Mansingh Stadium,Umpire A,Umpire B
+105,2009,Delhi,2009-05-08,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,wickets,0,Rajasthan Royals,0,1,Sanju Samson,Arun Jaitley Stadium,Umpire A,Umpire B
+106,2009,Kolkata,2009-05-09,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,wickets,0,Kolkata Knight Riders,0,3,Dinesh Karthik,Eden Gardens,Umpire A,Umpire B
+107,2009,Chennai,2009-05-10,Chennai Super Kings,Punjab Kings,Punjab Kings,field,runs,0,Chennai Super Kings,13,0,Ambati Rayudu,MA Chidambaram Stadium,Umpire A,Umpire B
+108,2009,Delhi,2009-05-11,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,wickets,0,Mumbai Indians,0,8,Ishan Kishan,Arun Jaitley Stadium,Umpire A,Umpire B
+109,2009,Delhi,2009-05-12,Delhi Capitals,Rajasthan Royals,Delhi Capitals,field,wickets,0,Delhi Capitals,0,2,David Warner,Arun Jaitley Stadium,Umpire A,Umpire B
+110,2009,Delhi,2009-05-13,Delhi Capitals,Rajasthan Royals,Delhi Capitals,bat,wickets,0,Rajasthan Royals,0,3,Shimron Hetmyer,Arun Jaitley Stadium,Umpire A,Umpire B
+111,2009,Delhi,2009-05-14,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,runs,0,Delhi Capitals,96,0,Shikhar Dhawan,Arun Jaitley Stadium,Umpire A,Umpire B
+112,2009,Mohali,2009-05-15,Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,runs,0,Kolkata Knight Riders,57,0,Dinesh Karthik,Punjab Cricket Association Stadium,Umpire A,Umpire B
+113,2009,Delhi,2009-05-16,Delhi Capitals,Mumbai Indians,Delhi Capitals,bat,wickets,0,Mumbai Indians,0,5,Ishan Kishan,Arun Jaitley Stadium,Umpire A,Umpire B
+114,2009,Mohali,2009-05-17,Punjab Kings,Delhi Capitals,Delhi Capitals,field,runs,0,Punjab Kings,33,0,Liam Livingstone,Punjab Cricket Association Stadium,Umpire A,Umpire B
+115,2009,Jaipur,2009-05-18,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,wickets,0,Rajasthan Royals,0,6,Yashasvi Jaiswal,Sawai Mansingh Stadium,Umpire A,Umpire B
+116,2009,Chennai,2009-05-19,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,wickets,0,Rajasthan Royals,0,8,Devdutt Padikkal,MA Chidambaram Stadium,Umpire A,Umpire B
+117,2009,Mumbai,2009-05-20,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,runs,0,Mumbai Indians,23,0,Hardik Pandya,Wankhede Stadium,Umpire A,Umpire B
+118,2009,Mumbai,2009-05-21,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,runs,0,Mumbai Indians,37,0,Kieron Pollard,Wankhede Stadium,Umpire A,Umpire B
+119,2009,Hyderabad,2009-05-22,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,bat,wickets,0,Sunrisers Hyderabad,0,4,Kane Williamson,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+120,2009,Delhi,2009-05-23,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,bat,wickets,1,Delhi Capitals,0,1,Mitchell Marsh,Arun Jaitley Stadium,Umpire A,Umpire B
+121,2010,Kolkata,2010-03-25,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,wickets,0,Kolkata Knight Riders,0,9,Venkatesh Iyer,Eden Gardens,Umpire A,Umpire B
+122,2010,Chennai,2010-03-26,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,wickets,0,Chennai Super Kings,0,5,Devon Conway,MA Chidambaram Stadium,Umpire A,Umpire B
+123,2010,Jaipur,2010-03-27,Rajasthan Royals,Punjab Kings,Punjab Kings,bat,wickets,0,Rajasthan Royals,0,8,Devdutt Padikkal,Sawai Mansingh Stadium,Umpire A,Umpire B
+124,2010,Kolkata,2010-03-28,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,13,0,Andre Russell,Eden Gardens,Umpire A,Umpire B
+125,2010,Hyderabad,2010-03-29,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,runs,0,Rajasthan Royals,35,0,Yashasvi Jaiswal,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+126,2010,Mohali,2010-03-30,Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,wickets,0,Rajasthan Royals,0,6,Shimron Hetmyer,Punjab Cricket Association Stadium,Umpire A,Umpire B
+127,2010,Jaipur,2010-03-31,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,runs,0,Rajasthan Royals,28,0,Jos Buttler,Sawai Mansingh Stadium,Umpire A,Umpire B
+128,2010,Jaipur,2010-04-01,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,wickets,1,Mumbai Indians,0,7,Ishan Kishan,Sawai Mansingh Stadium,Umpire A,Umpire B
+129,2010,Mohali,2010-04-02,Punjab Kings,Mumbai Indians,Mumbai Indians,bat,runs,0,Mumbai Indians,49,0,Hardik Pandya,Punjab Cricket Association Stadium,Umpire A,Umpire B
+130,2010,Chennai,2010-04-03,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat,wickets,0,Delhi Capitals,0,7,David Warner,MA Chidambaram Stadium,Umpire A,Umpire B
+131,2010,Chennai,2010-04-04,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,wickets,0,Kolkata Knight Riders,0,2,Dinesh Karthik,MA Chidambaram Stadium,Umpire A,Umpire B
+132,2010,Jaipur,2010-04-05,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,wickets,0,Rajasthan Royals,0,2,Yashasvi Jaiswal,Sawai Mansingh Stadium,Umpire A,Umpire B
+133,2010,Kolkata,2010-04-06,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,30,0,David Warner,Eden Gardens,Umpire A,Umpire B
+134,2010,Mohali,2010-04-07,Punjab Kings,Chennai Super Kings,Chennai Super Kings,bat,runs,0,Chennai Super Kings,72,0,MS Dhoni,Punjab Cricket Association Stadium,Umpire A,Umpire B
+135,2010,Delhi,2010-04-08,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,wickets,0,Delhi Capitals,0,4,Mitchell Marsh,Arun Jaitley Stadium,Umpire A,Umpire B
+136,2010,Bangalore,2010-04-09,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,field,runs,0,Chennai Super Kings,68,0,Ruturaj Gaikwad,M.Chinnaswamy Stadium,Umpire A,Umpire B
+137,2010,Mohali,2010-04-10,Punjab Kings,Delhi Capitals,Punjab Kings,field,runs,0,Delhi Capitals,31,0,Axar Patel,Punjab Cricket Association Stadium,Umpire A,Umpire B
+138,2010,Delhi,2010-04-11,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,wickets,0,Sunrisers Hyderabad,0,9,Jonny Bairstow,Arun Jaitley Stadium,Umpire A,Umpire B
+139,2010,Hyderabad,2010-04-12,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field,runs,0,Sunrisers Hyderabad,25,0,Manish Pandey,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+140,2010,Kolkata,2010-04-13,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,18,0,Eoin Morgan,Eden Gardens,Umpire A,Umpire B
+141,2010,Delhi,2010-04-14,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,wickets,0,Delhi Capitals,0,5,Rishabh Pant,Arun Jaitley Stadium,Umpire A,Umpire B
+142,2010,Mohali,2010-04-15,Punjab Kings,Rajasthan Royals,Punjab Kings,field,runs,0,Rajasthan Royals,67,0,Jos Buttler,Punjab Cricket Association Stadium,Umpire A,Umpire B
+143,2010,Delhi,2010-04-16,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,runs,0,Delhi Capitals,93,0,Rishabh Pant,Arun Jaitley Stadium,Umpire A,Umpire B
+144,2010,Delhi,2010-04-17,Delhi Capitals,Rajasthan Royals,Delhi Capitals,field,wickets,0,Delhi Capitals,0,3,Shikhar Dhawan,Arun Jaitley Stadium,Umpire A,Umpire B
+145,2010,Hyderabad,2010-04-18,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,27,0,Nicholas Pooran,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+146,2010,Hyderabad,2010-04-19,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,bat,runs,0,Delhi Capitals,14,0,Axar Patel,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+147,2010,Delhi,2010-04-20,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,wickets,0,Delhi Capitals,0,2,David Warner,Arun Jaitley Stadium,Umpire A,Umpire B
+148,2010,Jaipur,2010-04-21,Rajasthan Royals,Punjab Kings,Punjab Kings,bat,runs,0,Punjab Kings,31,0,KL Rahul,Sawai Mansingh Stadium,Umpire A,Umpire B
+149,2010,Delhi,2010-04-22,Delhi Capitals,Punjab Kings,Punjab Kings,field,runs,0,Delhi Capitals,19,0,Shikhar Dhawan,Arun Jaitley Stadium,Umpire A,Umpire B
+150,2010,Jaipur,2010-04-23,Rajasthan Royals,Punjab Kings,Punjab Kings,bat,runs,0,Punjab Kings,11,0,Nicholas Pooran,Sawai Mansingh Stadium,Umpire A,Umpire B
+151,2010,Mumbai,2010-04-24,Mumbai Indians,Delhi Capitals,Delhi Capitals,bat,runs,0,Delhi Capitals,4,0,Axar Patel,Wankhede Stadium,Umpire A,Umpire B
+152,2010,Delhi,2010-04-25,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,runs,0,Delhi Capitals,9,0,Rishabh Pant,Arun Jaitley Stadium,Umpire A,Umpire B
+153,2010,Delhi,2010-04-26,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,bat,runs,0,Delhi Capitals,5,0,David Warner,Arun Jaitley Stadium,Umpire A,Umpire B
+154,2010,Jaipur,2010-04-27,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,47,0,Shubman Gill,Sawai Mansingh Stadium,Umpire A,Umpire B
+155,2010,Mohali,2010-04-28,Punjab Kings,Delhi Capitals,Delhi Capitals,bat,runs,0,Delhi Capitals,23,0,David Warner,Punjab Cricket Association Stadium,Umpire A,Umpire B
+156,2010,Mohali,2010-04-29,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,wickets,0,Punjab Kings,0,6,Chris Gayle,Punjab Cricket Association Stadium,Umpire A,Umpire B
+157,2010,Mumbai,2010-04-30,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,runs,0,Mumbai Indians,7,0,Hardik Pandya,Wankhede Stadium,Umpire A,Umpire B
+158,2010,Chennai,2010-05-01,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,runs,0,Chennai Super Kings,34,0,Ruturaj Gaikwad,MA Chidambaram Stadium,Umpire A,Umpire B
+159,2010,Bangalore,2010-05-02,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,28,0,Dinesh Karthik,M.Chinnaswamy Stadium,Umpire A,Umpire B
+160,2010,Kolkata,2010-05-03,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,field,runs,0,Delhi Capitals,17,0,Mitchell Marsh,Eden Gardens,Umpire A,Umpire B
+161,2010,Mumbai,2010-05-04,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,field,wickets,0,Mumbai Indians,0,3,Rohit Sharma,Wankhede Stadium,Umpire A,Umpire B
+162,2010,Bangalore,2010-05-05,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,1,Virat Kohli,M.Chinnaswamy Stadium,Umpire A,Umpire B
+163,2010,Bangalore,2010-05-06,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,14,0,Glenn Maxwell,M.Chinnaswamy Stadium,Umpire A,Umpire B
+164,2010,Chennai,2010-05-07,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,runs,0,Chennai Super Kings,14,0,Faf du Plessis,MA Chidambaram Stadium,Umpire A,Umpire B
+165,2010,Delhi,2010-05-08,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,bat,runs,1,Delhi Capitals,7,0,Axar Patel,Arun Jaitley Stadium,Umpire A,Umpire B
+166,2010,Jaipur,2010-05-09,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,runs,0,Rajasthan Royals,27,0,Sanju Samson,Sawai Mansingh Stadium,Umpire A,Umpire B
+167,2010,Hyderabad,2010-05-10,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,24,0,Nicholas Pooran,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+168,2010,Hyderabad,2010-05-11,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,runs,0,Sunrisers Hyderabad,31,0,Jonny Bairstow,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+169,2010,Chennai,2010-05-12,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,wickets,0,Rajasthan Royals,0,7,Jos Buttler,MA Chidambaram Stadium,Umpire A,Umpire B
+170,2010,Jaipur,2010-05-13,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,runs,0,Rajasthan Royals,29,0,Yashasvi Jaiswal,Sawai Mansingh Stadium,Umpire A,Umpire B
+171,2010,Jaipur,2010-05-14,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,3,Faf du Plessis,Sawai Mansingh Stadium,Umpire A,Umpire B
+172,2010,Chennai,2010-05-15,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,runs,0,Mumbai Indians,24,0,Suryakumar Yadav,MA Chidambaram Stadium,Umpire A,Umpire B
+173,2010,Bangalore,2010-05-16,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,bat,wickets,0,Royal Challengers Bangalore,0,7,Faf du Plessis,M.Chinnaswamy Stadium,Umpire A,Umpire B
+174,2010,Mumbai,2010-05-17,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,runs,0,Mumbai Indians,10,0,Kieron Pollard,Wankhede Stadium,Umpire A,Umpire B
+175,2010,Kolkata,2010-05-18,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,bat,wickets,0,Kolkata Knight Riders,0,2,Dinesh Karthik,Eden Gardens,Umpire A,Umpire B
+176,2010,Hyderabad,2010-05-19,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,field,wickets,1,Sunrisers Hyderabad,0,9,Nicholas Pooran,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+177,2010,Mumbai,2010-05-20,Mumbai Indians,Delhi Capitals,Delhi Capitals,bat,runs,0,Delhi Capitals,29,0,Shikhar Dhawan,Wankhede Stadium,Umpire A,Umpire B
+178,2010,Hyderabad,2010-05-21,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,30,0,Jonny Bairstow,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+179,2010,Chennai,2010-05-22,Chennai Super Kings,Punjab Kings,Chennai Super Kings,bat,runs,0,Chennai Super Kings,14,0,Ruturaj Gaikwad,MA Chidambaram Stadium,Umpire A,Umpire B
+180,2010,Jaipur,2010-05-23,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,33,0,Eoin Morgan,Sawai Mansingh Stadium,Umpire A,Umpire B
+181,2011,Chennai,2011-03-25,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,wickets,0,Mumbai Indians,0,2,Hardik Pandya,MA Chidambaram Stadium,Umpire A,Umpire B
+182,2011,Mohali,2011-03-26,Punjab Kings,Delhi Capitals,Delhi Capitals,field,wickets,0,Delhi Capitals,0,4,Rishabh Pant,Punjab Cricket Association Stadium,Umpire A,Umpire B
+183,2011,Hyderabad,2011-03-27,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,runs,0,Sunrisers Hyderabad,30,0,Manish Pandey,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+184,2011,Mumbai,2011-03-28,Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,runs,0,Mumbai Indians,12,0,Ishan Kishan,Wankhede Stadium,Umpire A,Umpire B
+185,2011,Bangalore,2011-03-29,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,runs,0,Royal Challengers Bangalore,27,0,Faf du Plessis,M.Chinnaswamy Stadium,Umpire A,Umpire B
+186,2011,Jaipur,2011-03-30,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,bat,wickets,0,Rajasthan Royals,0,9,Yashasvi Jaiswal,Sawai Mansingh Stadium,Umpire A,Umpire B
+187,2011,Chennai,2011-03-31,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,runs,0,Kolkata Knight Riders,16,0,Shubman Gill,MA Chidambaram Stadium,Umpire A,Umpire B
+188,2011,Hyderabad,2011-04-01,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field,runs,0,Sunrisers Hyderabad,68,0,Jonny Bairstow,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+189,2011,Mumbai,2011-04-02,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,runs,0,Mumbai Indians,21,0,Rohit Sharma,Wankhede Stadium,Umpire A,Umpire B
+190,2011,Kolkata,2011-04-03,Kolkata Knight Riders,Punjab Kings,Punjab Kings,bat,runs,0,Punjab Kings,69,0,Chris Gayle,Eden Gardens,Umpire A,Umpire B
+191,2011,Hyderabad,2011-04-04,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,5,0,David Warner,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+192,2011,Kolkata,2011-04-05,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,wickets,0,Kolkata Knight Riders,0,4,Eoin Morgan,Eden Gardens,Umpire A,Umpire B
+193,2011,Kolkata,2011-04-06,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,wickets,0,Chennai Super Kings,0,3,Ambati Rayudu,Eden Gardens,Umpire A,Umpire B
+194,2011,Mohali,2011-04-07,Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,wickets,0,Rajasthan Royals,0,6,Sanju Samson,Punjab Cricket Association Stadium,Umpire A,Umpire B
+195,2011,Mohali,2011-04-08,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,runs,0,Punjab Kings,40,0,Chris Gayle,Punjab Cricket Association Stadium,Umpire A,Umpire B
+196,2011,Chennai,2011-04-09,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,wickets,0,Chennai Super Kings,0,1,Devon Conway,MA Chidambaram Stadium,Umpire A,Umpire B
+197,2011,Chennai,2011-04-10,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,wickets,0,Sunrisers Hyderabad,0,9,David Warner,MA Chidambaram Stadium,Umpire A,Umpire B
+198,2011,Mohali,2011-04-11,Punjab Kings,Rajasthan Royals,Punjab Kings,field,runs,0,Rajasthan Royals,42,0,Shimron Hetmyer,Punjab Cricket Association Stadium,Umpire A,Umpire B
+199,2011,Bangalore,2011-04-12,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,2,AB de Villiers,M.Chinnaswamy Stadium,Umpire A,Umpire B
+200,2011,Mumbai,2011-04-13,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,wickets,0,Chennai Super Kings,0,9,Ruturaj Gaikwad,Wankhede Stadium,Umpire A,Umpire B
+201,2011,Hyderabad,2011-04-14,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,6,Virat Kohli,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+202,2011,Hyderabad,2011-04-15,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,field,runs,0,Mumbai Indians,7,0,Kieron Pollard,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+203,2011,Bangalore,2011-04-16,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,field,wickets,1,Royal Challengers Bangalore,0,5,Faf du Plessis,M.Chinnaswamy Stadium,Umpire A,Umpire B
+204,2011,Bangalore,2011-04-17,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,9,Glenn Maxwell,M.Chinnaswamy Stadium,Umpire A,Umpire B
+205,2011,Bangalore,2011-04-18,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,9,Glenn Maxwell,M.Chinnaswamy Stadium,Umpire A,Umpire B
+206,2011,Delhi,2011-04-19,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,runs,0,Delhi Capitals,47,0,David Warner,Arun Jaitley Stadium,Umpire A,Umpire B
+207,2011,Bangalore,2011-04-20,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,bat,wickets,0,Mumbai Indians,0,6,Kieron Pollard,M.Chinnaswamy Stadium,Umpire A,Umpire B
+208,2011,Bangalore,2011-04-21,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,31,0,Dinesh Karthik,M.Chinnaswamy Stadium,Umpire A,Umpire B
+209,2011,Bangalore,2011-04-22,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,field,runs,0,Sunrisers Hyderabad,37,0,Kane Williamson,M.Chinnaswamy Stadium,Umpire A,Umpire B
+210,2011,Mohali,2011-04-23,Punjab Kings,Delhi Capitals,Delhi Capitals,bat,runs,0,Delhi Capitals,30,0,Shikhar Dhawan,Punjab Cricket Association Stadium,Umpire A,Umpire B
+211,2011,Mohali,2011-04-24,Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,runs,0,Punjab Kings,11,0,Chris Gayle,Punjab Cricket Association Stadium,Umpire A,Umpire B
+212,2011,Jaipur,2011-04-25,Rajasthan Royals,Delhi Capitals,Delhi Capitals,bat,wickets,0,Rajasthan Royals,0,4,Jos Buttler,Sawai Mansingh Stadium,Umpire A,Umpire B
+213,2011,Delhi,2011-04-26,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,wickets,0,Mumbai Indians,0,9,Kieron Pollard,Arun Jaitley Stadium,Umpire A,Umpire B
+214,2011,Chennai,2011-04-27,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,field,wickets,0,Chennai Super Kings,0,8,Ruturaj Gaikwad,MA Chidambaram Stadium,Umpire A,Umpire B
+215,2011,Jaipur,2011-04-28,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,runs,0,Rajasthan Royals,68,0,Devdutt Padikkal,Sawai Mansingh Stadium,Umpire A,Umpire B
+216,2011,Mumbai,2011-04-29,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,29,0,Shubman Gill,Wankhede Stadium,Umpire A,Umpire B
+217,2011,Hyderabad,2011-04-30,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat,wickets,0,Sunrisers Hyderabad,0,6,Kane Williamson,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+218,2011,Mumbai,2011-05-01,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,field,runs,0,Royal Challengers Bangalore,37,0,Virat Kohli,Wankhede Stadium,Umpire A,Umpire B
+219,2011,Chennai,2011-05-02,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,runs,0,Chennai Super Kings,71,0,Faf du Plessis,MA Chidambaram Stadium,Umpire A,Umpire B
+220,2011,Jaipur,2011-05-03,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,wickets,0,Rajasthan Royals,0,2,Devdutt Padikkal,Sawai Mansingh Stadium,Umpire A,Umpire B
+221,2011,Mohali,2011-05-04,Punjab Kings,Mumbai Indians,Mumbai Indians,bat,runs,0,Mumbai Indians,16,0,Kieron Pollard,Punjab Cricket Association Stadium,Umpire A,Umpire B
+222,2011,Kolkata,2011-05-05,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,wickets,0,Sunrisers Hyderabad,0,1,Kane Williamson,Eden Gardens,Umpire A,Umpire B
+223,2011,Jaipur,2011-05-06,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,field,wickets,0,Rajasthan Royals,0,2,Shimron Hetmyer,Sawai Mansingh Stadium,Umpire A,Umpire B
+224,2011,Mumbai,2011-05-07,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,field,runs,1,Kolkata Knight Riders,36,0,Eoin Morgan,Wankhede Stadium,Umpire A,Umpire B
+225,2011,Mumbai,2011-05-08,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,21,0,Virat Kohli,Wankhede Stadium,Umpire A,Umpire B
+226,2011,Hyderabad,2011-05-09,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,wickets,0,Chennai Super Kings,0,3,Ambati Rayudu,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+227,2011,Mohali,2011-05-10,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,bat,wickets,0,Sunrisers Hyderabad,0,8,Kane Williamson,Punjab Cricket Association Stadium,Umpire A,Umpire B
+228,2011,Mumbai,2011-05-11,Mumbai Indians,Rajasthan Royals,Mumbai Indians,field,runs,0,Rajasthan Royals,15,0,Shimron Hetmyer,Wankhede Stadium,Umpire A,Umpire B
+229,2011,Jaipur,2011-05-12,Rajasthan Royals,Punjab Kings,Punjab Kings,field,runs,0,Rajasthan Royals,28,0,Jos Buttler,Sawai Mansingh Stadium,Umpire A,Umpire B
+230,2011,Delhi,2011-05-13,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,runs,0,Delhi Capitals,23,0,Shikhar Dhawan,Arun Jaitley Stadium,Umpire A,Umpire B
+231,2011,Jaipur,2011-05-14,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,runs,0,Rajasthan Royals,47,0,Jos Buttler,Sawai Mansingh Stadium,Umpire A,Umpire B
+232,2011,Mohali,2011-05-15,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,wickets,0,Sunrisers Hyderabad,0,2,David Warner,Punjab Cricket Association Stadium,Umpire A,Umpire B
+233,2011,Jaipur,2011-05-16,Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,runs,0,Rajasthan Royals,10,0,Yashasvi Jaiswal,Sawai Mansingh Stadium,Umpire A,Umpire B
+234,2011,Delhi,2011-05-17,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,4,0,Glenn Maxwell,Arun Jaitley Stadium,Umpire A,Umpire B
+235,2011,Mohali,2011-05-18,Punjab Kings,Mumbai Indians,Mumbai Indians,field,runs,0,Punjab Kings,10,0,KL Rahul,Punjab Cricket Association Stadium,Umpire A,Umpire B
+236,2011,Chennai,2011-05-19,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,runs,0,Chennai Super Kings,53,0,Ruturaj Gaikwad,MA Chidambaram Stadium,Umpire A,Umpire B
+237,2011,Mumbai,2011-05-20,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat,wickets,0,Mumbai Indians,0,3,Suryakumar Yadav,Wankhede Stadium,Umpire A,Umpire B
+238,2011,Hyderabad,2011-05-21,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,46,0,Manish Pandey,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+239,2011,Hyderabad,2011-05-22,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,field,runs,0,Kolkata Knight Riders,13,0,Eoin Morgan,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+240,2011,Kolkata,2011-05-23,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,runs,0,Mumbai Indians,44,0,Kieron Pollard,Eden Gardens,Umpire A,Umpire B
+241,2012,Chennai,2012-03-25,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,runs,1,Royal Challengers Bangalore,27,0,Glenn Maxwell,MA Chidambaram Stadium,Umpire A,Umpire B
+242,2012,Mohali,2012-03-26,Punjab Kings,Chennai Super Kings,Punjab Kings,bat,wickets,0,Chennai Super Kings,0,8,Ambati Rayudu,Punjab Cricket Association Stadium,Umpire A,Umpire B
+243,2012,Chennai,2012-03-27,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,runs,0,Chennai Super Kings,24,0,Faf du Plessis,MA Chidambaram Stadium,Umpire A,Umpire B
+244,2012,Delhi,2012-03-28,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,field,runs,0,Royal Challengers Bangalore,19,0,Virat Kohli,Arun Jaitley Stadium,Umpire A,Umpire B
+245,2012,Kolkata,2012-03-29,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,field,runs,0,Rajasthan Royals,22,0,Shimron Hetmyer,Eden Gardens,Umpire A,Umpire B
+246,2012,Hyderabad,2012-03-30,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,wickets,0,Kolkata Knight Riders,0,2,Andre Russell,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+247,2012,Jaipur,2012-03-31,Rajasthan Royals,Punjab Kings,Rajasthan Royals,bat,runs,1,Rajasthan Royals,28,0,Sanju Samson,Sawai Mansingh Stadium,Umpire A,Umpire B
+248,2012,Mohali,2012-04-01,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,27,0,Dinesh Karthik,Punjab Cricket Association Stadium,Umpire A,Umpire B
+249,2012,Bangalore,2012-04-02,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,bat,wickets,0,Royal Challengers Bangalore,0,2,Glenn Maxwell,M.Chinnaswamy Stadium,Umpire A,Umpire B
+250,2012,Bangalore,2012-04-03,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,field,runs,0,Chennai Super Kings,21,0,Faf du Plessis,M.Chinnaswamy Stadium,Umpire A,Umpire B
+251,2012,Delhi,2012-04-04,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,bat,wickets,0,Delhi Capitals,0,9,Shikhar Dhawan,Arun Jaitley Stadium,Umpire A,Umpire B
+252,2012,Chennai,2012-04-05,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat,wickets,0,Delhi Capitals,0,3,Mitchell Marsh,MA Chidambaram Stadium,Umpire A,Umpire B
+253,2012,Hyderabad,2012-04-06,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,5,0,Nicholas Pooran,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+254,2012,Delhi,2012-04-07,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,16,0,Nicholas Pooran,Arun Jaitley Stadium,Umpire A,Umpire B
+255,2012,Delhi,2012-04-08,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,27,0,Jonny Bairstow,Arun Jaitley Stadium,Umpire A,Umpire B
+256,2012,Delhi,2012-04-09,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,bat,runs,0,Delhi Capitals,15,0,Axar Patel,Arun Jaitley Stadium,Umpire A,Umpire B
+257,2012,Mohali,2012-04-10,Punjab Kings,Chennai Super Kings,Punjab Kings,field,runs,0,Chennai Super Kings,23,0,Devon Conway,Punjab Cricket Association Stadium,Umpire A,Umpire B
+258,2012,Hyderabad,2012-04-11,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,bat,wickets,0,Sunrisers Hyderabad,0,6,David Warner,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+259,2012,Delhi,2012-04-12,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,bat,runs,0,Delhi Capitals,40,0,Axar Patel,Arun Jaitley Stadium,Umpire A,Umpire B
+260,2012,Jaipur,2012-04-13,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,wickets,0,Chennai Super Kings,0,4,Ambati Rayudu,Sawai Mansingh Stadium,Umpire A,Umpire B
+261,2012,Mohali,2012-04-14,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,wickets,0,Punjab Kings,0,2,Liam Livingstone,Punjab Cricket Association Stadium,Umpire A,Umpire B
+262,2012,Mohali,2012-04-15,Punjab Kings,Chennai Super Kings,Chennai Super Kings,bat,wickets,0,Punjab Kings,0,1,Liam Livingstone,Punjab Cricket Association Stadium,Umpire A,Umpire B
+263,2012,Mohali,2012-04-16,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,bat,runs,0,Punjab Kings,32,0,Chris Gayle,Punjab Cricket Association Stadium,Umpire A,Umpire B
+264,2012,Hyderabad,2012-04-17,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,wickets,0,Sunrisers Hyderabad,0,7,Nicholas Pooran,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+265,2012,Kolkata,2012-04-18,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,33,0,Faf du Plessis,Eden Gardens,Umpire A,Umpire B
+266,2012,Delhi,2012-04-19,Delhi Capitals,Rajasthan Royals,Delhi Capitals,bat,runs,1,Delhi Capitals,57,0,Axar Patel,Arun Jaitley Stadium,Umpire A,Umpire B
+267,2012,Hyderabad,2012-04-20,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,runs,0,Rajasthan Royals,33,0,Shimron Hetmyer,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+268,2012,Jaipur,2012-04-21,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,bat,wickets,0,Delhi Capitals,0,3,Axar Patel,Sawai Mansingh Stadium,Umpire A,Umpire B
+269,2012,Mohali,2012-04-22,Punjab Kings,Chennai Super Kings,Punjab Kings,field,wickets,0,Punjab Kings,0,6,Liam Livingstone,Punjab Cricket Association Stadium,Umpire A,Umpire B
+270,2012,Delhi,2012-04-23,Delhi Capitals,Punjab Kings,Punjab Kings,field,runs,0,Delhi Capitals,41,0,Rishabh Pant,Arun Jaitley Stadium,Umpire A,Umpire B
+271,2012,Hyderabad,2012-04-24,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,field,runs,0,Royal Challengers Bangalore,49,0,Virat Kohli,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+272,2012,Mohali,2012-04-25,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,bat,wickets,0,Royal Challengers Bangalore,0,8,Dinesh Karthik,Punjab Cricket Association Stadium,Umpire A,Umpire B
+273,2012,Jaipur,2012-04-26,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,wickets,0,Chennai Super Kings,0,2,Ambati Rayudu,Sawai Mansingh Stadium,Umpire A,Umpire B
+274,2012,Hyderabad,2012-04-27,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,24,0,Dinesh Karthik,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+275,2012,Mohali,2012-04-28,Punjab Kings,Rajasthan Royals,Punjab Kings,bat,runs,0,Punjab Kings,29,0,Liam Livingstone,Punjab Cricket Association Stadium,Umpire A,Umpire B
+276,2012,Hyderabad,2012-04-29,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field,runs,0,Sunrisers Hyderabad,13,0,Jonny Bairstow,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+277,2012,Hyderabad,2012-04-30,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field,runs,0,Sunrisers Hyderabad,26,0,Kane Williamson,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+278,2012,Delhi,2012-05-01,Delhi Capitals,Punjab Kings,Delhi Capitals,field,runs,0,Punjab Kings,24,0,Mayank Agarwal,Arun Jaitley Stadium,Umpire A,Umpire B
+279,2012,Mohali,2012-05-02,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,runs,0,Punjab Kings,8,0,Liam Livingstone,Punjab Cricket Association Stadium,Umpire A,Umpire B
+280,2012,Jaipur,2012-05-03,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,runs,0,Kolkata Knight Riders,25,0,Shubman Gill,Sawai Mansingh Stadium,Umpire A,Umpire B
+281,2012,Hyderabad,2012-05-04,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,wickets,0,Kolkata Knight Riders,0,4,Dinesh Karthik,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+282,2012,Delhi,2012-05-05,Delhi Capitals,Punjab Kings,Punjab Kings,bat,runs,0,Punjab Kings,33,0,Liam Livingstone,Arun Jaitley Stadium,Umpire A,Umpire B
+283,2012,Kolkata,2012-05-06,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,41,0,Andre Russell,Eden Gardens,Umpire A,Umpire B
+284,2012,Hyderabad,2012-05-07,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,bat,wickets,1,Punjab Kings,0,1,Mayank Agarwal,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+285,2012,Jaipur,2012-05-08,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,wickets,0,Rajasthan Royals,0,5,Sanju Samson,Sawai Mansingh Stadium,Umpire A,Umpire B
+286,2012,Chennai,2012-05-09,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,wickets,0,Sunrisers Hyderabad,0,3,Kane Williamson,MA Chidambaram Stadium,Umpire A,Umpire B
+287,2012,Mumbai,2012-05-10,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,bat,runs,0,Rajasthan Royals,19,0,Yashasvi Jaiswal,Wankhede Stadium,Umpire A,Umpire B
+288,2012,Mumbai,2012-05-11,Mumbai Indians,Punjab Kings,Mumbai Indians,field,runs,0,Punjab Kings,73,0,Liam Livingstone,Wankhede Stadium,Umpire A,Umpire B
+289,2012,Mohali,2012-05-12,Punjab Kings,Chennai Super Kings,Chennai Super Kings,field,wickets,0,Chennai Super Kings,0,4,Devon Conway,Punjab Cricket Association Stadium,Umpire A,Umpire B
+290,2012,Bangalore,2012-05-13,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,wickets,0,Royal Challengers Bangalore,0,1,Glenn Maxwell,M.Chinnaswamy Stadium,Umpire A,Umpire B
+291,2012,Kolkata,2012-05-14,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,runs,0,Kolkata Knight Riders,24,0,Shubman Gill,Eden Gardens,Umpire A,Umpire B
+292,2012,Jaipur,2012-05-15,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,wickets,0,Sunrisers Hyderabad,0,8,Kane Williamson,Sawai Mansingh Stadium,Umpire A,Umpire B
+293,2012,Mumbai,2012-05-16,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,field,runs,0,Royal Challengers Bangalore,6,0,Glenn Maxwell,Wankhede Stadium,Umpire A,Umpire B
+294,2012,Delhi,2012-05-17,Delhi Capitals,Punjab Kings,Delhi Capitals,field,runs,0,Punjab Kings,17,0,Mayank Agarwal,Arun Jaitley Stadium,Umpire A,Umpire B
+295,2012,Mumbai,2012-05-18,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,runs,0,Mumbai Indians,43,0,Kieron Pollard,Wankhede Stadium,Umpire A,Umpire B
+296,2012,Delhi,2012-05-19,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,runs,0,Delhi Capitals,20,0,David Warner,Arun Jaitley Stadium,Umpire A,Umpire B
+297,2012,Bangalore,2012-05-20,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,runs,0,Royal Challengers Bangalore,10,0,Dinesh Karthik,M.Chinnaswamy Stadium,Umpire A,Umpire B
+298,2012,Mohali,2012-05-21,Punjab Kings,Rajasthan Royals,Punjab Kings,bat,runs,0,Punjab Kings,40,0,Liam Livingstone,Punjab Cricket Association Stadium,Umpire A,Umpire B
+299,2012,Chennai,2012-05-22,Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,runs,0,Delhi Capitals,24,0,Rishabh Pant,MA Chidambaram Stadium,Umpire A,Umpire B
+300,2012,Mumbai,2012-05-23,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,wickets,0,Rajasthan Royals,0,3,Shimron Hetmyer,Wankhede Stadium,Umpire A,Umpire B
+301,2013,Mohali,2013-03-25,Punjab Kings,Mumbai Indians,Punjab Kings,field,runs,0,Mumbai Indians,44,0,Kieron Pollard,Punjab Cricket Association Stadium,Umpire A,Umpire B
+302,2013,Mohali,2013-03-26,Punjab Kings,Rajasthan Royals,Rajasthan Royals,bat,wickets,0,Punjab Kings,0,9,Liam Livingstone,Punjab Cricket Association Stadium,Umpire A,Umpire B
+303,2013,Mumbai,2013-03-27,Mumbai Indians,Delhi Capitals,Delhi Capitals,bat,wickets,0,Mumbai Indians,0,7,Rohit Sharma,Wankhede Stadium,Umpire A,Umpire B
+304,2013,Kolkata,2013-03-28,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,field,runs,0,Delhi Capitals,20,0,Rishabh Pant,Eden Gardens,Umpire A,Umpire B
+305,2013,Mumbai,2013-03-29,Mumbai Indians,Punjab Kings,Mumbai Indians,field,wickets,0,Mumbai Indians,0,7,Ishan Kishan,Wankhede Stadium,Umpire A,Umpire B
+306,2013,Jaipur,2013-03-30,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,runs,0,Rajasthan Royals,23,0,Shimron Hetmyer,Sawai Mansingh Stadium,Umpire A,Umpire B
+307,2013,Bangalore,2013-03-31,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,bat,runs,1,Royal Challengers Bangalore,38,0,Faf du Plessis,M.Chinnaswamy Stadium,Umpire A,Umpire B
+308,2013,Bangalore,2013-04-01,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,bat,runs,1,Royal Challengers Bangalore,54,0,Faf du Plessis,M.Chinnaswamy Stadium,Umpire A,Umpire B
+309,2013,Jaipur,2013-04-02,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,bat,wickets,0,Delhi Capitals,0,8,Shikhar Dhawan,Sawai Mansingh Stadium,Umpire A,Umpire B
+310,2013,Kolkata,2013-04-03,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,field,runs,0,Sunrisers Hyderabad,13,0,David Warner,Eden Gardens,Umpire A,Umpire B
+311,2013,Kolkata,2013-04-04,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,wickets,0,Chennai Super Kings,0,8,MS Dhoni,Eden Gardens,Umpire A,Umpire B
+312,2013,Kolkata,2013-04-05,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,runs,0,Kolkata Knight Riders,16,0,Venkatesh Iyer,Eden Gardens,Umpire A,Umpire B
+313,2013,Mumbai,2013-04-06,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat,runs,0,Chennai Super Kings,51,0,Faf du Plessis,Wankhede Stadium,Umpire A,Umpire B
+314,2013,Hyderabad,2013-04-07,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,bat,wickets,0,Sunrisers Hyderabad,0,5,Nicholas Pooran,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+315,2013,Kolkata,2013-04-08,Kolkata Knight Riders,Punjab Kings,Punjab Kings,bat,wickets,0,Kolkata Knight Riders,0,9,Venkatesh Iyer,Eden Gardens,Umpire A,Umpire B
+316,2013,Jaipur,2013-04-09,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,wickets,0,Rajasthan Royals,0,7,Yashasvi Jaiswal,Sawai Mansingh Stadium,Umpire A,Umpire B
+317,2013,Jaipur,2013-04-10,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,runs,0,Rajasthan Royals,14,0,Shimron Hetmyer,Sawai Mansingh Stadium,Umpire A,Umpire B
+318,2013,Mohali,2013-04-11,Punjab Kings,Chennai Super Kings,Chennai Super Kings,bat,runs,0,Chennai Super Kings,24,0,MS Dhoni,Punjab Cricket Association Stadium,Umpire A,Umpire B
+319,2013,Jaipur,2013-04-12,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,runs,0,Kolkata Knight Riders,23,0,Venkatesh Iyer,Sawai Mansingh Stadium,Umpire A,Umpire B
+320,2013,Hyderabad,2013-04-13,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field,runs,0,Sunrisers Hyderabad,11,0,Kane Williamson,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+321,2013,Mumbai,2013-04-14,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,bat,wickets,0,Royal Challengers Bangalore,0,4,Dinesh Karthik,Wankhede Stadium,Umpire A,Umpire B
+322,2013,Kolkata,2013-04-15,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,runs,0,Kolkata Knight Riders,36,0,Shubman Gill,Eden Gardens,Umpire A,Umpire B
+323,2013,Kolkata,2013-04-16,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,field,runs,0,Chennai Super Kings,9,0,Faf du Plessis,Eden Gardens,Umpire A,Umpire B
+324,2013,Kolkata,2013-04-17,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,wickets,0,Punjab Kings,0,7,Chris Gayle,Eden Gardens,Umpire A,Umpire B
+325,2013,Delhi,2013-04-18,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,2,Faf du Plessis,Arun Jaitley Stadium,Umpire A,Umpire B
+326,2013,Hyderabad,2013-04-19,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,runs,0,Sunrisers Hyderabad,20,0,Kane Williamson,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+327,2013,Bangalore,2013-04-20,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,runs,0,Royal Challengers Bangalore,27,0,Glenn Maxwell,M.Chinnaswamy Stadium,Umpire A,Umpire B
+328,2013,Kolkata,2013-04-21,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,field,runs,0,Punjab Kings,58,0,Chris Gayle,Eden Gardens,Umpire A,Umpire B
+329,2013,Delhi,2013-04-22,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,runs,0,Delhi Capitals,9,0,Shikhar Dhawan,Arun Jaitley Stadium,Umpire A,Umpire B
+330,2013,Bangalore,2013-04-23,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,bat,runs,0,Chennai Super Kings,15,0,Faf du Plessis,M.Chinnaswamy Stadium,Umpire A,Umpire B
+331,2013,Mumbai,2013-04-24,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,runs,0,Mumbai Indians,9,0,Hardik Pandya,Wankhede Stadium,Umpire A,Umpire B
+332,2013,Bangalore,2013-04-25,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,19,0,Virat Kohli,M.Chinnaswamy Stadium,Umpire A,Umpire B
+333,2013,Kolkata,2013-04-26,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,bat,wickets,0,Kolkata Knight Riders,0,8,Shubman Gill,Eden Gardens,Umpire A,Umpire B
+334,2013,Mumbai,2013-04-27,Mumbai Indians,Delhi Capitals,Delhi Capitals,bat,wickets,0,Mumbai Indians,0,1,Suryakumar Yadav,Wankhede Stadium,Umpire A,Umpire B
+335,2013,Delhi,2013-04-28,Delhi Capitals,Mumbai Indians,Mumbai Indians,bat,wickets,0,Delhi Capitals,0,2,Mitchell Marsh,Arun Jaitley Stadium,Umpire A,Umpire B
+336,2013,Bangalore,2013-04-29,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,runs,0,Royal Challengers Bangalore,78,0,Faf du Plessis,M.Chinnaswamy Stadium,Umpire A,Umpire B
+337,2013,Chennai,2013-04-30,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,runs,1,Royal Challengers Bangalore,10,0,AB de Villiers,MA Chidambaram Stadium,Umpire A,Umpire B
+338,2013,Delhi,2013-05-01,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,wickets,0,Sunrisers Hyderabad,0,7,Nicholas Pooran,Arun Jaitley Stadium,Umpire A,Umpire B
+339,2013,Mohali,2013-05-02,Punjab Kings,Mumbai Indians,Punjab Kings,bat,wickets,0,Mumbai Indians,0,2,Hardik Pandya,Punjab Cricket Association Stadium,Umpire A,Umpire B
+340,2013,Hyderabad,2013-05-03,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,bat,wickets,0,Delhi Capitals,0,4,Mitchell Marsh,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+341,2013,Mohali,2013-05-04,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,field,runs,0,Royal Challengers Bangalore,47,0,Dinesh Karthik,Punjab Cricket Association Stadium,Umpire A,Umpire B
+342,2013,Mumbai,2013-05-05,Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,wickets,0,Chennai Super Kings,0,3,Ambati Rayudu,Wankhede Stadium,Umpire A,Umpire B
+343,2013,Chennai,2013-05-06,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,field,wickets,0,Chennai Super Kings,0,9,Ruturaj Gaikwad,MA Chidambaram Stadium,Umpire A,Umpire B
+344,2013,Chennai,2013-05-07,Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,runs,0,Delhi Capitals,12,0,David Warner,MA Chidambaram Stadium,Umpire A,Umpire B
+345,2013,Chennai,2013-05-08,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,runs,0,Chennai Super Kings,13,0,Devon Conway,MA Chidambaram Stadium,Umpire A,Umpire B
+346,2013,Mohali,2013-05-09,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,wickets,0,Kolkata Knight Riders,0,7,Dinesh Karthik,Punjab Cricket Association Stadium,Umpire A,Umpire B
+347,2013,Jaipur,2013-05-10,Rajasthan Royals,Mumbai Indians,Mumbai Indians,bat,wickets,0,Rajasthan Royals,0,2,Jos Buttler,Sawai Mansingh Stadium,Umpire A,Umpire B
+348,2013,Jaipur,2013-05-11,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,runs,0,Sunrisers Hyderabad,26,0,David Warner,Sawai Mansingh Stadium,Umpire A,Umpire B
+349,2013,Chennai,2013-05-12,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,runs,0,Chennai Super Kings,42,0,MS Dhoni,MA Chidambaram Stadium,Umpire A,Umpire B
+350,2013,Bangalore,2013-05-13,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,runs,0,Royal Challengers Bangalore,31,0,Dinesh Karthik,M.Chinnaswamy Stadium,Umpire A,Umpire B
+351,2013,Jaipur,2013-05-14,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,wickets,0,Rajasthan Royals,0,9,Shimron Hetmyer,Sawai Mansingh Stadium,Umpire A,Umpire B
+352,2013,Hyderabad,2013-05-15,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,field,runs,0,Rajasthan Royals,24,0,Sanju Samson,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+353,2013,Kolkata,2013-05-16,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,field,wickets,0,Kolkata Knight Riders,0,3,Eoin Morgan,Eden Gardens,Umpire A,Umpire B
+354,2013,Delhi,2013-05-17,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,bat,wickets,0,Kolkata Knight Riders,0,7,Eoin Morgan,Arun Jaitley Stadium,Umpire A,Umpire B
+355,2013,Mohali,2013-05-18,Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,wickets,0,Rajasthan Royals,0,4,Devdutt Padikkal,Punjab Cricket Association Stadium,Umpire A,Umpire B
+356,2013,Kolkata,2013-05-19,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,field,runs,0,Punjab Kings,15,0,Nicholas Pooran,Eden Gardens,Umpire A,Umpire B
+357,2013,Hyderabad,2013-05-20,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,wickets,0,Rajasthan Royals,0,8,Shimron Hetmyer,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+358,2013,Bangalore,2013-05-21,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,6,Faf du Plessis,M.Chinnaswamy Stadium,Umpire A,Umpire B
+359,2013,Hyderabad,2013-05-22,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,7,0,Glenn Maxwell,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+360,2013,Jaipur,2013-05-23,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,bat,runs,0,Rajasthan Royals,2,0,Shimron Hetmyer,Sawai Mansingh Stadium,Umpire A,Umpire B
+361,2014,Mumbai,2014-03-25,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,runs,0,Sunrisers Hyderabad,52,0,David Warner,Wankhede Stadium,Umpire A,Umpire B
+362,2014,Jaipur,2014-03-26,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,wickets,0,Rajasthan Royals,0,4,Jos Buttler,Sawai Mansingh Stadium,Umpire A,Umpire B
+363,2014,Jaipur,2014-03-27,Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,runs,1,Punjab Kings,16,0,Nicholas Pooran,Sawai Mansingh Stadium,Umpire A,Umpire B
+364,2014,Jaipur,2014-03-28,Rajasthan Royals,Delhi Capitals,Delhi Capitals,bat,runs,0,Delhi Capitals,1,0,Shikhar Dhawan,Sawai Mansingh Stadium,Umpire A,Umpire B
+365,2014,Chennai,2014-03-29,Chennai Super Kings,Mumbai Indians,Mumbai Indians,bat,runs,0,Mumbai Indians,15,0,Rohit Sharma,MA Chidambaram Stadium,Umpire A,Umpire B
+366,2014,Jaipur,2014-03-30,Rajasthan Royals,Punjab Kings,Punjab Kings,bat,runs,0,Punjab Kings,33,0,Chris Gayle,Sawai Mansingh Stadium,Umpire A,Umpire B
+367,2014,Kolkata,2014-03-31,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,field,runs,0,Delhi Capitals,54,0,Axar Patel,Eden Gardens,Umpire A,Umpire B
+368,2014,Bangalore,2014-04-01,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,bat,runs,0,Punjab Kings,18,0,KL Rahul,M.Chinnaswamy Stadium,Umpire A,Umpire B
+369,2014,Chennai,2014-04-02,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,field,wickets,0,Chennai Super Kings,0,5,Ruturaj Gaikwad,MA Chidambaram Stadium,Umpire A,Umpire B
+370,2014,Mohali,2014-04-03,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,field,runs,0,Royal Challengers Bangalore,19,0,Faf du Plessis,Punjab Cricket Association Stadium,Umpire A,Umpire B
+371,2014,Hyderabad,2014-04-04,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,bat,wickets,0,Mumbai Indians,0,1,Rohit Sharma,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+372,2014,Bangalore,2014-04-05,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,bat,wickets,0,Sunrisers Hyderabad,0,6,Jonny Bairstow,M.Chinnaswamy Stadium,Umpire A,Umpire B
+373,2014,Kolkata,2014-04-06,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,34,0,Andre Russell,Eden Gardens,Umpire A,Umpire B
+374,2014,Jaipur,2014-04-07,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,runs,0,Mumbai Indians,28,0,Hardik Pandya,Sawai Mansingh Stadium,Umpire A,Umpire B
+375,2014,Mumbai,2014-04-08,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,runs,0,Sunrisers Hyderabad,26,0,David Warner,Wankhede Stadium,Umpire A,Umpire B
+376,2014,Chennai,2014-04-09,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,field,runs,0,Rajasthan Royals,19,0,Devdutt Padikkal,MA Chidambaram Stadium,Umpire A,Umpire B
+377,2014,Chennai,2014-04-10,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,7,Dinesh Karthik,MA Chidambaram Stadium,Umpire A,Umpire B
+378,2014,Chennai,2014-04-11,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,wickets,0,Chennai Super Kings,0,5,Faf du Plessis,MA Chidambaram Stadium,Umpire A,Umpire B
+379,2014,Chennai,2014-04-12,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,13,0,David Warner,MA Chidambaram Stadium,Umpire A,Umpire B
+380,2014,Bangalore,2014-04-13,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,7,Dinesh Karthik,M.Chinnaswamy Stadium,Umpire A,Umpire B
+381,2014,Jaipur,2014-04-14,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat,wickets,0,Rajasthan Royals,0,9,Yashasvi Jaiswal,Sawai Mansingh Stadium,Umpire A,Umpire B
+382,2014,Bangalore,2014-04-15,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,bat,runs,0,Chennai Super Kings,62,0,MS Dhoni,M.Chinnaswamy Stadium,Umpire A,Umpire B
+383,2014,Mohali,2014-04-16,Punjab Kings,Chennai Super Kings,Chennai Super Kings,field,runs,0,Punjab Kings,46,0,Nicholas Pooran,Punjab Cricket Association Stadium,Umpire A,Umpire B
+384,2014,Jaipur,2014-04-17,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,wickets,0,Rajasthan Royals,0,2,Jos Buttler,Sawai Mansingh Stadium,Umpire A,Umpire B
+385,2014,Delhi,2014-04-18,Delhi Capitals,Mumbai Indians,Delhi Capitals,field,wickets,0,Delhi Capitals,0,3,Mitchell Marsh,Arun Jaitley Stadium,Umpire A,Umpire B
+386,2014,Mohali,2014-04-19,Punjab Kings,Delhi Capitals,Punjab Kings,bat,runs,0,Punjab Kings,35,0,Liam Livingstone,Punjab Cricket Association Stadium,Umpire A,Umpire B
+387,2014,Hyderabad,2014-04-20,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,bat,wickets,0,Sunrisers Hyderabad,0,7,Kane Williamson,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+388,2014,Delhi,2014-04-21,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,runs,0,Delhi Capitals,55,0,Rishabh Pant,Arun Jaitley Stadium,Umpire A,Umpire B
+389,2014,Mohali,2014-04-22,Punjab Kings,Rajasthan Royals,Punjab Kings,bat,wickets,0,Rajasthan Royals,0,6,Shimron Hetmyer,Punjab Cricket Association Stadium,Umpire A,Umpire B
+390,2014,Jaipur,2014-04-23,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,wickets,0,Chennai Super Kings,0,4,Faf du Plessis,Sawai Mansingh Stadium,Umpire A,Umpire B
+391,2014,Hyderabad,2014-04-24,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,runs,1,Delhi Capitals,41,0,Shikhar Dhawan,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+392,2014,Delhi,2014-04-25,Delhi Capitals,Punjab Kings,Delhi Capitals,bat,runs,1,Delhi Capitals,2,0,Axar Patel,Arun Jaitley Stadium,Umpire A,Umpire B
+393,2014,Mumbai,2014-04-26,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,bat,wickets,0,Royal Challengers Bangalore,0,4,Glenn Maxwell,Wankhede Stadium,Umpire A,Umpire B
+394,2014,Kolkata,2014-04-27,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,runs,0,Kolkata Knight Riders,14,0,Eoin Morgan,Eden Gardens,Umpire A,Umpire B
+395,2014,Jaipur,2014-04-28,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,runs,0,Rajasthan Royals,43,0,Yashasvi Jaiswal,Sawai Mansingh Stadium,Umpire A,Umpire B
+396,2014,Hyderabad,2014-04-29,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,12,0,Shubman Gill,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+397,2014,Mohali,2014-04-30,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,42,0,Jonny Bairstow,Punjab Cricket Association Stadium,Umpire A,Umpire B
+398,2014,Kolkata,2014-05-01,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,wickets,0,Punjab Kings,0,6,Chris Gayle,Eden Gardens,Umpire A,Umpire B
+399,2014,Bangalore,2014-05-02,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,bat,wickets,0,Royal Challengers Bangalore,0,1,Faf du Plessis,M.Chinnaswamy Stadium,Umpire A,Umpire B
+400,2014,Mumbai,2014-05-03,Mumbai Indians,Punjab Kings,Punjab Kings,field,runs,0,Mumbai Indians,8,0,Hardik Pandya,Wankhede Stadium,Umpire A,Umpire B
+401,2014,Kolkata,2014-05-04,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,38,0,Manish Pandey,Eden Gardens,Umpire A,Umpire B
+402,2014,Chennai,2014-05-05,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,20,0,Kane Williamson,MA Chidambaram Stadium,Umpire A,Umpire B
+403,2014,Mumbai,2014-05-06,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,6,0,Shubman Gill,Wankhede Stadium,Umpire A,Umpire B
+404,2014,Chennai,2014-05-07,Chennai Super Kings,Mumbai Indians,Mumbai Indians,bat,runs,0,Mumbai Indians,23,0,Ishan Kishan,MA Chidambaram Stadium,Umpire A,Umpire B
+405,2014,Mohali,2014-05-08,Punjab Kings,Mumbai Indians,Mumbai Indians,bat,runs,1,Mumbai Indians,53,0,Hardik Pandya,Punjab Cricket Association Stadium,Umpire A,Umpire B
+406,2014,Bangalore,2014-05-09,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,runs,0,Kolkata Knight Riders,14,0,Shubman Gill,M.Chinnaswamy Stadium,Umpire A,Umpire B
+407,2014,Chennai,2014-05-10,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,32,0,AB de Villiers,MA Chidambaram Stadium,Umpire A,Umpire B
+408,2014,Bangalore,2014-05-11,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,61,0,AB de Villiers,M.Chinnaswamy Stadium,Umpire A,Umpire B
+409,2014,Bangalore,2014-05-12,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,bat,wickets,0,Royal Challengers Bangalore,0,2,AB de Villiers,M.Chinnaswamy Stadium,Umpire A,Umpire B
+410,2014,Chennai,2014-05-13,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,wickets,0,Delhi Capitals,0,7,David Warner,MA Chidambaram Stadium,Umpire A,Umpire B
+411,2014,Kolkata,2014-05-14,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,bat,wickets,0,Royal Challengers Bangalore,0,9,Dinesh Karthik,Eden Gardens,Umpire A,Umpire B
+412,2014,Delhi,2014-05-15,Delhi Capitals,Rajasthan Royals,Delhi Capitals,field,runs,0,Rajasthan Royals,61,0,Shimron Hetmyer,Arun Jaitley Stadium,Umpire A,Umpire B
+413,2014,Kolkata,2014-05-16,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,wickets,0,Kolkata Knight Riders,0,4,Shubman Gill,Eden Gardens,Umpire A,Umpire B
+414,2014,Kolkata,2014-05-17,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,runs,1,Kolkata Knight Riders,51,0,Eoin Morgan,Eden Gardens,Umpire A,Umpire B
+415,2014,Bangalore,2014-05-18,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,runs,0,Royal Challengers Bangalore,6,0,AB de Villiers,M.Chinnaswamy Stadium,Umpire A,Umpire B
+416,2014,Mohali,2014-05-19,Punjab Kings,Rajasthan Royals,Punjab Kings,bat,runs,0,Punjab Kings,2,0,Mayank Agarwal,Punjab Cricket Association Stadium,Umpire A,Umpire B
+417,2014,Mumbai,2014-05-20,Mumbai Indians,Punjab Kings,Punjab Kings,field,runs,0,Mumbai Indians,4,0,Hardik Pandya,Wankhede Stadium,Umpire A,Umpire B
+418,2014,Chennai,2014-05-21,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,runs,0,Sunrisers Hyderabad,2,0,David Warner,MA Chidambaram Stadium,Umpire A,Umpire B
+419,2014,Kolkata,2014-05-22,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,runs,0,Kolkata Knight Riders,61,0,Shubman Gill,Eden Gardens,Umpire A,Umpire B
+420,2014,Delhi,2014-05-23,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,runs,0,Delhi Capitals,32,0,Axar Patel,Arun Jaitley Stadium,Umpire A,Umpire B
+421,2015,Chennai,2015-03-25,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,wickets,0,Chennai Super Kings,0,3,Ruturaj Gaikwad,MA Chidambaram Stadium,Umpire A,Umpire B
+422,2015,Mumbai,2015-03-26,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,wickets,0,Chennai Super Kings,0,3,Devon Conway,Wankhede Stadium,Umpire A,Umpire B
+423,2015,Chennai,2015-03-27,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,runs,0,Chennai Super Kings,1,0,MS Dhoni,MA Chidambaram Stadium,Umpire A,Umpire B
+424,2015,Delhi,2015-03-28,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,wickets,0,Delhi Capitals,0,8,Rishabh Pant,Arun Jaitley Stadium,Umpire A,Umpire B
+425,2015,Mohali,2015-03-29,Punjab Kings,Rajasthan Royals,Punjab Kings,field,runs,0,Rajasthan Royals,7,0,Sanju Samson,Punjab Cricket Association Stadium,Umpire A,Umpire B
+426,2015,Chennai,2015-03-30,Chennai Super Kings,Punjab Kings,Chennai Super Kings,bat,runs,0,Chennai Super Kings,8,0,MS Dhoni,MA Chidambaram Stadium,Umpire A,Umpire B
+427,2015,Kolkata,2015-03-31,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,wickets,0,Mumbai Indians,0,3,Rohit Sharma,Eden Gardens,Umpire A,Umpire B
+428,2015,Jaipur,2015-04-01,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,field,runs,0,Chennai Super Kings,49,0,Devon Conway,Sawai Mansingh Stadium,Umpire A,Umpire B
+429,2015,Delhi,2015-04-02,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,bat,wickets,0,Delhi Capitals,0,9,Rishabh Pant,Arun Jaitley Stadium,Umpire A,Umpire B
+430,2015,Bangalore,2015-04-03,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,2,Glenn Maxwell,M.Chinnaswamy Stadium,Umpire A,Umpire B
+431,2015,Delhi,2015-04-04,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,46,0,Glenn Maxwell,Arun Jaitley Stadium,Umpire A,Umpire B
+432,2015,Delhi,2015-04-05,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,wickets,0,Delhi Capitals,0,6,Axar Patel,Arun Jaitley Stadium,Umpire A,Umpire B
+433,2015,Kolkata,2015-04-06,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,4,0,Andre Russell,Eden Gardens,Umpire A,Umpire B
+434,2015,Mumbai,2015-04-07,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat,runs,0,Chennai Super Kings,6,0,MS Dhoni,Wankhede Stadium,Umpire A,Umpire B
+435,2015,Jaipur,2015-04-08,Rajasthan Royals,Punjab Kings,Punjab Kings,bat,wickets,0,Rajasthan Royals,0,4,Jos Buttler,Sawai Mansingh Stadium,Umpire A,Umpire B
+436,2015,Jaipur,2015-04-09,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,runs,0,Kolkata Knight Riders,22,0,Venkatesh Iyer,Sawai Mansingh Stadium,Umpire A,Umpire B
+437,2015,Jaipur,2015-04-10,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,wickets,0,Rajasthan Royals,0,2,Devdutt Padikkal,Sawai Mansingh Stadium,Umpire A,Umpire B
+438,2015,Chennai,2015-04-11,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,field,wickets,0,Chennai Super Kings,0,3,Devon Conway,MA Chidambaram Stadium,Umpire A,Umpire B
+439,2015,Hyderabad,2015-04-12,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,wickets,0,Rajasthan Royals,0,8,Sanju Samson,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+440,2015,Kolkata,2015-04-13,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,wickets,0,Chennai Super Kings,0,2,Ambati Rayudu,Eden Gardens,Umpire A,Umpire B
+441,2015,Hyderabad,2015-04-14,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,70,0,Andre Russell,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+442,2015,Delhi,2015-04-15,Delhi Capitals,Rajasthan Royals,Delhi Capitals,bat,wickets,0,Rajasthan Royals,0,5,Shimron Hetmyer,Arun Jaitley Stadium,Umpire A,Umpire B
+443,2015,Mumbai,2015-04-16,Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,wickets,1,Chennai Super Kings,0,4,Ambati Rayudu,Wankhede Stadium,Umpire A,Umpire B
+444,2015,Mumbai,2015-04-17,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,27,0,Jonny Bairstow,Wankhede Stadium,Umpire A,Umpire B
+445,2015,Mohali,2015-04-18,Punjab Kings,Delhi Capitals,Punjab Kings,bat,wickets,0,Delhi Capitals,0,8,David Warner,Punjab Cricket Association Stadium,Umpire A,Umpire B
+446,2015,Chennai,2015-04-19,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,runs,0,Chennai Super Kings,13,0,Ambati Rayudu,MA Chidambaram Stadium,Umpire A,Umpire B
+447,2015,Hyderabad,2015-04-20,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,field,runs,0,Punjab Kings,4,0,KL Rahul,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+448,2015,Mumbai,2015-04-21,Mumbai Indians,Punjab Kings,Punjab Kings,bat,runs,0,Punjab Kings,21,0,Chris Gayle,Wankhede Stadium,Umpire A,Umpire B
+449,2015,Chennai,2015-04-22,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,runs,0,Chennai Super Kings,1,0,Ambati Rayudu,MA Chidambaram Stadium,Umpire A,Umpire B
+450,2015,Jaipur,2015-04-23,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,runs,0,Rajasthan Royals,50,0,Jos Buttler,Sawai Mansingh Stadium,Umpire A,Umpire B
+451,2015,Bangalore,2015-04-24,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,bat,runs,0,Punjab Kings,24,0,Liam Livingstone,M.Chinnaswamy Stadium,Umpire A,Umpire B
+452,2015,Kolkata,2015-04-25,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,wickets,0,Sunrisers Hyderabad,0,9,David Warner,Eden Gardens,Umpire A,Umpire B
+453,2015,Delhi,2015-04-26,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,10,0,Dinesh Karthik,Arun Jaitley Stadium,Umpire A,Umpire B
+454,2015,Kolkata,2015-04-27,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,field,wickets,0,Kolkata Knight Riders,0,6,Andre Russell,Eden Gardens,Umpire A,Umpire B
+455,2015,Hyderabad,2015-04-28,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field,wickets,0,Delhi Capitals,0,5,Shikhar Dhawan,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+456,2015,Kolkata,2015-04-29,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,wickets,0,Kolkata Knight Riders,0,9,Dinesh Karthik,Eden Gardens,Umpire A,Umpire B
+457,2015,Kolkata,2015-04-30,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,wickets,0,Chennai Super Kings,0,5,MS Dhoni,Eden Gardens,Umpire A,Umpire B
+458,2015,Kolkata,2015-05-01,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,bat,wickets,0,Kolkata Knight Riders,0,3,Eoin Morgan,Eden Gardens,Umpire A,Umpire B
+459,2015,Hyderabad,2015-05-02,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,bat,runs,0,Delhi Capitals,16,0,David Warner,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+460,2015,Mohali,2015-05-03,Punjab Kings,Delhi Capitals,Punjab Kings,field,wickets,0,Punjab Kings,0,1,Mayank Agarwal,Punjab Cricket Association Stadium,Umpire A,Umpire B
+461,2015,Kolkata,2015-05-04,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,bat,runs,0,Mumbai Indians,52,0,Kieron Pollard,Eden Gardens,Umpire A,Umpire B
+462,2015,Kolkata,2015-05-05,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,runs,0,Rajasthan Royals,26,0,Yashasvi Jaiswal,Eden Gardens,Umpire A,Umpire B
+463,2015,Mumbai,2015-05-06,Mumbai Indians,Punjab Kings,Mumbai Indians,bat,runs,0,Mumbai Indians,65,0,Suryakumar Yadav,Wankhede Stadium,Umpire A,Umpire B
+464,2015,Chennai,2015-05-07,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,wickets,0,Chennai Super Kings,0,6,Ruturaj Gaikwad,MA Chidambaram Stadium,Umpire A,Umpire B
+465,2015,Bangalore,2015-05-08,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,runs,0,Royal Challengers Bangalore,41,0,Dinesh Karthik,M.Chinnaswamy Stadium,Umpire A,Umpire B
+466,2015,Hyderabad,2015-05-09,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,field,wickets,0,Sunrisers Hyderabad,0,5,Manish Pandey,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+467,2015,Bangalore,2015-05-10,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,field,runs,0,Chennai Super Kings,28,0,Faf du Plessis,M.Chinnaswamy Stadium,Umpire A,Umpire B
+468,2015,Mumbai,2015-05-11,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat,runs,0,Chennai Super Kings,28,0,MS Dhoni,Wankhede Stadium,Umpire A,Umpire B
+469,2015,Mohali,2015-05-12,Punjab Kings,Chennai Super Kings,Punjab Kings,bat,wickets,1,Chennai Super Kings,0,6,Ruturaj Gaikwad,Punjab Cricket Association Stadium,Umpire A,Umpire B
+470,2015,Chennai,2015-05-13,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,runs,0,Chennai Super Kings,25,0,Ruturaj Gaikwad,MA Chidambaram Stadium,Umpire A,Umpire B
+471,2015,Kolkata,2015-05-14,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,wickets,0,Sunrisers Hyderabad,0,2,David Warner,Eden Gardens,Umpire A,Umpire B
+472,2015,Jaipur,2015-05-15,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,24,0,Andre Russell,Sawai Mansingh Stadium,Umpire A,Umpire B
+473,2015,Jaipur,2015-05-16,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,68,0,Dinesh Karthik,Sawai Mansingh Stadium,Umpire A,Umpire B
+474,2015,Kolkata,2015-05-17,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,wickets,0,Chennai Super Kings,0,5,Devon Conway,Eden Gardens,Umpire A,Umpire B
+475,2015,Chennai,2015-05-18,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,runs,0,Mumbai Indians,2,0,Rohit Sharma,MA Chidambaram Stadium,Umpire A,Umpire B
+476,2015,Chennai,2015-05-19,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,wickets,0,Chennai Super Kings,0,7,Ruturaj Gaikwad,MA Chidambaram Stadium,Umpire A,Umpire B
+477,2015,Jaipur,2015-05-20,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,field,wickets,1,Rajasthan Royals,0,4,Devdutt Padikkal,Sawai Mansingh Stadium,Umpire A,Umpire B
+478,2015,Delhi,2015-05-21,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,wickets,0,Delhi Capitals,0,2,Mitchell Marsh,Arun Jaitley Stadium,Umpire A,Umpire B
+479,2015,Mohali,2015-05-22,Punjab Kings,Chennai Super Kings,Chennai Super Kings,bat,runs,0,Chennai Super Kings,4,0,Devon Conway,Punjab Cricket Association Stadium,Umpire A,Umpire B
+480,2015,Mohali,2015-05-23,Punjab Kings,Chennai Super Kings,Punjab Kings,bat,runs,0,Punjab Kings,10,0,Chris Gayle,Punjab Cricket Association Stadium,Umpire A,Umpire B
+481,2016,Chennai,2016-03-25,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,wickets,0,Kolkata Knight Riders,0,8,Eoin Morgan,MA Chidambaram Stadium,Umpire A,Umpire B
+482,2016,Chennai,2016-03-26,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,wickets,0,Chennai Super Kings,0,6,Devon Conway,MA Chidambaram Stadium,Umpire A,Umpire B
+483,2016,Bangalore,2016-03-27,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,wickets,0,Kolkata Knight Riders,0,8,Eoin Morgan,M.Chinnaswamy Stadium,Umpire A,Umpire B
+484,2016,Mumbai,2016-03-28,Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,wickets,0,Chennai Super Kings,0,6,Ambati Rayudu,Wankhede Stadium,Umpire A,Umpire B
+485,2016,Kolkata,2016-03-29,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,runs,1,Kolkata Knight Riders,39,0,Andre Russell,Eden Gardens,Umpire A,Umpire B
+486,2016,Kolkata,2016-03-30,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,field,runs,0,Punjab Kings,25,0,KL Rahul,Eden Gardens,Umpire A,Umpire B
+487,2016,Bangalore,2016-03-31,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,bat,runs,1,Royal Challengers Bangalore,39,0,AB de Villiers,M.Chinnaswamy Stadium,Umpire A,Umpire B
+488,2016,Bangalore,2016-04-01,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,field,runs,0,Mumbai Indians,41,0,Ishan Kishan,M.Chinnaswamy Stadium,Umpire A,Umpire B
+489,2016,Delhi,2016-04-02,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,bat,runs,0,Delhi Capitals,52,0,Axar Patel,Arun Jaitley Stadium,Umpire A,Umpire B
+490,2016,Hyderabad,2016-04-03,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,wickets,0,Sunrisers Hyderabad,0,9,David Warner,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+491,2016,Jaipur,2016-04-04,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,runs,0,Rajasthan Royals,14,0,Sanju Samson,Sawai Mansingh Stadium,Umpire A,Umpire B
+492,2016,Delhi,2016-04-05,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,wickets,0,Rajasthan Royals,0,5,Devdutt Padikkal,Arun Jaitley Stadium,Umpire A,Umpire B
+493,2016,Mohali,2016-04-06,Punjab Kings,Mumbai Indians,Mumbai Indians,field,runs,0,Punjab Kings,33,0,Liam Livingstone,Punjab Cricket Association Stadium,Umpire A,Umpire B
+494,2016,Jaipur,2016-04-07,Rajasthan Royals,Mumbai Indians,Mumbai Indians,bat,runs,0,Mumbai Indians,19,0,Hardik Pandya,Sawai Mansingh Stadium,Umpire A,Umpire B
+495,2016,Delhi,2016-04-08,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,runs,0,Delhi Capitals,3,0,Axar Patel,Arun Jaitley Stadium,Umpire A,Umpire B
+496,2016,Chennai,2016-04-09,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,field,runs,1,Rajasthan Royals,57,0,Devdutt Padikkal,MA Chidambaram Stadium,Umpire A,Umpire B
+497,2016,Hyderabad,2016-04-10,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,19,0,AB de Villiers,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+498,2016,Jaipur,2016-04-11,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,wickets,0,Rajasthan Royals,0,9,Sanju Samson,Sawai Mansingh Stadium,Umpire A,Umpire B
+499,2016,Delhi,2016-04-12,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,29,0,Nicholas Pooran,Arun Jaitley Stadium,Umpire A,Umpire B
+500,2016,Mumbai,2016-04-13,Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,wickets,0,Chennai Super Kings,0,4,MS Dhoni,Wankhede Stadium,Umpire A,Umpire B
+501,2016,Hyderabad,2016-04-14,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field,runs,0,Sunrisers Hyderabad,15,0,Nicholas Pooran,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+502,2016,Jaipur,2016-04-15,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,runs,0,Rajasthan Royals,24,0,Shimron Hetmyer,Sawai Mansingh Stadium,Umpire A,Umpire B
+503,2016,Mohali,2016-04-16,Punjab Kings,Chennai Super Kings,Chennai Super Kings,field,runs,0,Punjab Kings,13,0,Chris Gayle,Punjab Cricket Association Stadium,Umpire A,Umpire B
+504,2016,Chennai,2016-04-17,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,12,0,Dinesh Karthik,MA Chidambaram Stadium,Umpire A,Umpire B
+505,2016,Kolkata,2016-04-18,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,40,0,Andre Russell,Eden Gardens,Umpire A,Umpire B
+506,2016,Mumbai,2016-04-19,Mumbai Indians,Rajasthan Royals,Mumbai Indians,field,runs,0,Rajasthan Royals,30,0,Jos Buttler,Wankhede Stadium,Umpire A,Umpire B
+507,2016,Mumbai,2016-04-20,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,runs,0,Mumbai Indians,65,0,Hardik Pandya,Wankhede Stadium,Umpire A,Umpire B
+508,2016,Hyderabad,2016-04-21,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,field,runs,0,Kolkata Knight Riders,38,0,Dinesh Karthik,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+509,2016,Jaipur,2016-04-22,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,runs,0,Delhi Capitals,5,0,Mitchell Marsh,Sawai Mansingh Stadium,Umpire A,Umpire B
+510,2016,Delhi,2016-04-23,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,field,wickets,0,Delhi Capitals,0,2,Shikhar Dhawan,Arun Jaitley Stadium,Umpire A,Umpire B
+511,2016,Hyderabad,2016-04-24,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,runs,0,Sunrisers Hyderabad,31,0,Nicholas Pooran,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+512,2016,Kolkata,2016-04-25,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,wickets,0,Mumbai Indians,0,3,Hardik Pandya,Eden Gardens,Umpire A,Umpire B
+513,2016,Delhi,2016-04-26,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,runs,0,Delhi Capitals,33,0,Mitchell Marsh,Arun Jaitley Stadium,Umpire A,Umpire B
+514,2016,Kolkata,2016-04-27,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,field,runs,0,Royal Challengers Bangalore,6,0,Glenn Maxwell,Eden Gardens,Umpire A,Umpire B
+515,2016,Delhi,2016-04-28,Delhi Capitals,Rajasthan Royals,Delhi Capitals,field,runs,0,Rajasthan Royals,43,0,Jos Buttler,Arun Jaitley Stadium,Umpire A,Umpire B
+516,2016,Delhi,2016-04-29,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,runs,0,Sunrisers Hyderabad,39,0,Kane Williamson,Arun Jaitley Stadium,Umpire A,Umpire B
+517,2016,Hyderabad,2016-04-30,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,runs,0,Sunrisers Hyderabad,1,0,Manish Pandey,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+518,2016,Hyderabad,2016-05-01,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,2,Dinesh Karthik,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+519,2016,Chennai,2016-05-02,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,runs,0,Kolkata Knight Riders,16,0,Andre Russell,MA Chidambaram Stadium,Umpire A,Umpire B
+520,2016,Mumbai,2016-05-03,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,wickets,0,Rajasthan Royals,0,6,Shimron Hetmyer,Wankhede Stadium,Umpire A,Umpire B
+521,2016,Mohali,2016-05-04,Punjab Kings,Chennai Super Kings,Punjab Kings,bat,runs,0,Punjab Kings,52,0,Mayank Agarwal,Punjab Cricket Association Stadium,Umpire A,Umpire B
+522,2016,Hyderabad,2016-05-05,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,field,runs,0,Punjab Kings,30,0,Mayank Agarwal,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+523,2016,Bangalore,2016-05-06,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,7,Faf du Plessis,M.Chinnaswamy Stadium,Umpire A,Umpire B
+524,2016,Jaipur,2016-05-07,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,runs,0,Mumbai Indians,56,0,Suryakumar Yadav,Sawai Mansingh Stadium,Umpire A,Umpire B
+525,2016,Kolkata,2016-05-08,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,7,0,Eoin Morgan,Eden Gardens,Umpire A,Umpire B
+526,2016,Delhi,2016-05-09,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,wickets,0,Chennai Super Kings,0,3,MS Dhoni,Arun Jaitley Stadium,Umpire A,Umpire B
+527,2016,Delhi,2016-05-10,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,runs,0,Delhi Capitals,12,0,David Warner,Arun Jaitley Stadium,Umpire A,Umpire B
+528,2016,Hyderabad,2016-05-11,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,11,0,Jonny Bairstow,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+529,2016,Mumbai,2016-05-12,Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,wickets,0,Chennai Super Kings,0,1,Ruturaj Gaikwad,Wankhede Stadium,Umpire A,Umpire B
+530,2016,Chennai,2016-05-13,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,field,runs,0,Royal Challengers Bangalore,27,0,Glenn Maxwell,MA Chidambaram Stadium,Umpire A,Umpire B
+531,2016,Mumbai,2016-05-14,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,runs,0,Mumbai Indians,86,0,Rohit Sharma,Wankhede Stadium,Umpire A,Umpire B
+532,2016,Jaipur,2016-05-15,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,runs,0,Kolkata Knight Riders,69,0,Venkatesh Iyer,Sawai Mansingh Stadium,Umpire A,Umpire B
+533,2016,Kolkata,2016-05-16,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,field,runs,0,Sunrisers Hyderabad,25,0,David Warner,Eden Gardens,Umpire A,Umpire B
+534,2016,Delhi,2016-05-17,Delhi Capitals,Punjab Kings,Delhi Capitals,field,wickets,0,Delhi Capitals,0,2,Mitchell Marsh,Arun Jaitley Stadium,Umpire A,Umpire B
+535,2016,Chennai,2016-05-18,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,field,wickets,0,Chennai Super Kings,0,4,Devon Conway,MA Chidambaram Stadium,Umpire A,Umpire B
+536,2016,Kolkata,2016-05-19,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,3,Faf du Plessis,Eden Gardens,Umpire A,Umpire B
+537,2016,Kolkata,2016-05-20,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,38,0,David Warner,Eden Gardens,Umpire A,Umpire B
+538,2016,Chennai,2016-05-21,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat,runs,0,Rajasthan Royals,38,0,Shimron Hetmyer,MA Chidambaram Stadium,Umpire A,Umpire B
+539,2016,Chennai,2016-05-22,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,wickets,0,Chennai Super Kings,0,4,Devon Conway,MA Chidambaram Stadium,Umpire A,Umpire B
+540,2016,Delhi,2016-05-23,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,bat,runs,0,Delhi Capitals,20,0,Shikhar Dhawan,Arun Jaitley Stadium,Umpire A,Umpire B
+541,2017,Hyderabad,2017-03-25,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,runs,0,Sunrisers Hyderabad,9,0,David Warner,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+542,2017,Mumbai,2017-03-26,Mumbai Indians,Punjab Kings,Mumbai Indians,field,wickets,0,Mumbai Indians,0,6,Kieron Pollard,Wankhede Stadium,Umpire A,Umpire B
+543,2017,Delhi,2017-03-27,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,runs,0,Delhi Capitals,6,0,Axar Patel,Arun Jaitley Stadium,Umpire A,Umpire B
+544,2017,Jaipur,2017-03-28,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,runs,0,Rajasthan Royals,23,0,Jos Buttler,Sawai Mansingh Stadium,Umpire A,Umpire B
+545,2017,Chennai,2017-03-29,Chennai Super Kings,Punjab Kings,Chennai Super Kings,bat,runs,0,Chennai Super Kings,7,0,Faf du Plessis,MA Chidambaram Stadium,Umpire A,Umpire B
+546,2017,Mohali,2017-03-30,Punjab Kings,Rajasthan Royals,Rajasthan Royals,bat,runs,0,Rajasthan Royals,7,0,Yashasvi Jaiswal,Punjab Cricket Association Stadium,Umpire A,Umpire B
+547,2017,Mumbai,2017-03-31,Mumbai Indians,Rajasthan Royals,Mumbai Indians,field,runs,0,Rajasthan Royals,21,0,Sanju Samson,Wankhede Stadium,Umpire A,Umpire B
+548,2017,Jaipur,2017-04-01,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,runs,0,Kolkata Knight Riders,24,0,Shubman Gill,Sawai Mansingh Stadium,Umpire A,Umpire B
+549,2017,Kolkata,2017-04-02,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,field,runs,0,Sunrisers Hyderabad,53,0,Kane Williamson,Eden Gardens,Umpire A,Umpire B
+550,2017,Mohali,2017-04-03,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,19,0,Dinesh Karthik,Punjab Cricket Association Stadium,Umpire A,Umpire B
+551,2017,Mumbai,2017-04-04,Mumbai Indians,Punjab Kings,Mumbai Indians,field,runs,0,Punjab Kings,91,0,Mayank Agarwal,Wankhede Stadium,Umpire A,Umpire B
+552,2017,Chennai,2017-04-05,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat,runs,0,Rajasthan Royals,53,0,Yashasvi Jaiswal,MA Chidambaram Stadium,Umpire A,Umpire B
+553,2017,Mumbai,2017-04-06,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,runs,0,Mumbai Indians,53,0,Rohit Sharma,Wankhede Stadium,Umpire A,Umpire B
+554,2017,Mohali,2017-04-07,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,44,0,Andre Russell,Punjab Cricket Association Stadium,Umpire A,Umpire B
+555,2017,Hyderabad,2017-04-08,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,bat,wickets,0,Mumbai Indians,0,7,Kieron Pollard,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+556,2017,Mumbai,2017-04-09,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,bat,wickets,0,Mumbai Indians,0,8,Suryakumar Yadav,Wankhede Stadium,Umpire A,Umpire B
+557,2017,Mumbai,2017-04-10,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,runs,0,Mumbai Indians,15,0,Kieron Pollard,Wankhede Stadium,Umpire A,Umpire B
+558,2017,Mohali,2017-04-11,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,runs,0,Punjab Kings,3,0,Mayank Agarwal,Punjab Cricket Association Stadium,Umpire A,Umpire B
+559,2017,Mumbai,2017-04-12,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,runs,0,Mumbai Indians,58,0,Rohit Sharma,Wankhede Stadium,Umpire A,Umpire B
+560,2017,Bangalore,2017-04-13,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,bat,wickets,0,Royal Challengers Bangalore,0,5,AB de Villiers,M.Chinnaswamy Stadium,Umpire A,Umpire B
+561,2017,Chennai,2017-04-14,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,field,runs,0,Rajasthan Royals,4,0,Jos Buttler,MA Chidambaram Stadium,Umpire A,Umpire B
+562,2017,Hyderabad,2017-04-15,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,46,0,Jonny Bairstow,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+563,2017,Mohali,2017-04-16,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,field,runs,0,Sunrisers Hyderabad,66,0,David Warner,Punjab Cricket Association Stadium,Umpire A,Umpire B
+564,2017,Jaipur,2017-04-17,Rajasthan Royals,Punjab Kings,Punjab Kings,bat,runs,0,Punjab Kings,31,0,Mayank Agarwal,Sawai Mansingh Stadium,Umpire A,Umpire B
+565,2017,Bangalore,2017-04-18,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,wickets,1,Mumbai Indians,0,7,Ishan Kishan,M.Chinnaswamy Stadium,Umpire A,Umpire B
+566,2017,Delhi,2017-04-19,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,runs,0,Delhi Capitals,5,0,David Warner,Arun Jaitley Stadium,Umpire A,Umpire B
+567,2017,Jaipur,2017-04-20,Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,runs,0,Rajasthan Royals,31,0,Shimron Hetmyer,Sawai Mansingh Stadium,Umpire A,Umpire B
+568,2017,Kolkata,2017-04-21,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,wickets,1,Chennai Super Kings,0,3,Ruturaj Gaikwad,Eden Gardens,Umpire A,Umpire B
+569,2017,Hyderabad,2017-04-22,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field,runs,0,Sunrisers Hyderabad,59,0,Jonny Bairstow,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+570,2017,Delhi,2017-04-23,Delhi Capitals,Rajasthan Royals,Delhi Capitals,bat,runs,0,Delhi Capitals,4,0,David Warner,Arun Jaitley Stadium,Umpire A,Umpire B
+571,2017,Mumbai,2017-04-24,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,wickets,1,Mumbai Indians,0,3,Suryakumar Yadav,Wankhede Stadium,Umpire A,Umpire B
+572,2017,Bangalore,2017-04-25,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,bat,runs,0,Rajasthan Royals,2,0,Sanju Samson,M.Chinnaswamy Stadium,Umpire A,Umpire B
+573,2017,Hyderabad,2017-04-26,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,4,0,Nicholas Pooran,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+574,2017,Jaipur,2017-04-27,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,bat,runs,0,Chennai Super Kings,18,0,Ambati Rayudu,Sawai Mansingh Stadium,Umpire A,Umpire B
+575,2017,Jaipur,2017-04-28,Rajasthan Royals,Punjab Kings,Punjab Kings,bat,runs,0,Punjab Kings,58,0,Chris Gayle,Sawai Mansingh Stadium,Umpire A,Umpire B
+576,2017,Kolkata,2017-04-29,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,field,runs,0,Delhi Capitals,36,0,Mitchell Marsh,Eden Gardens,Umpire A,Umpire B
+577,2017,Kolkata,2017-04-30,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,field,runs,0,Rajasthan Royals,25,0,Sanju Samson,Eden Gardens,Umpire A,Umpire B
+578,2017,Bangalore,2017-05-01,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,field,runs,0,Chennai Super Kings,18,0,Devon Conway,M.Chinnaswamy Stadium,Umpire A,Umpire B
+579,2017,Delhi,2017-05-02,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,bat,wickets,0,Delhi Capitals,0,6,David Warner,Arun Jaitley Stadium,Umpire A,Umpire B
+580,2017,Mumbai,2017-05-03,Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,runs,0,Chennai Super Kings,35,0,Faf du Plessis,Wankhede Stadium,Umpire A,Umpire B
+581,2017,Hyderabad,2017-05-04,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,bat,wickets,0,Sunrisers Hyderabad,0,3,Nicholas Pooran,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+582,2017,Bangalore,2017-05-05,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,17,0,Venkatesh Iyer,M.Chinnaswamy Stadium,Umpire A,Umpire B
+583,2017,Hyderabad,2017-05-06,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,wickets,0,Sunrisers Hyderabad,0,9,Nicholas Pooran,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+584,2017,Mumbai,2017-05-07,Mumbai Indians,Punjab Kings,Punjab Kings,field,runs,0,Mumbai Indians,23,0,Kieron Pollard,Wankhede Stadium,Umpire A,Umpire B
+585,2017,Kolkata,2017-05-08,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,runs,0,Kolkata Knight Riders,1,0,Shubman Gill,Eden Gardens,Umpire A,Umpire B
+586,2017,Jaipur,2017-05-09,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,17,0,Glenn Maxwell,Sawai Mansingh Stadium,Umpire A,Umpire B
+587,2017,Mohali,2017-05-10,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,12,0,Shubman Gill,Punjab Cricket Association Stadium,Umpire A,Umpire B
+588,2017,Chennai,2017-05-11,Chennai Super Kings,Punjab Kings,Chennai Super Kings,bat,wickets,0,Punjab Kings,0,4,Mayank Agarwal,MA Chidambaram Stadium,Umpire A,Umpire B
+589,2017,Jaipur,2017-05-12,Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,wickets,0,Rajasthan Royals,0,2,Jos Buttler,Sawai Mansingh Stadium,Umpire A,Umpire B
+590,2017,Mumbai,2017-05-13,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,13,0,Shubman Gill,Wankhede Stadium,Umpire A,Umpire B
+591,2017,Bangalore,2017-05-14,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,bat,wickets,0,Rajasthan Royals,0,5,Devdutt Padikkal,M.Chinnaswamy Stadium,Umpire A,Umpire B
+592,2017,Jaipur,2017-05-15,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,runs,0,Kolkata Knight Riders,61,0,Dinesh Karthik,Sawai Mansingh Stadium,Umpire A,Umpire B
+593,2017,Mumbai,2017-05-16,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,bat,wickets,0,Sunrisers Hyderabad,0,2,Nicholas Pooran,Wankhede Stadium,Umpire A,Umpire B
+594,2017,Chennai,2017-05-17,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,wickets,0,Chennai Super Kings,0,5,Ambati Rayudu,MA Chidambaram Stadium,Umpire A,Umpire B
+595,2017,Jaipur,2017-05-18,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,runs,0,Kolkata Knight Riders,41,0,Venkatesh Iyer,Sawai Mansingh Stadium,Umpire A,Umpire B
+596,2017,Bangalore,2017-05-19,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,40,0,Manish Pandey,M.Chinnaswamy Stadium,Umpire A,Umpire B
+597,2017,Mumbai,2017-05-20,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,wickets,0,Delhi Capitals,0,1,Mitchell Marsh,Wankhede Stadium,Umpire A,Umpire B
+598,2017,Jaipur,2017-05-21,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,wickets,0,Rajasthan Royals,0,4,Yashasvi Jaiswal,Sawai Mansingh Stadium,Umpire A,Umpire B
+599,2017,Kolkata,2017-05-22,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,wickets,0,Punjab Kings,0,3,Chris Gayle,Eden Gardens,Umpire A,Umpire B
+600,2017,Kolkata,2017-05-23,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,wickets,0,Kolkata Knight Riders,0,9,Shubman Gill,Eden Gardens,Umpire A,Umpire B
+601,2018,Delhi,2018-03-25,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,runs,0,Delhi Capitals,20,0,David Warner,Arun Jaitley Stadium,Umpire A,Umpire B
+602,2018,Chennai,2018-03-26,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,bat,wickets,0,Royal Challengers Bangalore,0,6,Glenn Maxwell,MA Chidambaram Stadium,Umpire A,Umpire B
+603,2018,Delhi,2018-03-27,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,runs,0,Sunrisers Hyderabad,8,0,Jonny Bairstow,Arun Jaitley Stadium,Umpire A,Umpire B
+604,2018,Bangalore,2018-03-28,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,8,0,Faf du Plessis,M.Chinnaswamy Stadium,Umpire A,Umpire B
+605,2018,Delhi,2018-03-29,Delhi Capitals,Rajasthan Royals,Delhi Capitals,field,wickets,0,Delhi Capitals,0,8,Shikhar Dhawan,Arun Jaitley Stadium,Umpire A,Umpire B
+606,2018,Delhi,2018-03-30,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,bat,wickets,0,Kolkata Knight Riders,0,2,Venkatesh Iyer,Arun Jaitley Stadium,Umpire A,Umpire B
+607,2018,Kolkata,2018-03-31,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,bat,wickets,0,Royal Challengers Bangalore,0,1,Virat Kohli,Eden Gardens,Umpire A,Umpire B
+608,2018,Jaipur,2018-04-01,Rajasthan Royals,Punjab Kings,Rajasthan Royals,bat,wickets,0,Punjab Kings,0,9,Liam Livingstone,Sawai Mansingh Stadium,Umpire A,Umpire B
+609,2018,Mohali,2018-04-02,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,wickets,0,Sunrisers Hyderabad,0,4,Nicholas Pooran,Punjab Cricket Association Stadium,Umpire A,Umpire B
+610,2018,Delhi,2018-04-03,Delhi Capitals,Chennai Super Kings,Delhi Capitals,field,wickets,0,Delhi Capitals,0,6,David Warner,Arun Jaitley Stadium,Umpire A,Umpire B
+611,2018,Bangalore,2018-04-04,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,3,Dinesh Karthik,M.Chinnaswamy Stadium,Umpire A,Umpire B
+612,2018,Bangalore,2018-04-05,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,runs,0,Royal Challengers Bangalore,11,0,Faf du Plessis,M.Chinnaswamy Stadium,Umpire A,Umpire B
+613,2018,Kolkata,2018-04-06,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,bat,runs,0,Mumbai Indians,7,0,Ishan Kishan,Eden Gardens,Umpire A,Umpire B
+614,2018,Hyderabad,2018-04-07,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,12,0,Eoin Morgan,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+615,2018,Chennai,2018-04-08,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,wickets,0,Sunrisers Hyderabad,0,9,Jonny Bairstow,MA Chidambaram Stadium,Umpire A,Umpire B
+616,2018,Jaipur,2018-04-09,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,field,runs,0,Royal Challengers Bangalore,27,0,AB de Villiers,Sawai Mansingh Stadium,Umpire A,Umpire B
+617,2018,Jaipur,2018-04-10,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,1,AB de Villiers,Sawai Mansingh Stadium,Umpire A,Umpire B
+618,2018,Mohali,2018-04-11,Punjab Kings,Chennai Super Kings,Punjab Kings,field,wickets,0,Punjab Kings,0,4,Mayank Agarwal,Punjab Cricket Association Stadium,Umpire A,Umpire B
+619,2018,Hyderabad,2018-04-12,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,54,0,Manish Pandey,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+620,2018,Chennai,2018-04-13,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,wickets,0,Kolkata Knight Riders,0,4,Andre Russell,MA Chidambaram Stadium,Umpire A,Umpire B
+621,2018,Mumbai,2018-04-14,Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,runs,0,Mumbai Indians,5,0,Kieron Pollard,Wankhede Stadium,Umpire A,Umpire B
+622,2018,Mumbai,2018-04-15,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,runs,0,Mumbai Indians,19,0,Ishan Kishan,Wankhede Stadium,Umpire A,Umpire B
+623,2018,Jaipur,2018-04-16,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,runs,0,Delhi Capitals,22,0,David Warner,Sawai Mansingh Stadium,Umpire A,Umpire B
+624,2018,Mohali,2018-04-17,Punjab Kings,Delhi Capitals,Delhi Capitals,bat,runs,0,Delhi Capitals,25,0,Axar Patel,Punjab Cricket Association Stadium,Umpire A,Umpire B
+625,2018,Bangalore,2018-04-18,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,field,runs,0,Rajasthan Royals,47,0,Yashasvi Jaiswal,M.Chinnaswamy Stadium,Umpire A,Umpire B
+626,2018,Mohali,2018-04-19,Punjab Kings,Delhi Capitals,Punjab Kings,bat,wickets,0,Delhi Capitals,0,7,Rishabh Pant,Punjab Cricket Association Stadium,Umpire A,Umpire B
+627,2018,Mumbai,2018-04-20,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat,wickets,0,Mumbai Indians,0,2,Kieron Pollard,Wankhede Stadium,Umpire A,Umpire B
+628,2018,Mumbai,2018-04-21,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,runs,0,Mumbai Indians,59,0,Ishan Kishan,Wankhede Stadium,Umpire A,Umpire B
+629,2018,Mumbai,2018-04-22,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,runs,0,Mumbai Indians,32,0,Rohit Sharma,Wankhede Stadium,Umpire A,Umpire B
+630,2018,Jaipur,2018-04-23,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,wickets,0,Chennai Super Kings,0,2,Devon Conway,Sawai Mansingh Stadium,Umpire A,Umpire B
+631,2018,Mohali,2018-04-24,Punjab Kings,Rajasthan Royals,Punjab Kings,field,runs,0,Rajasthan Royals,18,0,Shimron Hetmyer,Punjab Cricket Association Stadium,Umpire A,Umpire B
+632,2018,Jaipur,2018-04-25,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,bat,runs,0,Rajasthan Royals,39,0,Sanju Samson,Sawai Mansingh Stadium,Umpire A,Umpire B
+633,2018,Mumbai,2018-04-26,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,field,runs,0,Kolkata Knight Riders,43,0,Shubman Gill,Wankhede Stadium,Umpire A,Umpire B
+634,2018,Bangalore,2018-04-27,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,runs,0,Royal Challengers Bangalore,25,0,Faf du Plessis,M.Chinnaswamy Stadium,Umpire A,Umpire B
+635,2018,Hyderabad,2018-04-28,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,bat,wickets,0,Sunrisers Hyderabad,0,7,Nicholas Pooran,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+636,2018,Mohali,2018-04-29,Punjab Kings,Chennai Super Kings,Chennai Super Kings,field,runs,1,Punjab Kings,16,0,Liam Livingstone,Punjab Cricket Association Stadium,Umpire A,Umpire B
+637,2018,Hyderabad,2018-04-30,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,wickets,0,Sunrisers Hyderabad,0,2,Jonny Bairstow,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+638,2018,Bangalore,2018-05-01,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,runs,0,Royal Challengers Bangalore,29,0,Dinesh Karthik,M.Chinnaswamy Stadium,Umpire A,Umpire B
+639,2018,Mumbai,2018-05-02,Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,runs,0,Mumbai Indians,46,0,Hardik Pandya,Wankhede Stadium,Umpire A,Umpire B
+640,2018,Jaipur,2018-05-03,Rajasthan Royals,Mumbai Indians,Mumbai Indians,bat,runs,0,Mumbai Indians,18,0,Kieron Pollard,Sawai Mansingh Stadium,Umpire A,Umpire B
+641,2018,Mumbai,2018-05-04,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,runs,0,Mumbai Indians,14,0,Kieron Pollard,Wankhede Stadium,Umpire A,Umpire B
+642,2018,Mumbai,2018-05-05,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,runs,0,Mumbai Indians,1,0,Kieron Pollard,Wankhede Stadium,Umpire A,Umpire B
+643,2018,Delhi,2018-05-06,Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,runs,0,Delhi Capitals,22,0,Shikhar Dhawan,Arun Jaitley Stadium,Umpire A,Umpire B
+644,2018,Kolkata,2018-05-07,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,bat,wickets,0,Sunrisers Hyderabad,0,5,Manish Pandey,Eden Gardens,Umpire A,Umpire B
+645,2018,Jaipur,2018-05-08,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,runs,0,Rajasthan Royals,33,0,Sanju Samson,Sawai Mansingh Stadium,Umpire A,Umpire B
+646,2018,Chennai,2018-05-09,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,wickets,0,Delhi Capitals,0,5,David Warner,MA Chidambaram Stadium,Umpire A,Umpire B
+647,2018,Mohali,2018-05-10,Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,wickets,0,Punjab Kings,0,3,KL Rahul,Punjab Cricket Association Stadium,Umpire A,Umpire B
+648,2018,Chennai,2018-05-11,Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,runs,0,Delhi Capitals,12,0,Shikhar Dhawan,MA Chidambaram Stadium,Umpire A,Umpire B
+649,2018,Delhi,2018-05-12,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,runs,0,Delhi Capitals,33,0,Shikhar Dhawan,Arun Jaitley Stadium,Umpire A,Umpire B
+650,2018,Mohali,2018-05-13,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,field,runs,0,Sunrisers Hyderabad,6,0,David Warner,Punjab Cricket Association Stadium,Umpire A,Umpire B
+651,2018,Jaipur,2018-05-14,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,wickets,0,Rajasthan Royals,0,7,Shimron Hetmyer,Sawai Mansingh Stadium,Umpire A,Umpire B
+652,2018,Mumbai,2018-05-15,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,runs,0,Sunrisers Hyderabad,21,0,Manish Pandey,Wankhede Stadium,Umpire A,Umpire B
+653,2018,Chennai,2018-05-16,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,runs,0,Chennai Super Kings,38,0,Faf du Plessis,MA Chidambaram Stadium,Umpire A,Umpire B
+654,2018,Delhi,2018-05-17,Delhi Capitals,Chennai Super Kings,Delhi Capitals,field,runs,0,Chennai Super Kings,9,0,Ruturaj Gaikwad,Arun Jaitley Stadium,Umpire A,Umpire B
+655,2018,Kolkata,2018-05-18,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,19,0,Venkatesh Iyer,Eden Gardens,Umpire A,Umpire B
+656,2018,Hyderabad,2018-05-19,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,wickets,0,Chennai Super Kings,0,8,Faf du Plessis,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+657,2018,Mumbai,2018-05-20,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,runs,0,Mumbai Indians,23,0,Kieron Pollard,Wankhede Stadium,Umpire A,Umpire B
+658,2018,Delhi,2018-05-21,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,runs,0,Delhi Capitals,37,0,Mitchell Marsh,Arun Jaitley Stadium,Umpire A,Umpire B
+659,2018,Bangalore,2018-05-22,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,wickets,0,Mumbai Indians,0,9,Suryakumar Yadav,M.Chinnaswamy Stadium,Umpire A,Umpire B
+660,2018,Jaipur,2018-05-23,Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,wickets,0,Rajasthan Royals,0,2,Devdutt Padikkal,Sawai Mansingh Stadium,Umpire A,Umpire B
+661,2019,Hyderabad,2019-03-25,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,bat,wickets,0,Punjab Kings,0,7,Chris Gayle,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+662,2019,Hyderabad,2019-03-26,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,wickets,0,Sunrisers Hyderabad,0,4,Nicholas Pooran,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+663,2019,Hyderabad,2019-03-27,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,runs,0,Sunrisers Hyderabad,53,0,Manish Pandey,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+664,2019,Hyderabad,2019-03-28,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,wickets,0,Rajasthan Royals,0,3,Shimron Hetmyer,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+665,2019,Kolkata,2019-03-29,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,wickets,0,Kolkata Knight Riders,0,9,Andre Russell,Eden Gardens,Umpire A,Umpire B
+666,2019,Kolkata,2019-03-30,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,field,runs,0,Chennai Super Kings,12,0,Ruturaj Gaikwad,Eden Gardens,Umpire A,Umpire B
+667,2019,Jaipur,2019-03-31,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,wickets,0,Kolkata Knight Riders,0,5,Dinesh Karthik,Sawai Mansingh Stadium,Umpire A,Umpire B
+668,2019,Mumbai,2019-04-01,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,runs,0,Mumbai Indians,18,0,Suryakumar Yadav,Wankhede Stadium,Umpire A,Umpire B
+669,2019,Mohali,2019-04-02,Punjab Kings,Rajasthan Royals,Punjab Kings,field,runs,0,Rajasthan Royals,2,0,Yashasvi Jaiswal,Punjab Cricket Association Stadium,Umpire A,Umpire B
+670,2019,Hyderabad,2019-04-03,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,1,Glenn Maxwell,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+671,2019,Kolkata,2019-04-04,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,field,runs,0,Delhi Capitals,11,0,Mitchell Marsh,Eden Gardens,Umpire A,Umpire B
+672,2019,Mohali,2019-04-05,Punjab Kings,Rajasthan Royals,Rajasthan Royals,bat,wickets,0,Punjab Kings,0,7,Nicholas Pooran,Punjab Cricket Association Stadium,Umpire A,Umpire B
+673,2019,Bangalore,2019-04-06,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,runs,0,Royal Challengers Bangalore,59,0,Dinesh Karthik,M.Chinnaswamy Stadium,Umpire A,Umpire B
+674,2019,Jaipur,2019-04-07,Rajasthan Royals,Punjab Kings,Rajasthan Royals,bat,wickets,0,Punjab Kings,0,6,Chris Gayle,Sawai Mansingh Stadium,Umpire A,Umpire B
+675,2019,Delhi,2019-04-08,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,wickets,0,Sunrisers Hyderabad,0,8,Manish Pandey,Arun Jaitley Stadium,Umpire A,Umpire B
+676,2019,Mohali,2019-04-09,Punjab Kings,Kolkata Knight Riders,Punjab Kings,bat,runs,0,Punjab Kings,24,0,Mayank Agarwal,Punjab Cricket Association Stadium,Umpire A,Umpire B
+677,2019,Delhi,2019-04-10,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,runs,0,Delhi Capitals,2,0,Rishabh Pant,Arun Jaitley Stadium,Umpire A,Umpire B
+678,2019,Chennai,2019-04-11,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,runs,0,Chennai Super Kings,54,0,Faf du Plessis,MA Chidambaram Stadium,Umpire A,Umpire B
+679,2019,Chennai,2019-04-12,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,wickets,0,Mumbai Indians,0,7,Ishan Kishan,MA Chidambaram Stadium,Umpire A,Umpire B
+680,2019,Delhi,2019-04-13,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,bat,wickets,0,Kolkata Knight Riders,0,9,Shubman Gill,Arun Jaitley Stadium,Umpire A,Umpire B
+681,2019,Mumbai,2019-04-14,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,wickets,1,Sunrisers Hyderabad,0,8,Nicholas Pooran,Wankhede Stadium,Umpire A,Umpire B
+682,2019,Delhi,2019-04-15,Delhi Capitals,Punjab Kings,Delhi Capitals,bat,runs,0,Delhi Capitals,32,0,Axar Patel,Arun Jaitley Stadium,Umpire A,Umpire B
+683,2019,Jaipur,2019-04-16,Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,runs,0,Rajasthan Royals,35,0,Jos Buttler,Sawai Mansingh Stadium,Umpire A,Umpire B
+684,2019,Chennai,2019-04-17,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,runs,0,Chennai Super Kings,28,0,Devon Conway,MA Chidambaram Stadium,Umpire A,Umpire B
+685,2019,Mumbai,2019-04-18,Mumbai Indians,Punjab Kings,Mumbai Indians,field,runs,0,Punjab Kings,19,0,Liam Livingstone,Wankhede Stadium,Umpire A,Umpire B
+686,2019,Mumbai,2019-04-19,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,wickets,0,Sunrisers Hyderabad,0,1,Manish Pandey,Wankhede Stadium,Umpire A,Umpire B
+687,2019,Kolkata,2019-04-20,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,runs,0,Rajasthan Royals,16,0,Shimron Hetmyer,Eden Gardens,Umpire A,Umpire B
+688,2019,Jaipur,2019-04-21,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,runs,0,Kolkata Knight Riders,42,0,Venkatesh Iyer,Sawai Mansingh Stadium,Umpire A,Umpire B
+689,2019,Delhi,2019-04-22,Delhi Capitals,Mumbai Indians,Delhi Capitals,field,wickets,0,Delhi Capitals,0,5,Mitchell Marsh,Arun Jaitley Stadium,Umpire A,Umpire B
+690,2019,Delhi,2019-04-23,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,bat,wickets,0,Kolkata Knight Riders,0,3,Andre Russell,Arun Jaitley Stadium,Umpire A,Umpire B
+691,2019,Mohali,2019-04-24,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,32,0,AB de Villiers,Punjab Cricket Association Stadium,Umpire A,Umpire B
+692,2019,Mumbai,2019-04-25,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,runs,0,Mumbai Indians,65,0,Ishan Kishan,Wankhede Stadium,Umpire A,Umpire B
+693,2019,Mohali,2019-04-26,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,bat,runs,0,Punjab Kings,16,0,Nicholas Pooran,Punjab Cricket Association Stadium,Umpire A,Umpire B
+694,2019,Kolkata,2019-04-27,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,6,Virat Kohli,Eden Gardens,Umpire A,Umpire B
+695,2019,Hyderabad,2019-04-28,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,field,runs,0,Mumbai Indians,25,0,Rohit Sharma,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+696,2019,Mohali,2019-04-29,Punjab Kings,Chennai Super Kings,Chennai Super Kings,field,runs,0,Punjab Kings,32,0,KL Rahul,Punjab Cricket Association Stadium,Umpire A,Umpire B
+697,2019,Kolkata,2019-04-30,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,45,0,Shubman Gill,Eden Gardens,Umpire A,Umpire B
+698,2019,Kolkata,2019-05-01,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,wickets,0,Punjab Kings,0,3,KL Rahul,Eden Gardens,Umpire A,Umpire B
+699,2019,Chennai,2019-05-02,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,3,0,Virat Kohli,MA Chidambaram Stadium,Umpire A,Umpire B
+700,2019,Kolkata,2019-05-03,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,runs,0,Kolkata Knight Riders,47,0,Eoin Morgan,Eden Gardens,Umpire A,Umpire B
+701,2019,Chennai,2019-05-04,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,wickets,0,Kolkata Knight Riders,0,8,Venkatesh Iyer,MA Chidambaram Stadium,Umpire A,Umpire B
+702,2019,Hyderabad,2019-05-05,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,16,0,Nicholas Pooran,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+703,2019,Hyderabad,2019-05-06,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,44,0,Kane Williamson,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+704,2019,Chennai,2019-05-07,Chennai Super Kings,Punjab Kings,Chennai Super Kings,field,wickets,0,Chennai Super Kings,0,9,Devon Conway,MA Chidambaram Stadium,Umpire A,Umpire B
+705,2019,Mohali,2019-05-08,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,field,runs,0,Sunrisers Hyderabad,7,0,Kane Williamson,Punjab Cricket Association Stadium,Umpire A,Umpire B
+706,2019,Delhi,2019-05-09,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,runs,0,Delhi Capitals,22,0,Axar Patel,Arun Jaitley Stadium,Umpire A,Umpire B
+707,2019,Kolkata,2019-05-10,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,wickets,0,Delhi Capitals,0,8,Mitchell Marsh,Eden Gardens,Umpire A,Umpire B
+708,2019,Bangalore,2019-05-11,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,5,Dinesh Karthik,M.Chinnaswamy Stadium,Umpire A,Umpire B
+709,2019,Hyderabad,2019-05-12,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,4,0,Dinesh Karthik,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+710,2019,Hyderabad,2019-05-13,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,field,runs,0,Rajasthan Royals,27,0,Shimron Hetmyer,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+711,2019,Jaipur,2019-05-14,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,bat,wickets,0,Rajasthan Royals,0,5,Yashasvi Jaiswal,Sawai Mansingh Stadium,Umpire A,Umpire B
+712,2019,Chennai,2019-05-15,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,runs,0,Chennai Super Kings,19,0,Ruturaj Gaikwad,MA Chidambaram Stadium,Umpire A,Umpire B
+713,2019,Bangalore,2019-05-16,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,31,0,Virat Kohli,M.Chinnaswamy Stadium,Umpire A,Umpire B
+714,2019,Mumbai,2019-05-17,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,runs,0,Mumbai Indians,74,0,Kieron Pollard,Wankhede Stadium,Umpire A,Umpire B
+715,2019,Delhi,2019-05-18,Delhi Capitals,Mumbai Indians,Delhi Capitals,bat,runs,0,Delhi Capitals,10,0,David Warner,Arun Jaitley Stadium,Umpire A,Umpire B
+716,2019,Mohali,2019-05-19,Punjab Kings,Rajasthan Royals,Rajasthan Royals,bat,wickets,0,Punjab Kings,0,6,Nicholas Pooran,Punjab Cricket Association Stadium,Umpire A,Umpire B
+717,2019,Hyderabad,2019-05-20,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,field,runs,0,Rajasthan Royals,38,0,Sanju Samson,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+718,2019,Delhi,2019-05-21,Delhi Capitals,Mumbai Indians,Delhi Capitals,bat,wickets,0,Mumbai Indians,0,4,Ishan Kishan,Arun Jaitley Stadium,Umpire A,Umpire B
+719,2019,Kolkata,2019-05-22,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,bat,wickets,0,Delhi Capitals,0,9,Axar Patel,Eden Gardens,Umpire A,Umpire B
+720,2019,Chennai,2019-05-23,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,runs,0,Chennai Super Kings,1,0,Ambati Rayudu,MA Chidambaram Stadium,Umpire A,Umpire B
+721,2020,Chennai,2020-03-25,Chennai Super Kings,Punjab Kings,Punjab Kings,field,wickets,0,Punjab Kings,0,3,Liam Livingstone,MA Chidambaram Stadium,Umpire A,Umpire B
+722,2020,Mohali,2020-03-26,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,runs,0,Punjab Kings,40,0,Nicholas Pooran,Punjab Cricket Association Stadium,Umpire A,Umpire B
+723,2020,Hyderabad,2020-03-27,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,runs,0,Delhi Capitals,30,0,Shikhar Dhawan,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+724,2020,Hyderabad,2020-03-28,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,bat,wickets,1,Sunrisers Hyderabad,0,1,Nicholas Pooran,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+725,2020,Mumbai,2020-03-29,Mumbai Indians,Delhi Capitals,Delhi Capitals,bat,runs,0,Delhi Capitals,32,0,David Warner,Wankhede Stadium,Umpire A,Umpire B
+726,2020,Kolkata,2020-03-30,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,field,wickets,0,Kolkata Knight Riders,0,9,Dinesh Karthik,Eden Gardens,Umpire A,Umpire B
+727,2020,Bangalore,2020-03-31,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,wickets,0,Mumbai Indians,0,3,Suryakumar Yadav,M.Chinnaswamy Stadium,Umpire A,Umpire B
+728,2020,Kolkata,2020-04-01,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,bat,runs,0,Chennai Super Kings,58,0,Faf du Plessis,Eden Gardens,Umpire A,Umpire B
+729,2020,Kolkata,2020-04-02,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,runs,0,Kolkata Knight Riders,15,0,Dinesh Karthik,Eden Gardens,Umpire A,Umpire B
+730,2020,Chennai,2020-04-03,Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,runs,0,Delhi Capitals,19,0,Mitchell Marsh,MA Chidambaram Stadium,Umpire A,Umpire B
+731,2020,Jaipur,2020-04-04,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,runs,0,Rajasthan Royals,32,0,Devdutt Padikkal,Sawai Mansingh Stadium,Umpire A,Umpire B
+732,2020,Jaipur,2020-04-05,Rajasthan Royals,Punjab Kings,Rajasthan Royals,bat,runs,0,Rajasthan Royals,22,0,Devdutt Padikkal,Sawai Mansingh Stadium,Umpire A,Umpire B
+733,2020,Mumbai,2020-04-06,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,field,wickets,0,Mumbai Indians,0,9,Suryakumar Yadav,Wankhede Stadium,Umpire A,Umpire B
+734,2020,Kolkata,2020-04-07,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,runs,0,Kolkata Knight Riders,33,0,Dinesh Karthik,Eden Gardens,Umpire A,Umpire B
+735,2020,Chennai,2020-04-08,Chennai Super Kings,Punjab Kings,Punjab Kings,field,wickets,0,Punjab Kings,0,3,KL Rahul,MA Chidambaram Stadium,Umpire A,Umpire B
+736,2020,Mohali,2020-04-09,Punjab Kings,Delhi Capitals,Punjab Kings,field,runs,0,Delhi Capitals,45,0,Axar Patel,Punjab Cricket Association Stadium,Umpire A,Umpire B
+737,2020,Jaipur,2020-04-10,Rajasthan Royals,Punjab Kings,Rajasthan Royals,bat,runs,0,Rajasthan Royals,5,0,Jos Buttler,Sawai Mansingh Stadium,Umpire A,Umpire B
+738,2020,Mohali,2020-04-11,Punjab Kings,Kolkata Knight Riders,Punjab Kings,bat,wickets,0,Kolkata Knight Riders,0,4,Andre Russell,Punjab Cricket Association Stadium,Umpire A,Umpire B
+739,2020,Hyderabad,2020-04-12,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,bat,wickets,0,Punjab Kings,0,7,Chris Gayle,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+740,2020,Kolkata,2020-04-13,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,field,wickets,1,Kolkata Knight Riders,0,3,Dinesh Karthik,Eden Gardens,Umpire A,Umpire B
+741,2020,Mohali,2020-04-14,Punjab Kings,Delhi Capitals,Delhi Capitals,bat,runs,0,Delhi Capitals,31,0,David Warner,Punjab Cricket Association Stadium,Umpire A,Umpire B
+742,2020,Kolkata,2020-04-15,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,51,0,Shubman Gill,Eden Gardens,Umpire A,Umpire B
+743,2020,Kolkata,2020-04-16,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,bat,wickets,0,Kolkata Knight Riders,0,6,Shubman Gill,Eden Gardens,Umpire A,Umpire B
+744,2020,Delhi,2020-04-17,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,field,runs,0,Kolkata Knight Riders,18,0,Dinesh Karthik,Arun Jaitley Stadium,Umpire A,Umpire B
+745,2020,Kolkata,2020-04-18,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,wickets,0,Chennai Super Kings,0,3,MS Dhoni,Eden Gardens,Umpire A,Umpire B
+746,2020,Jaipur,2020-04-19,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,wickets,0,Rajasthan Royals,0,3,Jos Buttler,Sawai Mansingh Stadium,Umpire A,Umpire B
+747,2020,Delhi,2020-04-20,Delhi Capitals,Mumbai Indians,Delhi Capitals,bat,wickets,0,Mumbai Indians,0,7,Suryakumar Yadav,Arun Jaitley Stadium,Umpire A,Umpire B
+748,2020,Chennai,2020-04-21,Chennai Super Kings,Mumbai Indians,Mumbai Indians,bat,wickets,0,Chennai Super Kings,0,7,MS Dhoni,MA Chidambaram Stadium,Umpire A,Umpire B
+749,2020,Hyderabad,2020-04-22,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,23,0,Jonny Bairstow,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+750,2020,Mumbai,2020-04-23,Mumbai Indians,Punjab Kings,Punjab Kings,field,runs,0,Mumbai Indians,15,0,Ishan Kishan,Wankhede Stadium,Umpire A,Umpire B
+751,2020,Mumbai,2020-04-24,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,runs,0,Mumbai Indians,36,0,Ishan Kishan,Wankhede Stadium,Umpire A,Umpire B
+752,2020,Delhi,2020-04-25,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,wickets,0,Rajasthan Royals,0,1,Yashasvi Jaiswal,Arun Jaitley Stadium,Umpire A,Umpire B
+753,2020,Kolkata,2020-04-26,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,bat,runs,0,Chennai Super Kings,14,0,Ambati Rayudu,Eden Gardens,Umpire A,Umpire B
+754,2020,Kolkata,2020-04-27,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,field,wickets,0,Kolkata Knight Riders,0,5,Eoin Morgan,Eden Gardens,Umpire A,Umpire B
+755,2020,Mohali,2020-04-28,Punjab Kings,Delhi Capitals,Punjab Kings,bat,wickets,0,Delhi Capitals,0,9,David Warner,Punjab Cricket Association Stadium,Umpire A,Umpire B
+756,2020,Bangalore,2020-04-29,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,3,Dinesh Karthik,M.Chinnaswamy Stadium,Umpire A,Umpire B
+757,2020,Bangalore,2020-04-30,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,35,0,AB de Villiers,M.Chinnaswamy Stadium,Umpire A,Umpire B
+758,2020,Mumbai,2020-05-01,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,runs,0,Mumbai Indians,9,0,Suryakumar Yadav,Wankhede Stadium,Umpire A,Umpire B
+759,2020,Bangalore,2020-05-02,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,25,0,Dinesh Karthik,M.Chinnaswamy Stadium,Umpire A,Umpire B
+760,2020,Delhi,2020-05-03,Delhi Capitals,Punjab Kings,Delhi Capitals,bat,wickets,0,Punjab Kings,0,4,Chris Gayle,Arun Jaitley Stadium,Umpire A,Umpire B
+761,2020,Chennai,2020-05-04,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,runs,0,Sunrisers Hyderabad,20,0,Manish Pandey,MA Chidambaram Stadium,Umpire A,Umpire B
+762,2020,Bangalore,2020-05-05,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,runs,0,Royal Challengers Bangalore,25,0,AB de Villiers,M.Chinnaswamy Stadium,Umpire A,Umpire B
+763,2020,Kolkata,2020-05-06,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,wickets,0,Kolkata Knight Riders,0,7,Venkatesh Iyer,Eden Gardens,Umpire A,Umpire B
+764,2020,Kolkata,2020-05-07,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,runs,0,Kolkata Knight Riders,12,0,Andre Russell,Eden Gardens,Umpire A,Umpire B
+765,2020,Kolkata,2020-05-08,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,field,runs,0,Punjab Kings,23,0,Nicholas Pooran,Eden Gardens,Umpire A,Umpire B
+766,2020,Mumbai,2020-05-09,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,runs,0,Mumbai Indians,49,0,Rohit Sharma,Wankhede Stadium,Umpire A,Umpire B
+767,2020,Kolkata,2020-05-10,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,bat,runs,0,Delhi Capitals,18,0,Mitchell Marsh,Eden Gardens,Umpire A,Umpire B
+768,2020,Mumbai,2020-05-11,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,runs,0,Mumbai Indians,34,0,Suryakumar Yadav,Wankhede Stadium,Umpire A,Umpire B
+769,2020,Mohali,2020-05-12,Punjab Kings,Chennai Super Kings,Chennai Super Kings,bat,runs,0,Chennai Super Kings,30,0,Ruturaj Gaikwad,Punjab Cricket Association Stadium,Umpire A,Umpire B
+770,2020,Mohali,2020-05-13,Punjab Kings,Rajasthan Royals,Rajasthan Royals,bat,runs,0,Rajasthan Royals,48,0,Sanju Samson,Punjab Cricket Association Stadium,Umpire A,Umpire B
+771,2020,Bangalore,2020-05-14,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,7,Virat Kohli,M.Chinnaswamy Stadium,Umpire A,Umpire B
+772,2020,Bangalore,2020-05-15,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,runs,0,Kolkata Knight Riders,52,0,Eoin Morgan,M.Chinnaswamy Stadium,Umpire A,Umpire B
+773,2020,Bangalore,2020-05-16,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,bat,wickets,0,Sunrisers Hyderabad,0,2,Manish Pandey,M.Chinnaswamy Stadium,Umpire A,Umpire B
+774,2020,Chennai,2020-05-17,Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,wickets,0,Chennai Super Kings,0,7,MS Dhoni,MA Chidambaram Stadium,Umpire A,Umpire B
+775,2020,Bangalore,2020-05-18,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,bat,wickets,0,Punjab Kings,0,3,KL Rahul,M.Chinnaswamy Stadium,Umpire A,Umpire B
+776,2020,Jaipur,2020-05-19,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,runs,0,Rajasthan Royals,10,0,Sanju Samson,Sawai Mansingh Stadium,Umpire A,Umpire B
+777,2020,Bangalore,2020-05-20,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,bat,runs,0,Chennai Super Kings,9,0,Ambati Rayudu,M.Chinnaswamy Stadium,Umpire A,Umpire B
+778,2020,Mumbai,2020-05-21,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,wickets,0,Delhi Capitals,0,8,Axar Patel,Wankhede Stadium,Umpire A,Umpire B
+779,2020,Chennai,2020-05-22,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat,runs,0,Chennai Super Kings,44,0,Devon Conway,MA Chidambaram Stadium,Umpire A,Umpire B
+780,2020,Kolkata,2020-05-23,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,43,0,Shubman Gill,Eden Gardens,Umpire A,Umpire B
+781,2021,Bangalore,2021-03-25,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,runs,0,Royal Challengers Bangalore,24,0,Virat Kohli,M.Chinnaswamy Stadium,Umpire A,Umpire B
+782,2021,Chennai,2021-03-26,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,wickets,0,Chennai Super Kings,0,9,Ambati Rayudu,MA Chidambaram Stadium,Umpire A,Umpire B
+783,2021,Hyderabad,2021-03-27,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,runs,0,Sunrisers Hyderabad,29,0,Jonny Bairstow,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+784,2021,Chennai,2021-03-28,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,field,wickets,0,Chennai Super Kings,0,8,Devon Conway,MA Chidambaram Stadium,Umpire A,Umpire B
+785,2021,Hyderabad,2021-03-29,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,bat,wickets,0,Delhi Capitals,0,1,Mitchell Marsh,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+786,2021,Chennai,2021-03-30,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,runs,0,Chennai Super Kings,51,0,Devon Conway,MA Chidambaram Stadium,Umpire A,Umpire B
+787,2021,Delhi,2021-03-31,Delhi Capitals,Punjab Kings,Punjab Kings,bat,runs,0,Punjab Kings,43,0,Nicholas Pooran,Arun Jaitley Stadium,Umpire A,Umpire B
+788,2021,Mohali,2021-04-01,Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,runs,1,Kolkata Knight Riders,18,0,Shubman Gill,Punjab Cricket Association Stadium,Umpire A,Umpire B
+789,2021,Chennai,2021-04-02,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,wickets,0,Mumbai Indians,0,7,Suryakumar Yadav,MA Chidambaram Stadium,Umpire A,Umpire B
+790,2021,Hyderabad,2021-04-03,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,11,0,Manish Pandey,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+791,2021,Delhi,2021-04-04,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,wickets,0,Rajasthan Royals,0,9,Sanju Samson,Arun Jaitley Stadium,Umpire A,Umpire B
+792,2021,Chennai,2021-04-05,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,wickets,0,Sunrisers Hyderabad,0,1,Kane Williamson,MA Chidambaram Stadium,Umpire A,Umpire B
+793,2021,Hyderabad,2021-04-06,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,runs,0,Sunrisers Hyderabad,1,0,Kane Williamson,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+794,2021,Mohali,2021-04-07,Punjab Kings,Chennai Super Kings,Chennai Super Kings,field,runs,0,Punjab Kings,20,0,Nicholas Pooran,Punjab Cricket Association Stadium,Umpire A,Umpire B
+795,2021,Mumbai,2021-04-08,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,wickets,0,Rajasthan Royals,0,9,Jos Buttler,Wankhede Stadium,Umpire A,Umpire B
+796,2021,Hyderabad,2021-04-09,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,51,0,David Warner,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+797,2021,Hyderabad,2021-04-10,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,field,wickets,0,Sunrisers Hyderabad,0,3,Manish Pandey,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+798,2021,Hyderabad,2021-04-11,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field,wickets,0,Punjab Kings,0,2,Mayank Agarwal,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+799,2021,Hyderabad,2021-04-12,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,field,wickets,0,Sunrisers Hyderabad,0,3,David Warner,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+800,2021,Kolkata,2021-04-13,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,runs,0,Mumbai Indians,25,0,Ishan Kishan,Eden Gardens,Umpire A,Umpire B
+801,2021,Kolkata,2021-04-14,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,3,Virat Kohli,Eden Gardens,Umpire A,Umpire B
+802,2021,Bangalore,2021-04-15,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,field,runs,0,Chennai Super Kings,13,0,Faf du Plessis,M.Chinnaswamy Stadium,Umpire A,Umpire B
+803,2021,Chennai,2021-04-16,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,runs,0,Chennai Super Kings,19,0,MS Dhoni,MA Chidambaram Stadium,Umpire A,Umpire B
+804,2021,Chennai,2021-04-17,Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,wickets,0,Chennai Super Kings,0,5,Ruturaj Gaikwad,MA Chidambaram Stadium,Umpire A,Umpire B
+805,2021,Hyderabad,2021-04-18,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,runs,0,Sunrisers Hyderabad,20,0,Jonny Bairstow,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+806,2021,Chennai,2021-04-19,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,field,runs,0,Royal Challengers Bangalore,37,0,Dinesh Karthik,MA Chidambaram Stadium,Umpire A,Umpire B
+807,2021,Chennai,2021-04-20,Chennai Super Kings,Punjab Kings,Punjab Kings,field,runs,0,Chennai Super Kings,27,0,Devon Conway,MA Chidambaram Stadium,Umpire A,Umpire B
+808,2021,Kolkata,2021-04-21,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,wickets,0,Chennai Super Kings,0,9,Ruturaj Gaikwad,Eden Gardens,Umpire A,Umpire B
+809,2021,Mumbai,2021-04-22,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,runs,0,Mumbai Indians,30,0,Rohit Sharma,Wankhede Stadium,Umpire A,Umpire B
+810,2021,Jaipur,2021-04-23,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,wickets,0,Kolkata Knight Riders,0,5,Venkatesh Iyer,Sawai Mansingh Stadium,Umpire A,Umpire B
+811,2021,Chennai,2021-04-24,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,runs,0,Chennai Super Kings,42,0,Ambati Rayudu,MA Chidambaram Stadium,Umpire A,Umpire B
+812,2021,Chennai,2021-04-25,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,runs,0,Chennai Super Kings,41,0,Ruturaj Gaikwad,MA Chidambaram Stadium,Umpire A,Umpire B
+813,2021,Bangalore,2021-04-26,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,runs,0,Royal Challengers Bangalore,22,0,Glenn Maxwell,M.Chinnaswamy Stadium,Umpire A,Umpire B
+814,2021,Hyderabad,2021-04-27,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,wickets,0,Kolkata Knight Riders,0,8,Andre Russell,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+815,2021,Mohali,2021-04-28,Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,wickets,0,Rajasthan Royals,0,3,Devdutt Padikkal,Punjab Cricket Association Stadium,Umpire A,Umpire B
+816,2021,Chennai,2021-04-29,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,field,runs,0,Royal Challengers Bangalore,36,0,Faf du Plessis,MA Chidambaram Stadium,Umpire A,Umpire B
+817,2021,Jaipur,2021-04-30,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,wickets,0,Chennai Super Kings,0,8,Devon Conway,Sawai Mansingh Stadium,Umpire A,Umpire B
+818,2021,Kolkata,2021-05-01,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,runs,0,Kolkata Knight Riders,10,0,Eoin Morgan,Eden Gardens,Umpire A,Umpire B
+819,2021,Kolkata,2021-05-02,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,field,wickets,0,Kolkata Knight Riders,0,2,Andre Russell,Eden Gardens,Umpire A,Umpire B
+820,2021,Hyderabad,2021-05-03,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,bat,runs,0,Delhi Capitals,73,0,Axar Patel,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+821,2021,Chennai,2021-05-04,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,wickets,0,Delhi Capitals,0,8,Rishabh Pant,MA Chidambaram Stadium,Umpire A,Umpire B
+822,2021,Chennai,2021-05-05,Chennai Super Kings,Punjab Kings,Chennai Super Kings,bat,wickets,0,Punjab Kings,0,3,Chris Gayle,MA Chidambaram Stadium,Umpire A,Umpire B
+823,2021,Jaipur,2021-05-06,Rajasthan Royals,Delhi Capitals,Delhi Capitals,bat,wickets,0,Rajasthan Royals,0,4,Yashasvi Jaiswal,Sawai Mansingh Stadium,Umpire A,Umpire B
+824,2021,Delhi,2021-05-07,Delhi Capitals,Punjab Kings,Punjab Kings,field,wickets,1,Punjab Kings,0,6,Liam Livingstone,Arun Jaitley Stadium,Umpire A,Umpire B
+825,2021,Mumbai,2021-05-08,Mumbai Indians,Delhi Capitals,Delhi Capitals,bat,wickets,0,Mumbai Indians,0,5,Kieron Pollard,Wankhede Stadium,Umpire A,Umpire B
+826,2021,Mumbai,2021-05-09,Mumbai Indians,Punjab Kings,Punjab Kings,bat,runs,0,Punjab Kings,12,0,KL Rahul,Wankhede Stadium,Umpire A,Umpire B
+827,2021,Kolkata,2021-05-10,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,runs,0,Kolkata Knight Riders,19,0,Andre Russell,Eden Gardens,Umpire A,Umpire B
+828,2021,Jaipur,2021-05-11,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,runs,0,Rajasthan Royals,21,0,Jos Buttler,Sawai Mansingh Stadium,Umpire A,Umpire B
+829,2021,Jaipur,2021-05-12,Rajasthan Royals,Punjab Kings,Punjab Kings,bat,wickets,1,Rajasthan Royals,0,5,Jos Buttler,Sawai Mansingh Stadium,Umpire A,Umpire B
+830,2021,Bangalore,2021-05-13,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,bat,wickets,0,Mumbai Indians,0,8,Ishan Kishan,M.Chinnaswamy Stadium,Umpire A,Umpire B
+831,2021,Chennai,2021-05-14,Chennai Super Kings,Punjab Kings,Punjab Kings,field,runs,0,Chennai Super Kings,37,0,Faf du Plessis,MA Chidambaram Stadium,Umpire A,Umpire B
+832,2021,Jaipur,2021-05-15,Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,wickets,0,Delhi Capitals,0,9,Axar Patel,Sawai Mansingh Stadium,Umpire A,Umpire B
+833,2021,Hyderabad,2021-05-16,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat,runs,0,Chennai Super Kings,34,0,Ruturaj Gaikwad,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+834,2021,Delhi,2021-05-17,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,bat,wickets,0,Delhi Capitals,0,1,Shikhar Dhawan,Arun Jaitley Stadium,Umpire A,Umpire B
+835,2021,Chennai,2021-05-18,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat,runs,0,Chennai Super Kings,12,0,Faf du Plessis,MA Chidambaram Stadium,Umpire A,Umpire B
+836,2021,Delhi,2021-05-19,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,bat,runs,0,Delhi Capitals,12,0,Rishabh Pant,Arun Jaitley Stadium,Umpire A,Umpire B
+837,2021,Delhi,2021-05-20,Delhi Capitals,Punjab Kings,Punjab Kings,bat,runs,0,Punjab Kings,21,0,Liam Livingstone,Arun Jaitley Stadium,Umpire A,Umpire B
+838,2021,Mohali,2021-05-21,Punjab Kings,Delhi Capitals,Delhi Capitals,field,runs,0,Punjab Kings,48,0,Chris Gayle,Punjab Cricket Association Stadium,Umpire A,Umpire B
+839,2021,Delhi,2021-05-22,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,wickets,0,Chennai Super Kings,0,1,Faf du Plessis,Arun Jaitley Stadium,Umpire A,Umpire B
+840,2021,Bangalore,2021-05-23,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,bat,runs,0,Delhi Capitals,37,0,Rishabh Pant,M.Chinnaswamy Stadium,Umpire A,Umpire B
+841,2022,Bangalore,2022-03-25,Royal Challengers Bangalore,Lucknow Super Giants,Lucknow Super Giants,field,runs,0,Royal Challengers Bangalore,17,0,Glenn Maxwell,M.Chinnaswamy Stadium,Umpire A,Umpire B
+842,2022,Delhi,2022-03-26,Delhi Capitals,Gujarat Titans,Delhi Capitals,bat,wickets,0,Gujarat Titans,0,3,David Miller,Arun Jaitley Stadium,Umpire A,Umpire B
+843,2022,Bangalore,2022-03-27,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,3,Virat Kohli,M.Chinnaswamy Stadium,Umpire A,Umpire B
+844,2022,Hyderabad,2022-03-28,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,field,wickets,0,Sunrisers Hyderabad,0,7,Kane Williamson,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+845,2022,Mohali,2022-03-29,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,19,0,Virat Kohli,Punjab Cricket Association Stadium,Umpire A,Umpire B
+846,2022,Mumbai,2022-03-30,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,runs,0,Mumbai Indians,30,0,Kieron Pollard,Wankhede Stadium,Umpire A,Umpire B
+847,2022,Kolkata,2022-03-31,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,runs,0,Kolkata Knight Riders,55,0,Dinesh Karthik,Eden Gardens,Umpire A,Umpire B
+848,2022,Jaipur,2022-04-01,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,wickets,1,Mumbai Indians,0,6,Rohit Sharma,Sawai Mansingh Stadium,Umpire A,Umpire B
+849,2022,Chennai,2022-04-02,Chennai Super Kings,Lucknow Super Giants,Lucknow Super Giants,field,runs,0,Chennai Super Kings,2,0,Devon Conway,MA Chidambaram Stadium,Umpire A,Umpire B
+850,2022,Hyderabad,2022-04-03,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,runs,0,Delhi Capitals,15,0,Axar Patel,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+851,2022,Mohali,2022-04-04,Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,runs,0,Kolkata Knight Riders,5,0,Venkatesh Iyer,Punjab Cricket Association Stadium,Umpire A,Umpire B
+852,2022,Hyderabad,2022-04-05,Sunrisers Hyderabad,Lucknow Super Giants,Sunrisers Hyderabad,bat,wickets,0,Lucknow Super Giants,0,1,Ayush Badoni,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+853,2022,Chennai,2022-04-06,Chennai Super Kings,Punjab Kings,Chennai Super Kings,field,runs,0,Punjab Kings,22,0,KL Rahul,MA Chidambaram Stadium,Umpire A,Umpire B
+854,2022,Mumbai,2022-04-07,Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,wickets,0,Chennai Super Kings,0,2,Faf du Plessis,Wankhede Stadium,Umpire A,Umpire B
+855,2022,Bangalore,2022-04-08,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,27,0,Glenn Maxwell,M.Chinnaswamy Stadium,Umpire A,Umpire B
+856,2022,Delhi,2022-04-09,Delhi Capitals,Punjab Kings,Delhi Capitals,field,runs,0,Punjab Kings,33,0,Chris Gayle,Arun Jaitley Stadium,Umpire A,Umpire B
+857,2022,Jaipur,2022-04-10,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,wickets,0,Sunrisers Hyderabad,0,5,Jonny Bairstow,Sawai Mansingh Stadium,Umpire A,Umpire B
+858,2022,Jaipur,2022-04-11,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,wickets,0,Sunrisers Hyderabad,0,3,Jonny Bairstow,Sawai Mansingh Stadium,Umpire A,Umpire B
+859,2022,Kolkata,2022-04-12,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,runs,0,Rajasthan Royals,10,0,Devdutt Padikkal,Eden Gardens,Umpire A,Umpire B
+860,2022,Kolkata,2022-04-13,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,bat,runs,0,Chennai Super Kings,32,0,MS Dhoni,Eden Gardens,Umpire A,Umpire B
+861,2022,Ahmedabad,2022-04-14,Gujarat Titans,Delhi Capitals,Gujarat Titans,field,runs,0,Delhi Capitals,24,0,Rishabh Pant,Narendra Modi Stadium,Umpire A,Umpire B
+862,2022,Mumbai,2022-04-15,Mumbai Indians,Rajasthan Royals,Mumbai Indians,field,runs,0,Rajasthan Royals,9,0,Shimron Hetmyer,Wankhede Stadium,Umpire A,Umpire B
+863,2022,Mumbai,2022-04-16,Mumbai Indians,Lucknow Super Giants,Lucknow Super Giants,field,wickets,0,Lucknow Super Giants,0,7,KL Rahul,Wankhede Stadium,Umpire A,Umpire B
+864,2022,Lucknow,2022-04-17,Lucknow Super Giants,Kolkata Knight Riders,Kolkata Knight Riders,field,wickets,0,Kolkata Knight Riders,0,2,Eoin Morgan,BRSABV Ekana Cricket Stadium,Umpire A,Umpire B
+865,2022,Hyderabad,2022-04-18,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,bat,wickets,0,Delhi Capitals,0,6,Shikhar Dhawan,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+866,2022,Chennai,2022-04-19,Chennai Super Kings,Punjab Kings,Chennai Super Kings,bat,runs,0,Chennai Super Kings,11,0,Ambati Rayudu,MA Chidambaram Stadium,Umpire A,Umpire B
+867,2022,Kolkata,2022-04-20,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,bat,runs,0,Delhi Capitals,14,0,Shikhar Dhawan,Eden Gardens,Umpire A,Umpire B
+868,2022,Mohali,2022-04-21,Punjab Kings,Chennai Super Kings,Chennai Super Kings,bat,runs,0,Chennai Super Kings,59,0,Ruturaj Gaikwad,Punjab Cricket Association Stadium,Umpire A,Umpire B
+869,2022,Mumbai,2022-04-22,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,10,0,Eoin Morgan,Wankhede Stadium,Umpire A,Umpire B
+870,2022,Mohali,2022-04-23,Punjab Kings,Lucknow Super Giants,Punjab Kings,bat,wickets,0,Lucknow Super Giants,0,6,KL Rahul,Punjab Cricket Association Stadium,Umpire A,Umpire B
+871,2022,Jaipur,2022-04-24,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,bat,runs,0,Chennai Super Kings,9,0,Ruturaj Gaikwad,Sawai Mansingh Stadium,Umpire A,Umpire B
+872,2022,Chennai,2022-04-25,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,wickets,0,Chennai Super Kings,0,1,Faf du Plessis,MA Chidambaram Stadium,Umpire A,Umpire B
+873,2022,Mumbai,2022-04-26,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,wickets,0,Kolkata Knight Riders,0,3,Eoin Morgan,Wankhede Stadium,Umpire A,Umpire B
+874,2022,Chennai,2022-04-27,Chennai Super Kings,Punjab Kings,Chennai Super Kings,bat,runs,0,Chennai Super Kings,16,0,MS Dhoni,MA Chidambaram Stadium,Umpire A,Umpire B
+875,2022,Chennai,2022-04-28,Chennai Super Kings,Punjab Kings,Chennai Super Kings,bat,wickets,0,Punjab Kings,0,4,Nicholas Pooran,MA Chidambaram Stadium,Umpire A,Umpire B
+876,2022,Hyderabad,2022-04-29,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,field,wickets,0,Sunrisers Hyderabad,0,4,Nicholas Pooran,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+877,2022,Bangalore,2022-04-30,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,field,runs,0,Sunrisers Hyderabad,35,0,Jonny Bairstow,M.Chinnaswamy Stadium,Umpire A,Umpire B
+878,2022,Bangalore,2022-05-01,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,4,Virat Kohli,M.Chinnaswamy Stadium,Umpire A,Umpire B
+879,2022,Bangalore,2022-05-02,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,bat,wickets,0,Royal Challengers Bangalore,0,1,Virat Kohli,M.Chinnaswamy Stadium,Umpire A,Umpire B
+880,2022,Mumbai,2022-05-03,Mumbai Indians,Gujarat Titans,Mumbai Indians,field,runs,0,Gujarat Titans,12,0,Wriddhiman Saha,Wankhede Stadium,Umpire A,Umpire B
+881,2022,Bangalore,2022-05-04,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,runs,0,Royal Challengers Bangalore,24,0,AB de Villiers,M.Chinnaswamy Stadium,Umpire A,Umpire B
+882,2022,Ahmedabad,2022-05-05,Gujarat Titans,Mumbai Indians,Gujarat Titans,field,runs,0,Mumbai Indians,45,0,Rohit Sharma,Narendra Modi Stadium,Umpire A,Umpire B
+883,2022,Delhi,2022-05-06,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,runs,0,Delhi Capitals,22,0,Mitchell Marsh,Arun Jaitley Stadium,Umpire A,Umpire B
+884,2022,Chennai,2022-05-07,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,runs,0,Sunrisers Hyderabad,55,0,Kane Williamson,MA Chidambaram Stadium,Umpire A,Umpire B
+885,2022,Delhi,2022-05-08,Delhi Capitals,Mumbai Indians,Delhi Capitals,bat,wickets,0,Mumbai Indians,0,8,Ishan Kishan,Arun Jaitley Stadium,Umpire A,Umpire B
+886,2022,Mumbai,2022-05-09,Mumbai Indians,Gujarat Titans,Gujarat Titans,field,wickets,0,Gujarat Titans,0,4,David Miller,Wankhede Stadium,Umpire A,Umpire B
+887,2022,Ahmedabad,2022-05-10,Gujarat Titans,Punjab Kings,Gujarat Titans,bat,wickets,0,Punjab Kings,0,9,KL Rahul,Narendra Modi Stadium,Umpire A,Umpire B
+888,2022,Mohali,2022-05-11,Punjab Kings,Lucknow Super Giants,Punjab Kings,bat,runs,0,Punjab Kings,23,0,Liam Livingstone,Punjab Cricket Association Stadium,Umpire A,Umpire B
+889,2022,Ahmedabad,2022-05-12,Gujarat Titans,Sunrisers Hyderabad,Gujarat Titans,field,wickets,0,Gujarat Titans,0,4,David Miller,Narendra Modi Stadium,Umpire A,Umpire B
+890,2022,Kolkata,2022-05-13,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,bat,runs,0,Chennai Super Kings,15,0,Ruturaj Gaikwad,Eden Gardens,Umpire A,Umpire B
+891,2022,Chennai,2022-05-14,Chennai Super Kings,Punjab Kings,Punjab Kings,bat,wickets,0,Chennai Super Kings,0,7,Faf du Plessis,MA Chidambaram Stadium,Umpire A,Umpire B
+892,2022,Mohali,2022-05-15,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,wickets,0,Punjab Kings,0,8,Chris Gayle,Punjab Cricket Association Stadium,Umpire A,Umpire B
+893,2022,Delhi,2022-05-16,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,bat,runs,0,Delhi Capitals,42,0,Rishabh Pant,Arun Jaitley Stadium,Umpire A,Umpire B
+894,2022,Delhi,2022-05-17,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,runs,0,Delhi Capitals,18,0,Shikhar Dhawan,Arun Jaitley Stadium,Umpire A,Umpire B
+895,2022,Kolkata,2022-05-18,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,bat,wickets,0,Delhi Capitals,0,9,Rishabh Pant,Eden Gardens,Umpire A,Umpire B
+896,2022,Jaipur,2022-05-19,Rajasthan Royals,Lucknow Super Giants,Rajasthan Royals,field,wickets,0,Rajasthan Royals,0,8,Devdutt Padikkal,Sawai Mansingh Stadium,Umpire A,Umpire B
+897,2022,Kolkata,2022-05-20,Kolkata Knight Riders,Gujarat Titans,Gujarat Titans,bat,wickets,0,Kolkata Knight Riders,0,3,Shubman Gill,Eden Gardens,Umpire A,Umpire B
+898,2022,Jaipur,2022-05-21,Rajasthan Royals,Mumbai Indians,Mumbai Indians,bat,runs,0,Mumbai Indians,29,0,Hardik Pandya,Sawai Mansingh Stadium,Umpire A,Umpire B
+899,2022,Mohali,2022-05-22,Punjab Kings,Chennai Super Kings,Chennai Super Kings,bat,runs,0,Chennai Super Kings,19,0,MS Dhoni,Punjab Cricket Association Stadium,Umpire A,Umpire B
+900,2022,Jaipur,2022-05-23,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,runs,0,Rajasthan Royals,29,0,Sanju Samson,Sawai Mansingh Stadium,Umpire A,Umpire B
+901,2022,Mumbai,2022-05-24,Mumbai Indians,Punjab Kings,Punjab Kings,bat,runs,0,Punjab Kings,48,0,Liam Livingstone,Wankhede Stadium,Umpire A,Umpire B
+902,2022,Ahmedabad,2022-05-25,Gujarat Titans,Mumbai Indians,Mumbai Indians,bat,runs,0,Mumbai Indians,27,0,Hardik Pandya,Narendra Modi Stadium,Umpire A,Umpire B
+903,2022,Bangalore,2022-05-26,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,6,0,David Warner,M.Chinnaswamy Stadium,Umpire A,Umpire B
+904,2022,Jaipur,2022-05-27,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,runs,0,Sunrisers Hyderabad,2,0,Manish Pandey,Sawai Mansingh Stadium,Umpire A,Umpire B
+905,2022,Ahmedabad,2022-05-28,Gujarat Titans,Lucknow Super Giants,Gujarat Titans,bat,wickets,0,Lucknow Super Giants,0,6,KL Rahul,Narendra Modi Stadium,Umpire A,Umpire B
+906,2022,Lucknow,2022-05-29,Lucknow Super Giants,Sunrisers Hyderabad,Lucknow Super Giants,field,wickets,0,Lucknow Super Giants,0,6,KL Rahul,BRSABV Ekana Cricket Stadium,Umpire A,Umpire B
+907,2022,Hyderabad,2022-05-30,Sunrisers Hyderabad,Gujarat Titans,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,21,0,Manish Pandey,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+908,2022,Kolkata,2022-05-31,Kolkata Knight Riders,Lucknow Super Giants,Lucknow Super Giants,bat,runs,0,Lucknow Super Giants,22,0,Quinton de Kock,Eden Gardens,Umpire A,Umpire B
+909,2022,Hyderabad,2022-06-01,Sunrisers Hyderabad,Gujarat Titans,Gujarat Titans,field,wickets,0,Gujarat Titans,0,1,David Miller,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+910,2022,Mohali,2022-06-02,Punjab Kings,Gujarat Titans,Punjab Kings,field,runs,0,Gujarat Titans,25,0,Abhinav Manohar,Punjab Cricket Association Stadium,Umpire A,Umpire B
+911,2022,Delhi,2022-06-03,Delhi Capitals,Punjab Kings,Punjab Kings,bat,runs,0,Punjab Kings,4,0,Nicholas Pooran,Arun Jaitley Stadium,Umpire A,Umpire B
+912,2022,Chennai,2022-06-04,Chennai Super Kings,Gujarat Titans,Chennai Super Kings,field,runs,0,Gujarat Titans,18,0,Hardik Pandya,MA Chidambaram Stadium,Umpire A,Umpire B
+913,2022,Chennai,2022-06-05,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,bat,runs,0,Chennai Super Kings,2,0,Ruturaj Gaikwad,MA Chidambaram Stadium,Umpire A,Umpire B
+914,2022,Lucknow,2022-06-06,Lucknow Super Giants,Mumbai Indians,Mumbai Indians,bat,wickets,0,Lucknow Super Giants,0,8,Marcus Stoinis,BRSABV Ekana Cricket Stadium,Umpire A,Umpire B
+915,2023,Mumbai,2023-03-25,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,runs,0,Mumbai Indians,6,0,Ishan Kishan,Wankhede Stadium,Umpire A,Umpire B
+916,2023,Lucknow,2023-03-26,Lucknow Super Giants,Sunrisers Hyderabad,Sunrisers Hyderabad,field,runs,0,Lucknow Super Giants,17,0,Ayush Badoni,BRSABV Ekana Cricket Stadium,Umpire A,Umpire B
+917,2023,Lucknow,2023-03-27,Lucknow Super Giants,Punjab Kings,Punjab Kings,bat,runs,0,Punjab Kings,21,0,Chris Gayle,BRSABV Ekana Cricket Stadium,Umpire A,Umpire B
+918,2023,Bangalore,2023-03-28,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,wickets,0,Delhi Capitals,0,5,Rishabh Pant,M.Chinnaswamy Stadium,Umpire A,Umpire B
+919,2023,Bangalore,2023-03-29,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,wickets,0,Royal Challengers Bangalore,0,3,Glenn Maxwell,M.Chinnaswamy Stadium,Umpire A,Umpire B
+920,2023,Bangalore,2023-03-30,Royal Challengers Bangalore,Gujarat Titans,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,12,0,Virat Kohli,M.Chinnaswamy Stadium,Umpire A,Umpire B
+921,2023,Hyderabad,2023-03-31,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,runs,0,Sunrisers Hyderabad,47,0,Nicholas Pooran,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+922,2023,Mumbai,2023-04-01,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,wickets,0,Mumbai Indians,0,8,Ishan Kishan,Wankhede Stadium,Umpire A,Umpire B
+923,2023,Lucknow,2023-04-02,Lucknow Super Giants,Delhi Capitals,Lucknow Super Giants,field,runs,0,Delhi Capitals,34,0,David Warner,BRSABV Ekana Cricket Stadium,Umpire A,Umpire B
+924,2023,Mohali,2023-04-03,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,field,runs,0,Sunrisers Hyderabad,53,0,Manish Pandey,Punjab Cricket Association Stadium,Umpire A,Umpire B
+925,2023,Mohali,2023-04-04,Punjab Kings,Delhi Capitals,Punjab Kings,field,runs,0,Delhi Capitals,18,0,Rishabh Pant,Punjab Cricket Association Stadium,Umpire A,Umpire B
+926,2023,Mohali,2023-04-05,Punjab Kings,Mumbai Indians,Punjab Kings,field,wickets,0,Punjab Kings,0,1,Mayank Agarwal,Punjab Cricket Association Stadium,Umpire A,Umpire B
+927,2023,Mohali,2023-04-06,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,wickets,0,Punjab Kings,0,4,Mayank Agarwal,Punjab Cricket Association Stadium,Umpire A,Umpire B
+928,2023,Delhi,2023-04-07,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,field,runs,0,Kolkata Knight Riders,43,0,Shubman Gill,Arun Jaitley Stadium,Umpire A,Umpire B
+929,2023,Lucknow,2023-04-08,Lucknow Super Giants,Rajasthan Royals,Rajasthan Royals,field,runs,0,Lucknow Super Giants,41,0,Ayush Badoni,BRSABV Ekana Cricket Stadium,Umpire A,Umpire B
+930,2023,Mumbai,2023-04-09,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,runs,0,Sunrisers Hyderabad,8,0,Manish Pandey,Wankhede Stadium,Umpire A,Umpire B
+931,2023,Mumbai,2023-04-10,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,wickets,0,Delhi Capitals,0,8,Rishabh Pant,Wankhede Stadium,Umpire A,Umpire B
+932,2023,Kolkata,2023-04-11,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,runs,0,Kolkata Knight Riders,62,0,Andre Russell,Eden Gardens,Umpire A,Umpire B
+933,2023,Jaipur,2023-04-12,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,bat,runs,0,Rajasthan Royals,71,0,Devdutt Padikkal,Sawai Mansingh Stadium,Umpire A,Umpire B
+934,2023,Lucknow,2023-04-13,Lucknow Super Giants,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,4,0,Manish Pandey,BRSABV Ekana Cricket Stadium,Umpire A,Umpire B
+935,2023,Jaipur,2023-04-14,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,wickets,0,Rajasthan Royals,0,4,Devdutt Padikkal,Sawai Mansingh Stadium,Umpire A,Umpire B
+936,2023,Delhi,2023-04-15,Delhi Capitals,Lucknow Super Giants,Delhi Capitals,field,wickets,0,Delhi Capitals,0,5,Axar Patel,Arun Jaitley Stadium,Umpire A,Umpire B
+937,2023,Kolkata,2023-04-16,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,wickets,0,Kolkata Knight Riders,0,5,Andre Russell,Eden Gardens,Umpire A,Umpire B
+938,2023,Chennai,2023-04-17,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,field,runs,0,Delhi Capitals,4,0,David Warner,MA Chidambaram Stadium,Umpire A,Umpire B
+939,2023,Mumbai,2023-04-18,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat,runs,0,Chennai Super Kings,1,0,Devon Conway,Wankhede Stadium,Umpire A,Umpire B
+940,2023,Ahmedabad,2023-04-19,Gujarat Titans,Punjab Kings,Punjab Kings,field,wickets,1,Punjab Kings,0,8,KL Rahul,Narendra Modi Stadium,Umpire A,Umpire B
+941,2023,Hyderabad,2023-04-20,Sunrisers Hyderabad,Lucknow Super Giants,Sunrisers Hyderabad,field,wickets,0,Sunrisers Hyderabad,0,3,Kane Williamson,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+942,2023,Hyderabad,2023-04-21,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,field,wickets,0,Sunrisers Hyderabad,0,3,Manish Pandey,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+943,2023,Jaipur,2023-04-22,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,runs,0,Rajasthan Royals,1,0,Sanju Samson,Sawai Mansingh Stadium,Umpire A,Umpire B
+944,2023,Lucknow,2023-04-23,Lucknow Super Giants,Kolkata Knight Riders,Lucknow Super Giants,bat,wickets,0,Kolkata Knight Riders,0,3,Eoin Morgan,BRSABV Ekana Cricket Stadium,Umpire A,Umpire B
+945,2023,Delhi,2023-04-24,Delhi Capitals,Gujarat Titans,Gujarat Titans,bat,wickets,0,Delhi Capitals,0,9,David Warner,Arun Jaitley Stadium,Umpire A,Umpire B
+946,2023,Mumbai,2023-04-25,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,runs,0,Mumbai Indians,18,0,Hardik Pandya,Wankhede Stadium,Umpire A,Umpire B
+947,2023,Hyderabad,2023-04-26,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,2,0,Kane Williamson,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+948,2023,Lucknow,2023-04-27,Lucknow Super Giants,Gujarat Titans,Lucknow Super Giants,field,runs,0,Gujarat Titans,15,0,Hardik Pandya,BRSABV Ekana Cricket Stadium,Umpire A,Umpire B
+949,2023,Chennai,2023-04-28,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,5,AB de Villiers,MA Chidambaram Stadium,Umpire A,Umpire B
+950,2023,Mohali,2023-04-29,Punjab Kings,Lucknow Super Giants,Punjab Kings,field,runs,0,Lucknow Super Giants,26,0,KL Rahul,Punjab Cricket Association Stadium,Umpire A,Umpire B
+951,2023,Kolkata,2023-04-30,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,29,0,Venkatesh Iyer,Eden Gardens,Umpire A,Umpire B
+952,2023,Bangalore,2023-05-01,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,23,0,Faf du Plessis,M.Chinnaswamy Stadium,Umpire A,Umpire B
+953,2023,Jaipur,2023-05-02,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,wickets,0,Mumbai Indians,0,9,Hardik Pandya,Sawai Mansingh Stadium,Umpire A,Umpire B
+954,2023,Chennai,2023-05-03,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,field,runs,0,Delhi Capitals,1,0,Rishabh Pant,MA Chidambaram Stadium,Umpire A,Umpire B
+955,2023,Chennai,2023-05-04,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,wickets,0,Kolkata Knight Riders,0,6,Venkatesh Iyer,MA Chidambaram Stadium,Umpire A,Umpire B
+956,2023,Delhi,2023-05-05,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,wickets,0,Sunrisers Hyderabad,0,9,David Warner,Arun Jaitley Stadium,Umpire A,Umpire B
+957,2023,Ahmedabad,2023-05-06,Gujarat Titans,Mumbai Indians,Gujarat Titans,bat,runs,1,Gujarat Titans,9,0,Shubman Gill,Narendra Modi Stadium,Umpire A,Umpire B
+958,2023,Lucknow,2023-05-07,Lucknow Super Giants,Mumbai Indians,Lucknow Super Giants,bat,wickets,0,Mumbai Indians,0,9,Hardik Pandya,BRSABV Ekana Cricket Stadium,Umpire A,Umpire B
+959,2023,Hyderabad,2023-05-08,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,6,0,Jonny Bairstow,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+960,2023,Jaipur,2023-05-09,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,runs,0,Kolkata Knight Riders,15,0,Eoin Morgan,Sawai Mansingh Stadium,Umpire A,Umpire B
+961,2023,Chennai,2023-05-10,Chennai Super Kings,Punjab Kings,Chennai Super Kings,field,wickets,0,Chennai Super Kings,0,6,Faf du Plessis,MA Chidambaram Stadium,Umpire A,Umpire B
+962,2023,Mumbai,2023-05-11,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat,wickets,0,Mumbai Indians,0,7,Kieron Pollard,Wankhede Stadium,Umpire A,Umpire B
+963,2023,Delhi,2023-05-12,Delhi Capitals,Punjab Kings,Punjab Kings,field,runs,1,Delhi Capitals,70,0,Axar Patel,Arun Jaitley Stadium,Umpire A,Umpire B
+964,2023,Kolkata,2023-05-13,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,bat,wickets,1,Kolkata Knight Riders,0,1,Andre Russell,Eden Gardens,Umpire A,Umpire B
+965,2023,Chennai,2023-05-14,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,wickets,0,Rajasthan Royals,0,3,Shimron Hetmyer,MA Chidambaram Stadium,Umpire A,Umpire B
+966,2023,Chennai,2023-05-15,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,wickets,0,Chennai Super Kings,0,6,Ambati Rayudu,MA Chidambaram Stadium,Umpire A,Umpire B
+967,2023,Chennai,2023-05-16,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,runs,0,Chennai Super Kings,1,0,Faf du Plessis,MA Chidambaram Stadium,Umpire A,Umpire B
+968,2023,Ahmedabad,2023-05-17,Gujarat Titans,Delhi Capitals,Delhi Capitals,field,runs,0,Gujarat Titans,94,0,Abhinav Manohar,Narendra Modi Stadium,Umpire A,Umpire B
+969,2023,Jaipur,2023-05-18,Rajasthan Royals,Punjab Kings,Punjab Kings,bat,runs,0,Punjab Kings,3,0,KL Rahul,Sawai Mansingh Stadium,Umpire A,Umpire B
+970,2023,Chennai,2023-05-19,Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,runs,0,Delhi Capitals,27,0,David Warner,MA Chidambaram Stadium,Umpire A,Umpire B
+971,2023,Mumbai,2023-05-20,Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,runs,0,Mumbai Indians,23,0,Rohit Sharma,Wankhede Stadium,Umpire A,Umpire B
+972,2023,Bangalore,2023-05-21,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,bat,runs,0,Rajasthan Royals,21,0,Shimron Hetmyer,M.Chinnaswamy Stadium,Umpire A,Umpire B
+973,2023,Chennai,2023-05-22,Chennai Super Kings,Gujarat Titans,Gujarat Titans,field,runs,0,Chennai Super Kings,29,0,Ambati Rayudu,MA Chidambaram Stadium,Umpire A,Umpire B
+974,2023,Mohali,2023-05-23,Punjab Kings,Lucknow Super Giants,Lucknow Super Giants,bat,runs,0,Lucknow Super Giants,16,0,KL Rahul,Punjab Cricket Association Stadium,Umpire A,Umpire B
+975,2023,Jaipur,2023-05-24,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,runs,0,Rajasthan Royals,32,0,Devdutt Padikkal,Sawai Mansingh Stadium,Umpire A,Umpire B
+976,2023,Mohali,2023-05-25,Punjab Kings,Mumbai Indians,Punjab Kings,field,wickets,0,Punjab Kings,0,3,Mayank Agarwal,Punjab Cricket Association Stadium,Umpire A,Umpire B
+977,2023,Delhi,2023-05-26,Delhi Capitals,Rajasthan Royals,Delhi Capitals,field,runs,0,Rajasthan Royals,4,0,Shimron Hetmyer,Arun Jaitley Stadium,Umpire A,Umpire B
+978,2023,Ahmedabad,2023-05-27,Gujarat Titans,Punjab Kings,Gujarat Titans,bat,wickets,0,Punjab Kings,0,7,Liam Livingstone,Narendra Modi Stadium,Umpire A,Umpire B
+979,2023,Jaipur,2023-05-28,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,wickets,0,Rajasthan Royals,0,1,Jos Buttler,Sawai Mansingh Stadium,Umpire A,Umpire B
+980,2023,Hyderabad,2023-05-29,Sunrisers Hyderabad,Gujarat Titans,Sunrisers Hyderabad,field,runs,0,Gujarat Titans,25,0,Wriddhiman Saha,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+981,2023,Hyderabad,2023-05-30,Sunrisers Hyderabad,Gujarat Titans,Gujarat Titans,bat,wickets,0,Sunrisers Hyderabad,0,4,Manish Pandey,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+982,2023,Ahmedabad,2023-05-31,Gujarat Titans,Chennai Super Kings,Gujarat Titans,field,runs,0,Chennai Super Kings,4,0,Ruturaj Gaikwad,Narendra Modi Stadium,Umpire A,Umpire B
+983,2023,Mumbai,2023-06-01,Mumbai Indians,Lucknow Super Giants,Mumbai Indians,field,runs,0,Lucknow Super Giants,18,0,Marcus Stoinis,Wankhede Stadium,Umpire A,Umpire B
+984,2023,Ahmedabad,2023-06-02,Gujarat Titans,Lucknow Super Giants,Lucknow Super Giants,bat,runs,0,Lucknow Super Giants,8,0,Ayush Badoni,Narendra Modi Stadium,Umpire A,Umpire B
+985,2023,Mumbai,2023-06-03,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,wickets,0,Sunrisers Hyderabad,0,2,David Warner,Wankhede Stadium,Umpire A,Umpire B
+986,2023,Kolkata,2023-06-04,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,84,0,Manish Pandey,Eden Gardens,Umpire A,Umpire B
+987,2023,Jaipur,2023-06-05,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,runs,0,Rajasthan Royals,17,0,Sanju Samson,Sawai Mansingh Stadium,Umpire A,Umpire B
+988,2023,Delhi,2023-06-06,Delhi Capitals,Rajasthan Royals,Delhi Capitals,bat,runs,0,Delhi Capitals,16,0,Shikhar Dhawan,Arun Jaitley Stadium,Umpire A,Umpire B

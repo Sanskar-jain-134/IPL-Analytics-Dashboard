@@ -1,0 +1,375 @@
+import streamlit as st
+import pandas as pd
+import plotly.express as px
+import plotly.graph_objects as go
+import sys, os
+
+sys.path.insert(0, os.path.dirname(__file__))
+
+from utils.data_loader import load_data
+from pages import team_analysis, batsman_analysis, bowler_analysis, other_analysis
+
+# ── Page Config ───────────────────────────────────────────────────────────────
+st.set_page_config(
+    page_title="IPL Analytics Dashboard",
+    page_icon="🏏",
+    layout="wide",
+    initial_sidebar_state="expanded",
+)
+
+# ── Global CSS ────────────────────────────────────────────────────────────────
+st.markdown("""
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&family=Space+Grotesk:wght@300;400;500;600&display=swap');
+
+  :root {
+    --bg-primary:   #0a0e1a;
+    --bg-secondary: #111827;
+    --bg-card:      #1a2235;
+    --accent-gold:  #f59e0b;
+    --accent-blue:  #3b82f6;
+    --accent-red:   #ef4444;
+    --accent-green: #22c55e;
+    --text-primary: #f1f5f9;
+    --text-muted:   #94a3b8;
+    --border:       rgba(255,255,255,0.08);
+  }
+
+  html, body, .stApp {
+    background-color: var(--bg-primary) !important;
+    color: var(--text-primary) !important;
+    font-family: 'Space Grotesk', sans-serif;
+  }
+
+  /* Sidebar */
+  [data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #0d1321 0%, #1a2235 100%) !important;
+    border-right: 1px solid var(--border);
+  }
+  [data-testid="stSidebar"] * { color: var(--text-primary) !important; }
+
+  /* Header */
+  .dashboard-header {
+    text-align: center;
+    padding: 1.5rem 0 1rem;
+    margin-bottom: 0.5rem;
+  }
+  .dashboard-title {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 3rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #f59e0b 0%, #ef4444 50%, #3b82f6 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    letter-spacing: 2px;
+    margin: 0;
+    line-height: 1;
+  }
+  .dashboard-subtitle {
+    color: var(--text-muted);
+    font-size: 1rem;
+    margin-top: 0.25rem;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-weight: 300;
+  }
+  .ipl-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, #f59e0b, #ef4444);
+    color: #0a0e1a;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+    padding: 0.15rem 0.75rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    margin-bottom: 0.5rem;
+  }
+
+  /* Section title */
+  .section-title {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    border-left: 4px solid var(--accent-gold);
+    padding-left: 0.75rem;
+    margin-bottom: 1rem;
+  }
+
+  /* KPI Cards */
+  .kpi-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.1rem 1.2rem;
+    margin-bottom: 1rem;
+    border-top: 3px solid var(--accent-gold);
+    transition: transform 0.2s;
+  }
+  .kpi-card:hover { transform: translateY(-2px); }
+  .kpi-label {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 600;
+    margin-bottom: 0.35rem;
+  }
+  .kpi-value {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: var(--accent-gold);
+    line-height: 1.1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .kpi-sub {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    margin-top: 0.2rem;
+  }
+
+  /* Nav buttons */
+  .stButton > button {
+    background: transparent !important;
+    color: var(--text-muted) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 8px !important;
+    width: 100% !important;
+    text-align: left !important;
+    padding: 0.6rem 1rem !important;
+    font-size: 0.9rem !important;
+    transition: all 0.2s !important;
+    font-family: 'Space Grotesk', sans-serif !important;
+  }
+  .stButton > button:hover {
+    background: var(--bg-card) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--accent-gold) !important;
+  }
+
+  /* Inputs */
+  .stSelectbox > div > div,
+  .stMultiselect > div > div {
+    background: var(--bg-card) !important;
+    border-color: var(--border) !important;
+    color: var(--text-primary) !important;
+    border-radius: 8px !important;
+  }
+  .stSlider > div > div > div { background: var(--accent-blue) !important; }
+
+  /* Divider */
+  hr { border-color: var(--border) !important; margin: 0.5rem 0 1rem !important; }
+
+  /* Dataframe */
+  [data-testid="stDataFrame"] { border-radius: 8px; overflow: hidden; }
+
+  /* Plotly tooltip / modebar */
+  .js-plotly-plot .modebar { background: transparent !important; }
+
+  /* Hide streamlit branding */
+  #MainMenu, footer, header { visibility: hidden; }
+  .block-container { padding-top: 1rem !important; }
+
+  /* Sidebar nav section */
+  .nav-section-title {
+    font-size: 0.65rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin: 1rem 0 0.4rem;
+    font-weight: 600;
+  }
+  .stat-pill {
+    display: inline-block;
+    background: rgba(251,146,60,0.15);
+    border: 1px solid rgba(251,146,60,0.3);
+    color: var(--accent-gold);
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 0.1rem 0.5rem;
+    border-radius: 999px;
+    margin: 0.15rem;
+  }
+</style>
+""", unsafe_allow_html=True)
+
+# ── Load Data ─────────────────────────────────────────────────────────────────
+@st.cache_data
+def get_data():
+    return load_data()
+
+with st.spinner("Loading IPL data..."):
+    matches, deliveries = get_data()
+
+# ── Sidebar ───────────────────────────────────────────────────────────────────
+with st.sidebar:
+    st.markdown("""
+    <div style="text-align:center; padding: 0.5rem 0 1rem;">
+        <div style="font-family:'Rajdhani',sans-serif; font-size:1.6rem; font-weight:700;
+                    background:linear-gradient(135deg,#f59e0b,#ef4444);
+                    -webkit-background-clip:text; -webkit-text-fill-color:transparent;
+                    background-clip:text; letter-spacing:2px;">
+            🏏 IPL Analytics
+        </div>
+        <div style="color:#64748b; font-size:0.7rem; letter-spacing:3px; margin-top:0.2rem;">
+            DASHBOARD v1.0
+        </div>
+    </div>
+    """, unsafe_allow_html=True)
+
+    st.markdown('<div class="nav-section-title">📊 Navigation</div>', unsafe_allow_html=True)
+
+    pages = {
+        "🏠  Overview":         "overview",
+        "🏏  Team Analysis":    "team",
+        "🧑  Batsman Analysis": "batsman",
+        "🎳  Bowler Analysis":  "bowler",
+        "🪙  Toss Analysis":    "toss",
+        "🏟️  Stadium Analysis": "stadium",
+        "📅  Season Analysis":  "season",
+    }
+    if "page" not in st.session_state:
+        st.session_state["page"] = "overview"
+
+    for label, key in pages.items():
+        if st.button(label, key=f"nav_{key}"):
+            st.session_state["page"] = key
+
+    st.markdown("---")
+    st.markdown('<div class="nav-section-title">📈 Quick Stats</div>', unsafe_allow_html=True)
+    total_matches   = len(matches)
+    total_seasons   = matches["season"].nunique()
+    total_teams     = len(set(matches["team1"].unique()) | set(matches["team2"].unique()))
+    total_deliveries= len(deliveries)
+
+    st.markdown(f"""
+    <span class="stat-pill">🏏 {total_matches} Matches</span>
+    <span class="stat-pill">📅 {total_seasons} Seasons</span>
+    <span class="stat-pill">🤝 {total_teams} Teams</span>
+    <span class="stat-pill">⚡ {total_deliveries:,} Balls</span>
+    """, unsafe_allow_html=True)
+
+    st.markdown("---")
+    st.caption("Data: 2008–2023 | Simulated for demo")
+
+# ── Main Content ──────────────────────────────────────────────────────────────
+page = st.session_state.get("page", "overview")
+
+if page == "overview":
+    # ── Dashboard Header ──────────────────────────────────────────────────────
+    st.markdown("""
+    <div class="dashboard-header">
+        <div class="ipl-badge">INDIAN PREMIER LEAGUE</div>
+        <h1 class="dashboard-title">IPL ANALYTICS DASHBOARD</h1>
+        <p class="dashboard-subtitle">2008 – 2023 · Data-Driven Cricket Intelligence</p>
+    </div>
+    """, unsafe_allow_html=True)
+
+    # Overview KPIs
+    c1, c2, c3, c4, c5 = st.columns(5)
+    total_runs  = int(deliveries["batsman_runs"].sum())
+    total_wkts  = int(deliveries["dismissal_kind"].notna().sum())
+    most_titles = matches.groupby("winner").size().idxmax()
+    kpis = [
+        ("🏏 Total Matches",   f"{total_matches:,}",  "2008–2023"),
+        ("🏟️  Total Seasons",  f"{total_seasons}",    "editions"),
+        ("⚡ Total Runs",      f"{total_runs:,}",      "all innings"),
+        ("🎳 Total Wickets",   f"{total_wkts:,}",      "all innings"),
+        ("🏆 Most Titles",     most_titles[:12],        "IPL Champions"),
+    ]
+    for col, (label, val, sub) in zip([c1, c2, c3, c4, c5], kpis):
+        col.markdown(f"""
+        <div class="kpi-card">
+            <div class="kpi-label">{label}</div>
+            <div class="kpi-value">{val}</div>
+            <div class="kpi-sub">{sub}</div>
+        </div>""", unsafe_allow_html=True)
+
+    st.markdown("---")
+
+    col_a, col_b = st.columns(2)
+    with col_a:
+        st.markdown("#### 🏆 All-Time Wins Leaderboard")
+        wins = matches.groupby("winner").size().reset_index(name="Wins").sort_values("Wins", ascending=True).tail(10)
+        fig = px.bar(wins, x="Wins", y="winner", orientation="h",
+                     color="Wins", color_continuous_scale="RdYlGn",
+                     text="Wins", template="plotly_dark")
+        fig.update_traces(textposition="outside")
+        fig.update_layout(height=400, plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
+                          font_color="#e0e0e0", coloraxis_showscale=False, yaxis_title="",
+                          margin=dict(l=10, r=30, t=10, b=10))
+        st.plotly_chart(fig, use_container_width=True)
+
+    with col_b:
+        st.markdown("#### 📅 Matches Per Season")
+        mps = matches.groupby("season").size().reset_index(name="Matches")
+        fig2 = px.area(mps, x="season", y="Matches", template="plotly_dark",
+                       color_discrete_sequence=["#3b82f6"])
+        fig2.update_traces(fill="tozeroy", fillcolor="rgba(59,130,246,0.2)")
+        fig2.update_layout(height=400, plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
+                           font_color="#e0e0e0", margin=dict(l=10, r=10, t=10, b=10))
+        st.plotly_chart(fig2, use_container_width=True)
+
+    col_c, col_d = st.columns(2)
+    with col_c:
+        st.markdown("#### 🏏 Top 10 Run Scorers (All Time)")
+        bat_top = deliveries.groupby("batsman")["batsman_runs"].sum().reset_index(name="Runs").sort_values("Runs", ascending=False).head(10)
+        fig3 = px.bar(bat_top, x="batsman", y="Runs", color="Runs",
+                      color_continuous_scale="Oranges", template="plotly_dark", text_auto=True)
+        fig3.update_layout(height=380, plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
+                           font_color="#e0e0e0", coloraxis_showscale=False,
+                           xaxis_tickangle=-30, margin=dict(l=10, r=10, t=10, b=80))
+        st.plotly_chart(fig3, use_container_width=True)
+
+    with col_d:
+        st.markdown("#### 🎳 Top 10 Wicket Takers (All Time)")
+        bowl_top = deliveries[deliveries["dismissal_kind"].notna() & (deliveries["dismissal_kind"] != "run out")] \
+            .groupby("bowler").size().reset_index(name="Wickets").sort_values("Wickets", ascending=False).head(10)
+        fig4 = px.bar(bowl_top, x="bowler", y="Wickets", color="Wickets",
+                      color_continuous_scale="Blues", template="plotly_dark", text_auto=True)
+        fig4.update_layout(height=380, plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
+                           font_color="#e0e0e0", coloraxis_showscale=False,
+                           xaxis_tickangle=-30, margin=dict(l=10, r=10, t=10, b=80))
+        st.plotly_chart(fig4, use_container_width=True)
+
+    st.markdown("#### 🔥 Run Rate Trend — Powerplay vs Death Overs (All Seasons)")
+    pp   = deliveries[deliveries["over"] <= 6].groupby(
+           deliveries["match_id"].map(matches.set_index("id")["season"]))["batsman_runs"].mean().reset_index()
+    death= deliveries[deliveries["over"] >= 17].groupby(
+           deliveries["match_id"].map(matches.set_index("id")["season"]))["batsman_runs"].mean().reset_index()
+    pp.columns = ["Season","Powerplay"]; death.columns = ["Season","Death Overs"]
+    rr = pp.merge(death, on="Season")
+    fig5 = go.Figure()
+    fig5.add_trace(go.Scatter(x=rr["Season"], y=(rr["Powerplay"]*6).round(2), name="Powerplay RR",
+                              mode="lines+markers", line=dict(color="#3b82f6", width=2)))
+    fig5.add_trace(go.Scatter(x=rr["Season"], y=(rr["Death Overs"]*6).round(2), name="Death Overs RR",
+                              mode="lines+markers", line=dict(color="#ef4444", width=2)))
+    fig5.update_layout(height=340, template="plotly_dark",
+                       plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
+                       font_color="#e0e0e0", legend=dict(orientation="h", y=1.1),
+                       yaxis_title="Run Rate", xaxis_title="Season",
+                       margin=dict(l=10, r=10, t=10, b=10))
+    st.plotly_chart(fig5, use_container_width=True)
+
+elif page == "team":
+    team_analysis.render(matches, deliveries)
+
+elif page == "batsman":
+    batsman_analysis.render(matches, deliveries)
+
+elif page == "bowler":
+    bowler_analysis.render(matches, deliveries)
+
+elif page == "toss":
+    other_analysis.render_toss(matches, deliveries)
+
+elif page == "stadium":
+    other_analysis.render_stadium(matches, deliveries)
+
+elif page == "season":
+    other_analysis.render_season(matches, deliveries)
