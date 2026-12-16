@@ -250,3 +250,18 @@ def render_season(matches, deliveries):
                           .applymap(lambda _: "background-color: rgba(167,139,250,0.15)",
                                      subset=["Purple Cap","Purple Wickets"]),
                  use_container_width=True, hide_index=True)
+
+
+def render(matches, deliveries):
+    analysis = st.radio(
+        "Choose an analysis",
+        ["Toss", "Stadium", "Season"],
+        horizontal=True,
+        key="other_analysis_choice",
+    )
+    if analysis == "Toss":
+        render_toss(matches, deliveries)
+    elif analysis == "Stadium":
+        render_stadium(matches, deliveries)
+    else:
+        render_season(matches, deliveries)
