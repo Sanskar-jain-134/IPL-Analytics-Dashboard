@@ -270,6 +270,16 @@ Open your browser at:
 http://localhost:8501
 ```
 
+## Groq AI assistant
+
+The **IPL AI Assistant** page uses Groq chat completions to answer questions using a short summary of the dashboard data. Set `GROQ_API_KEY` in Streamlit secrets or as an environment variable. For local secrets, create `.streamlit/secrets.toml` with:
+
+```toml
+GROQ_API_KEY = "your-groq-api-key"
+```
+
+For Streamlit Community Cloud, add the same setting under the app's **Settings → Secrets**. Do not commit the key. The assistant sends prompts to Groq, and the dashboard data is simulated demo data.
+
 ---
 
 # 🚢 Deployment

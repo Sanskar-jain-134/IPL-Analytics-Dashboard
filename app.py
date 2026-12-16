@@ -7,7 +7,7 @@ import sys, os
 sys.path.insert(0, os.path.dirname(__file__))
 
 from utils.data_loader import load_data
-from pages import team_analysis, batsman_analysis, bowler_analysis, other_analysis, career_analysis
+from pages import team_analysis, batsman_analysis, bowler_analysis, other_analysis, career_analysis, ai_assistant
 
 # ── Page Config ───────────────────────────────────────────────────────────────
 st.set_page_config(
@@ -236,6 +236,7 @@ with st.sidebar:
         "🎳  Bowler Analysis":  "bowler",
         "📈  Career Analysis":  "career",
         "📊  Other Analysis":   "other",
+        "🤖  IPL AI Assistant": "ai",
     }
     if "page" not in st.session_state:
         st.session_state["page"] = "overview"
@@ -378,3 +379,6 @@ elif page == "other":
 
 elif page == "bowler":
     bowler_analysis.render(matches, deliveries)
+
+elif page == "ai":
+    ai_assistant.render(matches, deliveries)
