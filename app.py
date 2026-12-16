@@ -7,11 +7,11 @@ import sys, os
 sys.path.insert(0, os.path.dirname(__file__))
 
 from utils.data_loader import load_data
-from pages import team_analysis, batsman_analysis, bowler_analysis, other_analysis
+from pages import team_analysis, batsman_analysis, bowler_analysis, other_analysis, career_analysis
 
 # ── Page Config ───────────────────────────────────────────────────────────────
 st.set_page_config(
-    page_title="IPL Analytics Dashboard",
+    page_title="IPL Statistics Dashboard",
     page_icon="🏏",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -46,6 +46,8 @@ st.markdown("""
     background: linear-gradient(180deg, #0d1321 0%, #1a2235 100%) !important;
     border-right: 1px solid var(--border);
   }
+  /* Streamlit auto-discovers files in pages/; use the dashboard navigation below. */
+  [data-testid="stSidebarNav"] { display: none !important; }
   [data-testid="stSidebar"] * { color: var(--text-primary) !important; }
 
   /* Header */
@@ -214,7 +216,7 @@ with st.sidebar:
                     background:linear-gradient(135deg,#f59e0b,#ef4444);
                     -webkit-background-clip:text; -webkit-text-fill-color:transparent;
                     background-clip:text; letter-spacing:2px;">
-            🏏 IPL Analytics
+            🏏 IPL Statistics
         </div>
         <div style="color:#64748b; font-size:0.7rem; letter-spacing:3px; margin-top:0.2rem;">
             DASHBOARD v1.0
@@ -229,16 +231,19 @@ with st.sidebar:
         "🏏  Team Analysis":    "team",
         "🧑  Batsman Analysis": "batsman",
         "🎳  Bowler Analysis":  "bowler",
-        "🪙  Toss Analysis":    "toss",
-        "🏟️  Stadium Analysis": "stadium",
-        "📅  Season Analysis":  "season",
+        "📈  Career Analysis":  "career",
+        "📊  Other Analysis":   "other",
     }
     if "page" not in st.session_state:
         st.session_state["page"] = "overview"
+    elif st.session_state["page"] in {"toss", "stadium", "season"}:
+        st.session_state["page"] = "other"
+
+    def set_active_page(page_key):
+        st.session_state["page"] = page_key
 
     for label, key in pages.items():
-        if st.button(label, key=f"nav_{key}"):
-            st.session_state["page"] = key
+        st.button(label, key=f"nav_{key}", on_click=set_active_page, args=(key,))
 
     st.markdown("---")
     st.markdown('<div class="nav-section-title">📈 Quick Stats</div>', unsafe_allow_html=True)
@@ -265,7 +270,7 @@ if page == "overview":
     st.markdown("""
     <div class="dashboard-header">
         <div class="ipl-badge">INDIAN PREMIER LEAGUE</div>
-        <h1 class="dashboard-title">IPL ANALYTICS DASHBOARD</h1>
+        <h1 class="dashboard-title">IPL STATISTICS DASHBOARD</h1>
         <p class="dashboard-subtitle">2008 – 2023 · Data-Driven Cricket Intelligence</p>
     </div>
     """, unsafe_allow_html=True)
@@ -362,14 +367,11 @@ elif page == "team":
 elif page == "batsman":
     batsman_analysis.render(matches, deliveries)
 
+elif page == "career":
+    career_analysis.render(matches, deliveries)
+
+elif page == "other":
+    other_analysis.render(matches, deliveries)
+
 elif page == "bowler":
     bowler_analysis.render(matches, deliveries)
-
-elif page == "toss":
-    other_analysis.render_toss(matches, deliveries)
-
-elif page == "stadium":
-    other_analysis.render_stadium(matches, deliveries)
-
-elif page == "season":
-    other_analysis.render_season(matches, deliveries)
