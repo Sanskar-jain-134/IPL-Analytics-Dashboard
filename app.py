@@ -6,7 +6,7 @@ import sys, os
 
 sys.path.insert(0, os.path.dirname(__file__))
 
-from utils.data_loader import load_data
+from utils.data_loader import SEASON_CHAMPIONS, load_data
 from pages import team_analysis, batsman_analysis, bowler_analysis, other_analysis, career_analysis, ai_assistant
 
 # ── Page Config ───────────────────────────────────────────────────────────────
@@ -201,12 +201,8 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # ── Load Data ─────────────────────────────────────────────────────────────────
-@st.cache_data
-def get_data():
-    return load_data()
-
 with st.spinner("Loading IPL data..."):
-    matches, deliveries = get_data()
+    matches, deliveries = load_data()
 
 first_season = int(matches["season"].min())
 latest_season = int(matches["season"].max())
@@ -260,11 +256,12 @@ with st.sidebar:
     <span class="stat-pill">🏏 {total_matches} Matches</span>
     <span class="stat-pill">📅 {total_seasons} Seasons</span>
     <span class="stat-pill">🤝 {total_teams} Teams</span>
-    <span class="stat-pill">⚡ {total_deliveries:,} Balls</span>
+    <span class="stat-pill">⚡ {total_deliveries:,} Deliveries</span>
     """, unsafe_allow_html=True)
 
     st.markdown("---")
-    st.caption(f"Data: {first_season}–{latest_season} | Simulated for demo")
+    st.caption(f"Coverage: {first_season}–{latest_season} · {total_matches:,} matches")
+    st.caption("Source: [Cricsheet IPL data](https://cricsheet.org/downloads/) · ODC-BY 1.0")
 
 # ── Main Content ──────────────────────────────────────────────────────────────
 page = st.session_state.get("page", "overview")
@@ -281,15 +278,16 @@ if page == "overview":
 
     # Overview KPIs
     c1, c2, c3, c4, c5 = st.columns(5)
-    total_runs  = int(deliveries["batsman_runs"].sum())
-    total_wkts  = int(deliveries["dismissal_kind"].notna().sum())
-    most_titles = matches.groupby("winner").size().idxmax()
+    total_runs = int(deliveries["total_runs"].sum())
+    total_wkts = int(deliveries["wicket_count"].sum())
+    title_counts = pd.Series(SEASON_CHAMPIONS).value_counts()
+    most_titles = title_counts.index[0]
     kpis = [
         ("🏏 Total Matches",   f"{total_matches:,}",  f"{first_season}–{latest_season}"),
         ("🏟️  Total Seasons",  f"{total_seasons}",    "editions"),
         ("⚡ Total Runs",      f"{total_runs:,}",      "all innings"),
         ("🎳 Total Wickets",   f"{total_wkts:,}",      "all innings"),
-        ("🏆 Most Titles",     most_titles[:12],        "IPL Champions"),
+        ("🏆 Most Titles",     most_titles[:12],        f"{int(title_counts.iloc[0])} IPL titles"),
     ]
     for col, (label, val, sub) in zip([c1, c2, c3, c4, c5], kpis):
         col.markdown(f"""
@@ -312,7 +310,7 @@ if page == "overview":
         fig.update_layout(height=400, plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
                           font_color="#e0e0e0", coloraxis_showscale=False, yaxis_title="",
                           margin=dict(l=10, r=30, t=10, b=10))
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch", alt="IPL teams ranked by match wins.")
 
     with col_b:
         st.markdown("#### 📅 Matches Per Season")
@@ -322,7 +320,7 @@ if page == "overview":
         fig2.update_traces(fill="tozeroy", fillcolor="rgba(59,130,246,0.2)")
         fig2.update_layout(height=400, plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
                            font_color="#e0e0e0", margin=dict(l=10, r=10, t=10, b=10))
-        st.plotly_chart(fig2, use_container_width=True)
+        st.plotly_chart(fig2, width="stretch", alt="Number of recorded IPL matches in each season.")
 
     col_c, col_d = st.columns(2)
     with col_c:
@@ -333,37 +331,50 @@ if page == "overview":
         fig3.update_layout(height=380, plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
                            font_color="#e0e0e0", coloraxis_showscale=False,
                            xaxis_tickangle=-30, margin=dict(l=10, r=10, t=10, b=80))
-        st.plotly_chart(fig3, use_container_width=True)
+        st.plotly_chart(fig3, width="stretch", alt="Leading IPL batters ranked by runs scored.")
 
     with col_d:
         st.markdown("#### 🎳 Top 10 Wicket Takers (All Time)")
-        bowl_top = deliveries[deliveries["dismissal_kind"].notna() & (deliveries["dismissal_kind"] != "run out")] \
-            .groupby("bowler").size().reset_index(name="Wickets").sort_values("Wickets", ascending=False).head(10)
+        bowl_top = deliveries.groupby("bowler")["credited_wickets"].sum().reset_index(name="Wickets") \
+            .sort_values("Wickets", ascending=False).head(10)
         fig4 = px.bar(bowl_top, x="bowler", y="Wickets", color="Wickets",
                       color_continuous_scale="Blues", template="plotly_dark", text_auto=True)
         fig4.update_layout(height=380, plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
                            font_color="#e0e0e0", coloraxis_showscale=False,
                            xaxis_tickangle=-30, margin=dict(l=10, r=10, t=10, b=80))
-        st.plotly_chart(fig4, use_container_width=True)
+        st.plotly_chart(fig4, width="stretch", alt="Bowlers ranked by wickets credited to them.")
 
     st.markdown("#### 🔥 Run Rate Trend — Powerplay vs Death Overs (All Seasons)")
-    pp   = deliveries[deliveries["over"] <= 6].groupby(
-           deliveries["match_id"].map(matches.set_index("id")["season"]))["batsman_runs"].mean().reset_index()
-    death= deliveries[deliveries["over"] >= 17].groupby(
-           deliveries["match_id"].map(matches.set_index("id")["season"]))["batsman_runs"].mean().reset_index()
-    pp.columns = ["Season","Powerplay"]; death.columns = ["Season","Death Overs"]
+    regular_deliveries = deliveries[deliveries["is_super_over"].eq(0)].copy()
+    regular_deliveries["season"] = regular_deliveries["match_id"].map(
+        matches.set_index("id")["season"]
+    )
+    regular_deliveries["legal_balls"] = (
+        regular_deliveries["wide_runs"].eq(0) & regular_deliveries["noball_runs"].eq(0)
+    ).astype(int)
+
+    def phase_run_rate(frame, name):
+        summary = frame.groupby("season").agg(
+            Runs=("total_runs", "sum"),
+            Balls=("legal_balls", "sum"),
+        )
+        summary[name] = (summary["Runs"] * 6 / summary["Balls"]).where(summary["Balls"] > 0)
+        return summary[[name]].reset_index().rename(columns={"season": "Season"})
+
+    pp = phase_run_rate(regular_deliveries[regular_deliveries["over"] <= 6], "Powerplay")
+    death = phase_run_rate(regular_deliveries[regular_deliveries["over"] >= 17], "Death Overs")
     rr = pp.merge(death, on="Season")
     fig5 = go.Figure()
-    fig5.add_trace(go.Scatter(x=rr["Season"], y=(rr["Powerplay"]*6).round(2), name="Powerplay RR",
+    fig5.add_trace(go.Scatter(x=rr["Season"], y=rr["Powerplay"].round(2), name="Powerplay RR",
                               mode="lines+markers", line=dict(color="#3b82f6", width=2)))
-    fig5.add_trace(go.Scatter(x=rr["Season"], y=(rr["Death Overs"]*6).round(2), name="Death Overs RR",
+    fig5.add_trace(go.Scatter(x=rr["Season"], y=rr["Death Overs"].round(2), name="Death Overs RR",
                               mode="lines+markers", line=dict(color="#ef4444", width=2)))
     fig5.update_layout(height=340, template="plotly_dark",
                        plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
                        font_color="#e0e0e0", legend=dict(orientation="h", y=1.1),
                        yaxis_title="Run Rate", xaxis_title="Season",
                        margin=dict(l=10, r=10, t=10, b=10))
-    st.plotly_chart(fig5, use_container_width=True)
+    st.plotly_chart(fig5, width="stretch", alt="Powerplay and death-over run rates across IPL seasons.")
 
 elif page == "team":
     team_analysis.render(matches, deliveries)

@@ -1,12 +1,12 @@
 # 🏏 IPL Analytics Dashboard
 
-> A production-ready, fully interactive IPL (Indian Premier League) cricket data analysis dashboard built with Python and Streamlit — exploring 19 seasons of simulated IPL data through visualizations, filters, and analytical insights.
+> A production-ready IPL (Indian Premier League) cricket data analysis dashboard built with Python and Streamlit — exploring Cricsheet ball-by-ball records from the 2008–2026 seasons.
 
 ---
 
 # 🌟 Project Overview
 
-**IPL Analytics Dashboard** is a **Python and Streamlit-powered data analytics platform** that provides demo insights across 19 seasons (2008–2026).
+**IPL Analytics Dashboard** is a **Python and Streamlit-powered data analytics platform** that explores historical IPL match and delivery records across 19 seasons (2008–2026).
 
 ✅ Interactive Plotly charts with zoom, hover, and filter  
 ✅ Dynamic dropdown filters — teams, players, seasons, venues  
@@ -115,11 +115,15 @@ Dashboard Display with KPI Cards & Radar Charts
 ipl-analytics-dashboard/
 ├── app.py
 ├── generate_data.py
+├── scripts/
+│   └── import_cricsheet_ipl.py
 ├── requirements.txt
 ├── README.md
 ├── datasets/
 │   ├── matches.csv
-│   └── deliveries.csv
+│   ├── deliveries.csv
+│   ├── cricsheet_ipl_json.zip
+│   └── CRICSHEET_ATTRIBUTION.md
 ├── pages/
 │   ├── __init__.py
 │   ├── team_analysis.py
@@ -140,10 +144,12 @@ ipl-analytics-dashboard/
 | File / Folder | Purpose |
 |---|---|
 | `app.py` | Main Streamlit application entry point |
-| `generate_data.py` | Script to generate synthetic IPL datasets |
+| `generate_data.py` | Compatibility wrapper for rebuilding the Cricsheet CSV datasets |
+| `scripts/import_cricsheet_ipl.py` | Converts the bundled Cricsheet JSON archive into dashboard CSV files |
 | `requirements.txt` | Python package dependencies |
-| `datasets/matches.csv` | Simulated match-level data (1,210 matches, 2008–2026) |
-| `datasets/deliveries.csv` | Simulated ball-by-ball data (290,400 deliveries) |
+| `datasets/matches.csv` | Historical match records and match metadata (1,243 matches, 2008–2026) |
+| `datasets/deliveries.csv` | Ball-by-ball records with extras, wickets, reviews, and replacement details |
+| `datasets/cricsheet_ipl_json.zip` | Original Cricsheet IPL JSON archive used to create the CSVs |
 | `pages/team_analysis.py` | Team performance analysis module |
 | `pages/batsman_analysis.py` | Batting statistics module |
 | `pages/bowler_analysis.py` | Bowling statistics module |
@@ -157,18 +163,26 @@ ipl-analytics-dashboard/
 
 | File | Rows | Columns | Description |
 |---|---|---|---|
-| `matches.csv` | 1,210 | 18 | One row per simulated match |
-| `deliveries.csv` | 290,400 | 21 | One row per simulated delivery |
+| `matches.csv` | 1,243 | 33 | One row per historical IPL match with source metadata |
+| `deliveries.csv` | 295,732 | 34 | One row per recorded delivery, including super overs |
 
 ## matches.csv Columns
 
-`id, season, city, date, team1, team2, toss_winner, toss_decision, result, dl_applied, winner, win_by_runs, win_by_wickets, player_of_match, venue, umpire1, umpire2`
+Core columns include `id`, `season`, `season_label`, `date`, teams, toss, result, margin, player of the match, venue, umpires, match stage, and JSON fields that preserve source match and innings metadata.
 
 ## deliveries.csv Columns
 
-`match_id, inning, batting_team, bowling_team, over, ball, batsman, non_striker, bowler, is_super_over, wide_runs, bye_runs, legbye_runs, noball_runs, penalty_runs, batsman_runs, extra_runs, total_runs, player_dismissed, dismissal_kind, fielder`
+Core columns include `match_id`, innings, batting and bowling teams, over and delivery, batter, non-striker, bowler, runs, extras, super-over flag, dismissals, targets, and JSON fields for complete extras, wicket, review, and replacement details.
 
-> **Note:** The bundled dataset is synthetically generated to closely mirror real IPL statistics. For analysis with actual IPL data, replace the CSV files with data from [Kaggle IPL Dataset](https://www.kaggle.com/datasets/nowke9/ipldata).
+The CSVs are built from the bundled source archive. To rebuild them after replacing the archive, run:
+
+```bash
+python scripts/import_cricsheet_ipl.py
+```
+
+## Data source and attribution
+
+The match and ball-by-ball records come from [Cricsheet's IPL downloads](https://cricsheet.org/downloads/). Cricsheet makes this data available under the [Open Data Commons Attribution License (ODC-BY) 1.0](https://cricsheet.org/licensing/). The app credits Cricsheet in its sidebar; dataset and transformation notes are in `datasets/CRICSHEET_ATTRIBUTION.md`.
 
 ---
 
@@ -198,7 +212,7 @@ ipl-analytics-dashboard/
 ```text
 Clone Repository & Install Dependencies
         ↓
-Generate Sample Data via generate_data.py
+Load the bundled Cricsheet IPL archive and CSV datasets
         ↓
 Run Dashboard via streamlit run app.py
         ↓
@@ -248,13 +262,13 @@ pip install -r requirements.txt
 
 ---
 
-## 4️⃣ Generate Sample Data
+## 4️⃣ Rebuild the dataset (optional)
 
 ```bash
-python generate_data.py
+python scripts/import_cricsheet_ipl.py
 ```
 
-> This creates `datasets/matches.csv` and `datasets/deliveries.csv` with realistic IPL data.
+> This recreates `datasets/matches.csv` and `datasets/deliveries.csv` from `datasets/cricsheet_ipl_json.zip`.
 
 ---
 
@@ -278,7 +292,7 @@ The **IPL AI Assistant** page uses Groq chat completions to answer questions usi
 GROQ_API_KEY = "your-groq-api-key"
 ```
 
-For Streamlit Community Cloud, add the same setting under the app's **Settings → Secrets**. Do not commit the key. The assistant sends prompts to Groq, and the dashboard data is simulated demo data.
+For Streamlit Community Cloud, add the same setting under the app's **Settings → Secrets**. Do not commit the key. The assistant sends prompts to Groq and answers using a summary of the Cricsheet historical dataset.
 
 ---
 
@@ -332,7 +346,7 @@ CMD ["streamlit", "run", "app.py", "--server.port=8501", "--server.address=0.0.0
 
 ### One-Line Description
 
-> "A Streamlit dashboard that analyzes 19 seasons of simulated IPL data with interactive Plotly visualizations, dynamic filters, team and player comparisons, toss analysis, and season-wise insights."
+> "A Streamlit dashboard that analyzes 19 seasons of IPL match and ball-by-ball data with interactive Plotly visualizations, dynamic filters, team and player comparisons, toss analysis, and season-wise insights."
 
 ---
 

@@ -11,7 +11,10 @@ def _season_stats(matches, deliveries):
     batting["legal_ball"] = batting["wide_runs"].fillna(0).eq(0).astype(int)
     batting["four"] = batting["batsman_runs"].eq(4).astype(int)
     batting["six"] = batting["batsman_runs"].eq(6).astype(int)
-    batting["is_out"] = batting["player_dismissed"].eq(batting["batsman"]).astype(int)
+    if "batting_dismissals" in batting:
+        batting["is_out"] = batting["batting_dismissals"].fillna(0)
+    else:
+        batting["is_out"] = batting["player_dismissed"].eq(batting["batsman"]).astype(int)
 
     innings = batting.groupby(
         ["batsman", "season", "match_id", "inning"], as_index=False
@@ -107,7 +110,11 @@ def render(matches, deliveries):
         xaxis=dict(tickmode="linear", dtick=1),
         margin=dict(l=10, r=10, t=55, b=10),
     )
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(
+        fig,
+        width="stretch",
+        alt=f"{player}'s {metric.lower()} across the IPL seasons in which they played.",
+    )
 
     st.markdown("#### Season by season")
     display = player_stats[[
@@ -115,4 +122,9 @@ def render(matches, deliveries):
     ]].rename(columns={"season": "Season", "Teams": "Team(s)"})
     for column in ["Average", "Strike Rate"]:
         display[column] = display[column].round(1)
-    st.dataframe(display, hide_index=True, use_container_width=True)
+    st.dataframe(
+        display,
+        width="stretch",
+        hide_index=True,
+        alt=f"Season-by-season batting results for {player}, including runs, average, strike rate, and boundaries.",
+    )

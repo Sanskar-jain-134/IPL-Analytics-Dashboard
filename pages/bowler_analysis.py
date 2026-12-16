@@ -53,7 +53,7 @@ def render(matches, deliveries):
         fig.update_layout(height=500, plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
                           font_color="#e0e0e0", coloraxis_showscale=False,
                           margin=dict(l=10, r=10, t=10, b=10))
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch", alt="Top bowlers ranked by wickets, with economy shown for context.")
 
     with col_b:
         st.markdown("#### 📉 Economy vs Wickets")
@@ -65,7 +65,7 @@ def render(matches, deliveries):
         fig2.update_layout(height=500, plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
                            font_color="#e0e0e0", coloraxis_showscale=False,
                            margin=dict(l=10, r=10, t=10, b=10))
-        st.plotly_chart(fig2, use_container_width=True)
+        st.plotly_chart(fig2, width="stretch", alt="Economy rate and wickets for bowlers with at least ten wickets.")
 
     # ── Dismissal type pie ────────────────────────────────────────────────────
     col_c, col_d = st.columns(2)
@@ -78,7 +78,7 @@ def render(matches, deliveries):
         fig3.update_layout(height=380, plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
                            font_color="#e0e0e0", legend=dict(orientation="h", y=-0.1),
                            margin=dict(l=10, r=10, t=10, b=10))
-        st.plotly_chart(fig3, use_container_width=True)
+        st.plotly_chart(fig3, width="stretch", alt="Distribution of recorded IPL dismissals by dismissal type.")
 
     with col_d:
         st.markdown("#### 🎳 Bowling Average vs SR")
@@ -90,7 +90,7 @@ def render(matches, deliveries):
         fig4.update_layout(height=380, plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
                            font_color="#e0e0e0", coloraxis_showscale=False,
                            margin=dict(l=10, r=10, t=10, b=10))
-        st.plotly_chart(fig4, use_container_width=True)
+        st.plotly_chart(fig4, width="stretch", alt="Bowling average and strike rate for bowlers with at least fifteen wickets.")
 
     # ── Comparison Radar ──────────────────────────────────────────────────────
     if len(compare_bowlers) >= 2:
@@ -118,11 +118,15 @@ def render(matches, deliveries):
                            plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
                            font_color="#e0e0e0", legend=dict(orientation="h", y=-0.1),
                            margin=dict(l=10, r=10, t=10, b=10))
-        st.plotly_chart(fig5, use_container_width=True)
+        st.plotly_chart(fig5, width="stretch", alt="Normalized bowling statistics for the selected bowler comparison.")
 
     if compare_bowlers:
         sel = bowl_stats[bowl_stats["Player"].isin(compare_bowlers)][
             ["Player", "Wickets", "Runs", "Overs", "Economy", "Average", "SR", "Matches"]
         ]
-        st.dataframe(sel.style.background_gradient(subset=["Wickets"], cmap="Reds"),
-                     use_container_width=True, hide_index=True)
+        st.dataframe(
+            sel.style.background_gradient(subset=["Wickets"], cmap="Reds"),
+            width="stretch",
+            hide_index=True,
+            alt="Wickets, runs conceded, overs, economy, average, and strike rate for selected bowlers.",
+        )

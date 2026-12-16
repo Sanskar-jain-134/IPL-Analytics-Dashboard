@@ -46,7 +46,7 @@ def render_toss(matches, deliveries):
                      template="plotly_dark", hole=0.45)
         fig.update_layout(height=360, plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
                           font_color="#e0e0e0", margin=dict(l=10, r=10, t=10, b=10))
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch", alt="Share of matches in the selected seasons by toss decision.")
 
     with col_b:
         st.markdown("#### 🏆 Toss Winner vs Match Winner")
@@ -57,7 +57,7 @@ def render_toss(matches, deliveries):
         fig2.update_layout(height=360, template="plotly_dark",
                            plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
                            font_color="#e0e0e0", margin=dict(l=10, r=10, t=10, b=10))
-        st.plotly_chart(fig2, use_container_width=True)
+        st.plotly_chart(fig2, width="stretch", alt="Matches won and lost by teams after winning the toss.")
 
     st.markdown("#### 📅 Season-wise Toss Impact")
     season_toss = df.groupby("season").apply(
@@ -70,7 +70,7 @@ def render_toss(matches, deliveries):
     fig3.update_layout(height=360, plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
                        font_color="#e0e0e0", coloraxis_showscale=False,
                        margin=dict(l=10, r=10, t=10, b=10))
-    st.plotly_chart(fig3, use_container_width=True)
+    st.plotly_chart(fig3, width="stretch", alt="Percentage of matches won by the toss winner in each season.")
 
     st.markdown("#### 🏟️ Toss Win Rate by Team")
     teams = sorted(set(df["team1"].unique()) | set(df["team2"].unique()))
@@ -93,7 +93,7 @@ def render_toss(matches, deliveries):
                        font_color="#e0e0e0", coloraxis_showscale=False,
                        margin=dict(l=10, r=10, t=10, b=80),
                        xaxis_tickangle=-30)
-    st.plotly_chart(fig4, use_container_width=True)
+    st.plotly_chart(fig4, width="stretch", alt="Match win percentage after winning the toss for each team.")
 
 
 # ══════════════════════════════════════════════════════════════════════════════
@@ -135,7 +135,7 @@ def render_stadium(matches, deliveries):
         fig.update_layout(height=480, plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
                           font_color="#e0e0e0", coloraxis_showscale=False,
                           margin=dict(l=10, r=10, t=10, b=10))
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch", alt="IPL match counts by venue, with average score shown for context.")
 
     with col_b:
         st.markdown("#### 🏏 Average Score by Venue")
@@ -146,7 +146,7 @@ def render_stadium(matches, deliveries):
         fig2.update_layout(height=480, plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
                            font_color="#e0e0e0", coloraxis_showscale=False,
                            margin=dict(l=10, r=10, t=10, b=10))
-        st.plotly_chart(fig2, use_container_width=True)
+        st.plotly_chart(fig2, width="stretch", alt="Average first- and second-innings scores at each IPL venue.")
 
     st.markdown("#### 🏆 Highest Scores at Each Venue")
     fig3 = px.bar(venue_stats.sort_values("Highest Score", ascending=False),
@@ -156,11 +156,15 @@ def render_stadium(matches, deliveries):
     fig3.update_layout(height=380, plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
                        font_color="#e0e0e0", coloraxis_showscale=False,
                        xaxis_tickangle=-30, margin=dict(l=10, r=10, t=10, b=100))
-    st.plotly_chart(fig3, use_container_width=True)
+    st.plotly_chart(fig3, width="stretch", alt="Highest innings totals recorded at each IPL venue.")
 
     st.markdown("#### 📋 Full Venue Statistics")
-    st.dataframe(venue_stats.style.background_gradient(subset=["Avg Score", "Highest Score"], cmap="YlOrRd"),
-                 use_container_width=True, hide_index=True)
+    st.dataframe(
+        venue_stats.style.background_gradient(subset=["Avg Score", "Highest Score"], cmap="YlOrRd"),
+        width="stretch",
+        hide_index=True,
+        alt="Match counts, cities, average scores, and highest innings scores by venue.",
+    )
 
 
 # ══════════════════════════════════════════════════════════════════════════════
@@ -190,7 +194,7 @@ def render_season(matches, deliveries):
             "Champion": SEASON_CHAMPIONS.get(s, sm["winner"].mode()[0] if len(sm) > 0 else "N/A"),
             "Matches": len(sm),
             "Total Runs": int(sd["total_runs"].sum()),
-            "Total Wickets": int(sd["dismissal_kind"].notna().sum()),
+            "Total Wickets": int(sd["wicket_count"].sum()),
             "Orange Cap": orange,
             "Orange Runs": orange_r,
             "Purple Cap": purple,
@@ -225,7 +229,7 @@ def render_season(matches, deliveries):
         fig.update_layout(height=360, plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
                           font_color="#e0e0e0", coloraxis_showscale=False,
                           margin=dict(l=10, r=10, t=10, b=10))
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch", alt="Total IPL runs scored in each season.")
 
     with col_b:
         st.markdown("#### 🎳 Total Wickets Per Season")
@@ -234,7 +238,7 @@ def render_season(matches, deliveries):
         fig2.update_layout(height=360, plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
                            font_color="#e0e0e0", coloraxis_showscale=False,
                            margin=dict(l=10, r=10, t=10, b=10))
-        st.plotly_chart(fig2, use_container_width=True)
+        st.plotly_chart(fig2, width="stretch", alt="Total IPL wickets recorded in each season.")
 
     st.markdown("#### 🏆 Season Champions History")
     champ_count = ss_df.groupby("Champion").size().reset_index(name="Titles").sort_values("Titles", ascending=False)
@@ -243,15 +247,19 @@ def render_season(matches, deliveries):
     fig3.update_layout(height=380, plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
                        font_color="#e0e0e0", coloraxis_showscale=False,
                        xaxis_tickangle=-30, margin=dict(l=10, r=10, t=10, b=100))
-    st.plotly_chart(fig3, use_container_width=True)
+    st.plotly_chart(fig3, width="stretch", alt="IPL title counts by champion team.")
 
     st.markdown("#### 📋 Season-by-Season Summary")
     show = ss_df[["Season","Champion","Matches","Total Runs","Total Wickets","Orange Cap","Orange Runs","Purple Cap","Purple Wickets"]]
-    st.dataframe(show.style.applymap(lambda _: "background-color: rgba(251,146,60,0.15)",
-                                     subset=["Orange Cap","Orange Runs"])
-                          .applymap(lambda _: "background-color: rgba(167,139,250,0.15)",
-                                     subset=["Purple Cap","Purple Wickets"]),
-                 use_container_width=True, hide_index=True)
+    st.dataframe(
+        show.style.applymap(lambda _: "background-color: rgba(251,146,60,0.15)",
+                            subset=["Orange Cap", "Orange Runs"])
+                 .applymap(lambda _: "background-color: rgba(167,139,250,0.15)",
+                           subset=["Purple Cap", "Purple Wickets"]),
+        width="stretch",
+        hide_index=True,
+        alt="Season champions, match counts, runs, wickets, Orange Cap, and Purple Cap leaders.",
+    )
 
 
 def render(matches, deliveries):

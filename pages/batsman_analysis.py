@@ -54,7 +54,7 @@ def render(matches, deliveries):
         fig.update_layout(height=500, plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
                           font_color="#e0e0e0", coloraxis_showscale=False,
                           margin=dict(l=10, r=10, t=10, b=10))
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch", alt="Top batters ordered by total runs, with strike rate shown for context.")
 
     with col_b:
         st.markdown(f"#### ⚡ Strike Rate vs Runs")
@@ -66,7 +66,7 @@ def render(matches, deliveries):
         fig2.update_layout(height=500, plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
                            font_color="#e0e0e0", coloraxis_showscale=False,
                            margin=dict(l=10, r=10, t=10, b=10))
-        st.plotly_chart(fig2, use_container_width=True)
+        st.plotly_chart(fig2, width="stretch", alt="Runs, strike rate, innings, and average for qualifying IPL batters.")
 
     # ── Boundaries ────────────────────────────────────────────────────────────
     st.markdown(f"#### 🎯 Fours & Sixes — Top {top_n}")
@@ -77,7 +77,7 @@ def render(matches, deliveries):
     fig3.update_layout(height=380, plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
                        font_color="#e0e0e0", legend=dict(orientation="h", y=1.05),
                        margin=dict(l=10, r=10, t=10, b=10))
-    st.plotly_chart(fig3, use_container_width=True)
+    st.plotly_chart(fig3, width="stretch", alt="Fours and sixes scored by the leading IPL batters.")
 
     # ── Player Comparison Radar ───────────────────────────────────────────────
     if len(compare_players) >= 2:
@@ -101,7 +101,7 @@ def render(matches, deliveries):
                            plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
                            font_color="#e0e0e0", legend=dict(orientation="h", y=-0.1),
                            margin=dict(l=10, r=10, t=10, b=10))
-        st.plotly_chart(fig4, use_container_width=True)
+        st.plotly_chart(fig4, width="stretch", alt="Normalized batting statistics for the selected player comparison.")
 
     # ── Run Distribution ──────────────────────────────────────────────────────
     if compare_players:
@@ -109,5 +109,9 @@ def render(matches, deliveries):
         sel = bat_stats[bat_stats["Player"].isin(compare_players)][
             ["Player", "Runs", "Balls", "Innings", "Fours", "Sixes", "Strike Rate", "Average"]
         ]
-        st.dataframe(sel.style.background_gradient(subset=["Runs", "Strike Rate"], cmap="YlOrRd"),
-                     use_container_width=True, hide_index=True)
+        st.dataframe(
+            sel.style.background_gradient(subset=["Runs", "Strike Rate"], cmap="YlOrRd"),
+            width="stretch",
+            hide_index=True,
+            alt="Runs, balls faced, innings, boundaries, strike rate, and average for selected batters.",
+        )

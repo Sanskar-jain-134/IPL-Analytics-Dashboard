@@ -32,10 +32,18 @@ def _top_players(deliveries, season_lookup=None, season=None):
         .sort_values(ascending=False)
         .head(5)
     )
-    wicket_deliveries = data[
-        data["dismissal_kind"].notna() & (data["dismissal_kind"] != "run out")
-    ]
-    top_bowlers = wicket_deliveries.groupby("bowler").size().sort_values(ascending=False).head(5)
+    if "credited_wickets" in data:
+        top_bowlers = (
+            data.groupby("bowler")["credited_wickets"]
+            .sum()
+            .sort_values(ascending=False)
+            .head(5)
+        )
+    else:
+        wicket_deliveries = data[
+            data["dismissal_kind"].notna() & (data["dismissal_kind"] != "run out")
+        ]
+        top_bowlers = wicket_deliveries.groupby("bowler").size().sort_values(ascending=False).head(5)
 
     batters = ", ".join(f"{name}: {int(runs)} runs" for name, runs in top_batters.items())
     bowlers = ", ".join(f"{name}: {int(wickets)} wickets" for name, wickets in top_bowlers.items())
@@ -55,8 +63,9 @@ def _build_dataset_context(matches, deliveries):
     latest_batters, latest_bowlers = _top_players(deliveries, season_lookup, latest_season)
 
     return (
-        f"Dataset coverage: {first_season}–{latest_season}. This is simulated demo data, "
-        f"not official match data. Total matches: {len(matches)}. "
+        f"Dataset source: Cricsheet IPL ball-by-ball records, licensed under ODC-BY 1.0. "
+        f"Coverage: {first_season}–{latest_season}. Total matches: {len(matches)}; "
+        f"deliveries: {len(deliveries)}. "
         f"Season match counts: {season_counts}. "
         f"Teams with most recorded wins: {team_summary}. "
         f"All-time leading run scorers in this dataset: {all_time_batters}. "
@@ -84,8 +93,8 @@ def _ask_groq(api_key, messages):
 def render(matches, deliveries):
     st.markdown('<h2 class="section-title">🤖 IPL AI Assistant</h2>', unsafe_allow_html=True)
     st.caption(
-        "Ask about the dashboard’s IPL stats. Answers use Groq and the dataset summary below; "
-        "the 2008–2026 data is simulated for demo purposes. Your prompts are sent to Groq."
+        "Ask about the dashboard’s IPL stats. Answers use Cricsheet historical data and Groq; "
+        "your prompts are sent to Groq."
     )
 
     api_key = _get_api_key()
@@ -117,8 +126,9 @@ def render(matches, deliveries):
         "role": "system",
         "content": (
             "You are IPL AI Assistant, a concise guide to this IPL Analytics Dashboard. "
-            "Use the supplied dataset summary for dashboard statistics. The dataset is simulated; "
-            "never present its numbers as official real-world records. If a requested exact statistic "
+            "Use the supplied dataset summary for dashboard statistics and identify them as "
+            "Cricsheet-based. Do not present them as official league-published records. "
+            "If a requested exact statistic "
             "is not in the summary, say so instead of inventing it. For general cricket questions, "
             "answer normally and distinguish general facts from dashboard data.\n\n"
             f"Dataset summary: {_build_dataset_context(matches, deliveries)}"

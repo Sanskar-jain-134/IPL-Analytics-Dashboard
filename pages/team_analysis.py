@@ -64,7 +64,7 @@ def render(matches, deliveries):
         fig.update_layout(height=420, plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
                           font_color="#e0e0e0", coloraxis_showscale=False,
                           margin=dict(l=10, r=10, t=10, b=10))
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch", alt="Selected teams ranked by match wins in the chosen seasons.")
 
     with col_b:
         st.markdown("#### 📈 Win Percentage")
@@ -75,7 +75,7 @@ def render(matches, deliveries):
         fig2.update_layout(height=420, plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
                            font_color="#e0e0e0", coloraxis_showscale=False,
                            margin=dict(l=10, r=10, t=10, b=10))
-        st.plotly_chart(fig2, use_container_width=True)
+        st.plotly_chart(fig2, width="stretch", alt="Win percentages for the selected teams in the chosen seasons.")
 
     # ── Season-wise wins ─────────────────────────────────────────────────────
     st.markdown("#### 📅 Season-wise Wins")
@@ -92,7 +92,7 @@ def render(matches, deliveries):
     fig3.update_layout(height=380, plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
                        font_color="#e0e0e0", legend=dict(orientation="h", y=-0.2),
                        margin=dict(l=10, r=10, t=10, b=10))
-    st.plotly_chart(fig3, use_container_width=True)
+    st.plotly_chart(fig3, width="stretch", alt="Selected teams' match wins by season.")
 
     # ── Head-to-Head ──────────────────────────────────────────────────────────
     st.markdown("#### ⚔️ Head-to-Head Matrix")
@@ -110,9 +110,13 @@ def render(matches, deliveries):
     fig4.update_layout(height=420, template="plotly_dark",
                        plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
                        font_color="#e0e0e0", margin=dict(l=10, r=10, t=10, b=10))
-    st.plotly_chart(fig4, use_container_width=True)
+    st.plotly_chart(fig4, width="stretch", alt="Match wins for each selected team against the other selected teams.")
 
     # ── Full Stats Table ──────────────────────────────────────────────────────
     st.markdown("#### 📋 Complete Team Statistics")
-    st.dataframe(stats.style.background_gradient(subset=["Win %"], cmap="Greens"),
-                 use_container_width=True, hide_index=True)
+    st.dataframe(
+        stats.style.background_gradient(subset=["Win %"], cmap="Greens"),
+        width="stretch",
+        hide_index=True,
+        alt="Selected teams' match totals, wins, losses, and win percentages.",
+    )
