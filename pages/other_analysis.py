@@ -11,7 +11,9 @@ import numpy as np
 def render_toss(matches, deliveries):
     st.markdown('<h2 class="section-title">🪙 Toss Analysis</h2>', unsafe_allow_html=True)
 
-    season_range = st.slider("Season Range", 2008, 2023, (2008, 2023), key="toss_season")
+    min_season = int(matches["season"].min())
+    max_season = int(matches["season"].max())
+    season_range = st.slider("Season Range", min_season, max_season, (min_season, max_season), key="toss_season")
     df = matches[(matches["season"] >= season_range[0]) & (matches["season"] <= season_range[1])].copy()
     df["toss_match_winner"] = df["toss_winner"] == df["winner"]
 

@@ -113,4 +113,6 @@ SEASON_CHAMPIONS = {
     2018: "Chennai Super Kings", 2019: "Mumbai Indians",
     2020: "Mumbai Indians", 2021: "Chennai Super Kings",
     2022: "Gujarat Titans", 2023: "Chennai Super Kings",
+    2024: "Kolkata Knight Riders", 2025: "Royal Challengers Bangalore",
+    2026: "Royal Challengers Bangalore",
 }

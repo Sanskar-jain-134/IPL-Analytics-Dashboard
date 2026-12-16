@@ -2,9 +2,13 @@ import pandas as pd
 import numpy as np
 import random
 from datetime import datetime, timedelta
+from pathlib import Path
 
 np.random.seed(42)
 random.seed(42)
+
+DATA_DIR = Path(__file__).resolve().parent / "datasets"
+DATA_DIR.mkdir(parents=True, exist_ok=True)
 
 # ── Teams & venues ──────────────────────────────────────────────────────────
 TEAMS = [
@@ -51,6 +55,8 @@ SEASON_CHAMPIONS = {
     2018: "Chennai Super Kings", 2019: "Mumbai Indians",
     2020: "Mumbai Indians", 2021: "Chennai Super Kings",
     2022: "Gujarat Titans", 2023: "Chennai Super Kings",
+    2024: "Kolkata Knight Riders", 2025: "Royal Challengers Bangalore",
+    2026: "Royal Challengers Bangalore",
 }
 
 # ── Batsmen & Bowlers ────────────────────────────────────────────────────────
@@ -82,7 +88,7 @@ BOWLERS = {
 # ── Build matches.csv ────────────────────────────────────────────────────────
 matches = []
 match_id = 1
-for season in range(2008, 2024):
+for season in range(2008, 2027):
     active = TEAMS if season >= 2022 else TEAMS[:8]
     n_matches = 74 if season >= 2022 else 60
     date = datetime(season, 3, 25)
@@ -120,7 +126,7 @@ for season in range(2008, 2024):
         match_id += 1
 
 matches_df = pd.DataFrame(matches)
-matches_df.to_csv("/home/claude/ipl-dashboard/datasets/matches.csv", index=False)
+matches_df.to_csv(DATA_DIR / "matches.csv", index=False)
 print(f"matches.csv: {len(matches_df)} rows")
 
 # ── Build deliveries.csv ─────────────────────────────────────────────────────
@@ -175,5 +181,5 @@ for _, m in matches_df.iterrows():
                 })
 
 deliveries_df = pd.DataFrame(rows)
-deliveries_df.to_csv("/home/claude/ipl-dashboard/datasets/deliveries.csv", index=False)
+deliveries_df.to_csv(DATA_DIR / "deliveries.csv", index=False)
 print(f"deliveries.csv: {len(deliveries_df)} rows")

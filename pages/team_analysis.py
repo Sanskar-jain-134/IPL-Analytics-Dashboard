@@ -16,7 +16,9 @@ def render(matches, deliveries):
     with col1:
         selected_teams = st.multiselect("Select Teams to Compare", teams, default=teams[:6], key="team_filter")
     with col2:
-        season_range = st.slider("Season Range", 2008, 2023, (2008, 2023), key="team_season")
+        min_season = int(matches["season"].min())
+        max_season = int(matches["season"].max())
+        season_range = st.slider("Season Range", min_season, max_season, (min_season, max_season), key="team_season")
 
     if not selected_teams:
         st.warning("Please select at least one team.")

@@ -1,12 +1,12 @@
 # 🏏 IPL Analytics Dashboard
 
-> A production-ready, fully interactive IPL (Indian Premier League) cricket data analysis dashboard built with Python and Streamlit — exploring 16 seasons of IPL data through beautiful visualizations, real-time filters, and deep analytical insights.
+> A production-ready, fully interactive IPL (Indian Premier League) cricket data analysis dashboard built with Python and Streamlit — exploring 19 seasons of simulated IPL data through visualizations, filters, and analytical insights.
 
 ---
 
 # 🌟 Project Overview
 
-**IPL Analytics Dashboard** is a **Python and Streamlit-powered data analytics platform** that provides comprehensive insights into IPL cricket statistics across 16 seasons.
+**IPL Analytics Dashboard** is a **Python and Streamlit-powered data analytics platform** that provides demo insights across 19 seasons (2008–2026).
 
 ✅ Interactive Plotly charts with zoom, hover, and filter  
 ✅ Dynamic dropdown filters — teams, players, seasons, venues  
@@ -19,7 +19,7 @@
 
 # 🧠 What Problem Does This Solve?
 
-IPL data spanning 16 seasons is massive and impossible to interpret without structured analysis. This dashboard solves that by providing:
+IPL data spanning 19 seasons is massive and impossible to interpret without structured analysis. This dashboard solves that by providing:
 
 - **Team and player performance insights** across every season
 - **Toss and venue analysis** to uncover match-winning patterns
@@ -142,8 +142,8 @@ ipl-analytics-dashboard/
 | `app.py` | Main Streamlit application entry point |
 | `generate_data.py` | Script to generate synthetic IPL datasets |
 | `requirements.txt` | Python package dependencies |
-| `datasets/matches.csv` | Match-level data (988 matches, 2008–2023) |
-| `datasets/deliveries.csv` | Ball-by-ball data (237,120+ deliveries) |
+| `datasets/matches.csv` | Simulated match-level data (1,210 matches, 2008–2026) |
+| `datasets/deliveries.csv` | Simulated ball-by-ball data (290,400 deliveries) |
 | `pages/team_analysis.py` | Team performance analysis module |
 | `pages/batsman_analysis.py` | Batting statistics module |
 | `pages/bowler_analysis.py` | Bowling statistics module |
@@ -157,8 +157,8 @@ ipl-analytics-dashboard/
 
 | File | Rows | Columns | Description |
 |---|---|---|---|
-| `matches.csv` | ~988 | 18 | One row per IPL match |
-| `deliveries.csv` | ~237,120 | 21 | One row per ball delivered |
+| `matches.csv` | 1,210 | 18 | One row per simulated match |
+| `deliveries.csv` | 290,400 | 21 | One row per simulated delivery |
 
 ## matches.csv Columns
 
@@ -322,7 +322,7 @@ CMD ["streamlit", "run", "app.py", "--server.port=8501", "--server.address=0.0.0
 
 ### One-Line Description
 
-> "A production-ready Streamlit dashboard that analyzes 16 seasons of IPL cricket data with interactive Plotly visualizations, dynamic filters, team and player comparisons, toss analysis, and season-wise insights."
+> "A Streamlit dashboard that analyzes 19 seasons of simulated IPL data with interactive Plotly visualizations, dynamic filters, team and player comparisons, toss analysis, and season-wise insights."
 
 ---
 

@@ -208,6 +208,9 @@ def get_data():
 with st.spinner("Loading IPL data..."):
     matches, deliveries = get_data()
 
+first_season = int(matches["season"].min())
+latest_season = int(matches["season"].max())
+
 # ── Sidebar ───────────────────────────────────────────────────────────────────
 with st.sidebar:
     st.markdown("""
@@ -260,18 +263,18 @@ with st.sidebar:
     """, unsafe_allow_html=True)
 
     st.markdown("---")
-    st.caption("Data: 2008–2023 | Simulated for demo")
+    st.caption(f"Data: {first_season}–{latest_season} | Simulated for demo")
 
 # ── Main Content ──────────────────────────────────────────────────────────────
 page = st.session_state.get("page", "overview")
 
 if page == "overview":
     # ── Dashboard Header ──────────────────────────────────────────────────────
-    st.markdown("""
+    st.markdown(f"""
     <div class="dashboard-header">
         <div class="ipl-badge">INDIAN PREMIER LEAGUE</div>
         <h1 class="dashboard-title">IPL STATISTICS DASHBOARD</h1>
-        <p class="dashboard-subtitle">2008 – 2023 · Data-Driven Cricket Intelligence</p>
+        <p class="dashboard-subtitle">{first_season} – {latest_season} · Data-Driven Cricket Intelligence</p>
     </div>
     """, unsafe_allow_html=True)
 
@@ -281,7 +284,7 @@ if page == "overview":
     total_wkts  = int(deliveries["dismissal_kind"].notna().sum())
     most_titles = matches.groupby("winner").size().idxmax()
     kpis = [
-        ("🏏 Total Matches",   f"{total_matches:,}",  "2008–2023"),
+        ("🏏 Total Matches",   f"{total_matches:,}",  f"{first_season}–{latest_season}"),
         ("🏟️  Total Seasons",  f"{total_seasons}",    "editions"),
         ("⚡ Total Runs",      f"{total_runs:,}",      "all innings"),
         ("🎳 Total Wickets",   f"{total_wkts:,}",      "all innings"),

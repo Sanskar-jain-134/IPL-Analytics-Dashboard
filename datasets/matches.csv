@@ -987,3 +987,225 @@ id,season,city,date,team1,team2,toss_winner,toss_decision,result,dl_applied,winn
 986,2023,Kolkata,2023-06-04,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,84,0,Manish Pandey,Eden Gardens,Umpire A,Umpire B
 987,2023,Jaipur,2023-06-05,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,runs,0,Rajasthan Royals,17,0,Sanju Samson,Sawai Mansingh Stadium,Umpire A,Umpire B
 988,2023,Delhi,2023-06-06,Delhi Capitals,Rajasthan Royals,Delhi Capitals,bat,runs,0,Delhi Capitals,16,0,Shikhar Dhawan,Arun Jaitley Stadium,Umpire A,Umpire B
+989,2024,Chennai,2024-03-25,Chennai Super Kings,Lucknow Super Giants,Lucknow Super Giants,bat,runs,0,Lucknow Super Giants,10,0,KL Rahul,MA Chidambaram Stadium,Umpire A,Umpire B
+990,2024,Delhi,2024-03-26,Delhi Capitals,Lucknow Super Giants,Lucknow Super Giants,field,wickets,0,Lucknow Super Giants,0,4,Deepak Hooda,Arun Jaitley Stadium,Umpire A,Umpire B
+991,2024,Ahmedabad,2024-03-27,Gujarat Titans,Lucknow Super Giants,Gujarat Titans,bat,runs,0,Gujarat Titans,19,0,Abhinav Manohar,Narendra Modi Stadium,Umpire A,Umpire B
+992,2024,Bangalore,2024-03-28,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,field,wickets,0,Punjab Kings,0,9,Nicholas Pooran,M.Chinnaswamy Stadium,Umpire A,Umpire B
+993,2024,Ahmedabad,2024-03-29,Gujarat Titans,Mumbai Indians,Gujarat Titans,field,runs,0,Mumbai Indians,16,0,Ishan Kishan,Narendra Modi Stadium,Umpire A,Umpire B
+994,2024,Bangalore,2024-03-30,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,runs,0,Royal Challengers Bangalore,11,0,Virat Kohli,M.Chinnaswamy Stadium,Umpire A,Umpire B
+995,2024,Kolkata,2024-03-31,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,wickets,0,Kolkata Knight Riders,0,5,Venkatesh Iyer,Eden Gardens,Umpire A,Umpire B
+996,2024,Jaipur,2024-04-01,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,runs,0,Rajasthan Royals,8,0,Yashasvi Jaiswal,Sawai Mansingh Stadium,Umpire A,Umpire B
+997,2024,Mohali,2024-04-02,Punjab Kings,Gujarat Titans,Gujarat Titans,field,runs,0,Punjab Kings,16,0,KL Rahul,Punjab Cricket Association Stadium,Umpire A,Umpire B
+998,2024,Kolkata,2024-04-03,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,bat,wickets,0,Royal Challengers Bangalore,0,5,Glenn Maxwell,Eden Gardens,Umpire A,Umpire B
+999,2024,Lucknow,2024-04-04,Lucknow Super Giants,Royal Challengers Bangalore,Lucknow Super Giants,field,runs,0,Royal Challengers Bangalore,27,0,Virat Kohli,BRSABV Ekana Cricket Stadium,Umpire A,Umpire B
+1000,2024,Chennai,2024-04-05,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,21,0,Jonny Bairstow,MA Chidambaram Stadium,Umpire A,Umpire B
+1001,2024,Hyderabad,2024-04-06,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,wickets,0,Chennai Super Kings,0,2,Faf du Plessis,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+1002,2024,Chennai,2024-04-07,Chennai Super Kings,Lucknow Super Giants,Lucknow Super Giants,field,wickets,0,Lucknow Super Giants,0,2,KL Rahul,MA Chidambaram Stadium,Umpire A,Umpire B
+1003,2024,Hyderabad,2024-04-08,Sunrisers Hyderabad,Gujarat Titans,Gujarat Titans,bat,wickets,0,Sunrisers Hyderabad,0,7,David Warner,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+1004,2024,Bangalore,2024-04-09,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,runs,0,Royal Challengers Bangalore,26,0,Dinesh Karthik,M.Chinnaswamy Stadium,Umpire A,Umpire B
+1005,2024,Mumbai,2024-04-10,Mumbai Indians,Punjab Kings,Punjab Kings,bat,runs,0,Punjab Kings,1,0,Nicholas Pooran,Wankhede Stadium,Umpire A,Umpire B
+1006,2024,Mohali,2024-04-11,Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,wickets,0,Punjab Kings,0,8,Chris Gayle,Punjab Cricket Association Stadium,Umpire A,Umpire B
+1007,2024,Mumbai,2024-04-12,Mumbai Indians,Gujarat Titans,Mumbai Indians,bat,runs,0,Mumbai Indians,13,0,Hardik Pandya,Wankhede Stadium,Umpire A,Umpire B
+1008,2024,Delhi,2024-04-13,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,runs,0,Delhi Capitals,29,0,Axar Patel,Arun Jaitley Stadium,Umpire A,Umpire B
+1009,2024,Mumbai,2024-04-14,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,bat,runs,0,Rajasthan Royals,47,0,Jos Buttler,Wankhede Stadium,Umpire A,Umpire B
+1010,2024,Delhi,2024-04-15,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,runs,0,Delhi Capitals,48,0,Axar Patel,Arun Jaitley Stadium,Umpire A,Umpire B
+1011,2024,Mumbai,2024-04-16,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,runs,0,Mumbai Indians,3,0,Suryakumar Yadav,Wankhede Stadium,Umpire A,Umpire B
+1012,2024,Jaipur,2024-04-17,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,bat,runs,0,Chennai Super Kings,64,0,Faf du Plessis,Sawai Mansingh Stadium,Umpire A,Umpire B
+1013,2024,Lucknow,2024-04-18,Lucknow Super Giants,Sunrisers Hyderabad,Lucknow Super Giants,bat,wickets,0,Sunrisers Hyderabad,0,3,Kane Williamson,BRSABV Ekana Cricket Stadium,Umpire A,Umpire B
+1014,2024,Mumbai,2024-04-19,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,runs,0,Mumbai Indians,17,0,Rohit Sharma,Wankhede Stadium,Umpire A,Umpire B
+1015,2024,Bangalore,2024-04-20,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,runs,0,Kolkata Knight Riders,23,0,Eoin Morgan,M.Chinnaswamy Stadium,Umpire A,Umpire B
+1016,2024,Mohali,2024-04-21,Punjab Kings,Gujarat Titans,Punjab Kings,field,runs,0,Gujarat Titans,46,0,Abhinav Manohar,Punjab Cricket Association Stadium,Umpire A,Umpire B
+1017,2024,Hyderabad,2024-04-22,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,runs,0,Delhi Capitals,6,0,Axar Patel,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+1018,2024,Jaipur,2024-04-23,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,wickets,1,Kolkata Knight Riders,0,2,Venkatesh Iyer,Sawai Mansingh Stadium,Umpire A,Umpire B
+1019,2024,Delhi,2024-04-24,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,runs,0,Delhi Capitals,27,0,David Warner,Arun Jaitley Stadium,Umpire A,Umpire B
+1020,2024,Chennai,2024-04-25,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,runs,0,Chennai Super Kings,46,0,Ambati Rayudu,MA Chidambaram Stadium,Umpire A,Umpire B
+1021,2024,Mohali,2024-04-26,Punjab Kings,Gujarat Titans,Punjab Kings,bat,runs,0,Punjab Kings,4,0,Chris Gayle,Punjab Cricket Association Stadium,Umpire A,Umpire B
+1022,2024,Delhi,2024-04-27,Delhi Capitals,Punjab Kings,Delhi Capitals,field,wickets,0,Delhi Capitals,0,4,Shikhar Dhawan,Arun Jaitley Stadium,Umpire A,Umpire B
+1023,2024,Kolkata,2024-04-28,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,wickets,0,Kolkata Knight Riders,0,1,Eoin Morgan,Eden Gardens,Umpire A,Umpire B
+1024,2024,Kolkata,2024-04-29,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,runs,0,Kolkata Knight Riders,9,0,Andre Russell,Eden Gardens,Umpire A,Umpire B
+1025,2024,Bangalore,2024-04-30,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,wickets,0,Royal Challengers Bangalore,0,7,Dinesh Karthik,M.Chinnaswamy Stadium,Umpire A,Umpire B
+1026,2024,Delhi,2024-05-01,Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,runs,0,Delhi Capitals,44,0,David Warner,Arun Jaitley Stadium,Umpire A,Umpire B
+1027,2024,Mohali,2024-05-02,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,bat,runs,0,Punjab Kings,1,0,Liam Livingstone,Punjab Cricket Association Stadium,Umpire A,Umpire B
+1028,2024,Jaipur,2024-05-03,Rajasthan Royals,Delhi Capitals,Delhi Capitals,bat,wickets,0,Rajasthan Royals,0,9,Jos Buttler,Sawai Mansingh Stadium,Umpire A,Umpire B
+1029,2024,Delhi,2024-05-04,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,8,Glenn Maxwell,Arun Jaitley Stadium,Umpire A,Umpire B
+1030,2024,Lucknow,2024-05-05,Lucknow Super Giants,Rajasthan Royals,Rajasthan Royals,bat,runs,0,Rajasthan Royals,9,0,Jos Buttler,BRSABV Ekana Cricket Stadium,Umpire A,Umpire B
+1031,2024,Mohali,2024-05-06,Punjab Kings,Delhi Capitals,Delhi Capitals,field,runs,0,Punjab Kings,29,0,Chris Gayle,Punjab Cricket Association Stadium,Umpire A,Umpire B
+1032,2024,Ahmedabad,2024-05-07,Gujarat Titans,Delhi Capitals,Delhi Capitals,field,runs,0,Gujarat Titans,18,0,David Miller,Narendra Modi Stadium,Umpire A,Umpire B
+1033,2024,Mohali,2024-05-08,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,26,0,Virat Kohli,Punjab Cricket Association Stadium,Umpire A,Umpire B
+1034,2024,Kolkata,2024-05-09,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,3,Faf du Plessis,Eden Gardens,Umpire A,Umpire B
+1035,2024,Chennai,2024-05-10,Chennai Super Kings,Punjab Kings,Punjab Kings,field,runs,1,Chennai Super Kings,16,0,Faf du Plessis,MA Chidambaram Stadium,Umpire A,Umpire B
+1036,2024,Mohali,2024-05-11,Punjab Kings,Gujarat Titans,Punjab Kings,bat,wickets,0,Gujarat Titans,0,2,Shubman Gill,Punjab Cricket Association Stadium,Umpire A,Umpire B
+1037,2024,Delhi,2024-05-12,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,5,0,Virat Kohli,Arun Jaitley Stadium,Umpire A,Umpire B
+1038,2024,Lucknow,2024-05-13,Lucknow Super Giants,Royal Challengers Bangalore,Lucknow Super Giants,bat,runs,0,Lucknow Super Giants,2,0,KL Rahul,BRSABV Ekana Cricket Stadium,Umpire A,Umpire B
+1039,2024,Hyderabad,2024-05-14,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,field,wickets,0,Sunrisers Hyderabad,0,6,David Warner,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+1040,2024,Hyderabad,2024-05-15,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,field,runs,0,Royal Challengers Bangalore,15,0,Faf du Plessis,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+1041,2024,Mohali,2024-05-16,Punjab Kings,Delhi Capitals,Punjab Kings,field,wickets,0,Punjab Kings,0,1,Nicholas Pooran,Punjab Cricket Association Stadium,Umpire A,Umpire B
+1042,2024,Hyderabad,2024-05-17,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,field,runs,0,Royal Challengers Bangalore,30,0,Virat Kohli,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+1043,2024,Chennai,2024-05-18,Chennai Super Kings,Lucknow Super Giants,Lucknow Super Giants,bat,runs,0,Lucknow Super Giants,23,0,Quinton de Kock,MA Chidambaram Stadium,Umpire A,Umpire B
+1044,2024,Kolkata,2024-05-19,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,1,0,Andre Russell,Eden Gardens,Umpire A,Umpire B
+1045,2024,Delhi,2024-05-20,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,7,Glenn Maxwell,Arun Jaitley Stadium,Umpire A,Umpire B
+1046,2024,Ahmedabad,2024-05-21,Gujarat Titans,Royal Challengers Bangalore,Gujarat Titans,field,runs,0,Royal Challengers Bangalore,8,0,Faf du Plessis,Narendra Modi Stadium,Umpire A,Umpire B
+1047,2024,Mohali,2024-05-22,Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,runs,0,Punjab Kings,46,0,Nicholas Pooran,Punjab Cricket Association Stadium,Umpire A,Umpire B
+1048,2024,Hyderabad,2024-05-23,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,30,0,Glenn Maxwell,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+1049,2024,Mohali,2024-05-24,Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,runs,0,Kolkata Knight Riders,45,0,Dinesh Karthik,Punjab Cricket Association Stadium,Umpire A,Umpire B
+1050,2024,Chennai,2024-05-25,Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,wickets,0,Chennai Super Kings,0,8,Ruturaj Gaikwad,MA Chidambaram Stadium,Umpire A,Umpire B
+1051,2024,Delhi,2024-05-26,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,runs,0,Delhi Capitals,35,0,Mitchell Marsh,Arun Jaitley Stadium,Umpire A,Umpire B
+1052,2024,Chennai,2024-05-27,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,wickets,0,Chennai Super Kings,0,7,Faf du Plessis,MA Chidambaram Stadium,Umpire A,Umpire B
+1053,2024,Delhi,2024-05-28,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,wickets,0,Sunrisers Hyderabad,0,2,Jonny Bairstow,Arun Jaitley Stadium,Umpire A,Umpire B
+1054,2024,Bangalore,2024-05-29,Royal Challengers Bangalore,Gujarat Titans,Royal Challengers Bangalore,bat,wickets,0,Gujarat Titans,0,7,David Miller,M.Chinnaswamy Stadium,Umpire A,Umpire B
+1055,2024,Hyderabad,2024-05-30,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field,wickets,1,Punjab Kings,0,6,Mayank Agarwal,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+1056,2024,Kolkata,2024-05-31,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,1,0,Virat Kohli,Eden Gardens,Umpire A,Umpire B
+1057,2024,Mumbai,2024-06-01,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,runs,0,Mumbai Indians,31,0,Hardik Pandya,Wankhede Stadium,Umpire A,Umpire B
+1058,2024,Jaipur,2024-06-02,Rajasthan Royals,Punjab Kings,Punjab Kings,field,runs,0,Rajasthan Royals,34,0,Sanju Samson,Sawai Mansingh Stadium,Umpire A,Umpire B
+1059,2024,Bangalore,2024-06-03,Royal Challengers Bangalore,Gujarat Titans,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,25,0,AB de Villiers,M.Chinnaswamy Stadium,Umpire A,Umpire B
+1060,2024,Mumbai,2024-06-04,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,wickets,0,Kolkata Knight Riders,0,7,Dinesh Karthik,Wankhede Stadium,Umpire A,Umpire B
+1061,2024,Kolkata,2024-06-05,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,bat,runs,0,Chennai Super Kings,39,0,MS Dhoni,Eden Gardens,Umpire A,Umpire B
+1062,2024,Chennai,2024-06-06,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,runs,0,Chennai Super Kings,13,0,Ambati Rayudu,MA Chidambaram Stadium,Umpire A,Umpire B
+1063,2025,Ahmedabad,2025-03-25,Gujarat Titans,Kolkata Knight Riders,Kolkata Knight Riders,field,wickets,0,Kolkata Knight Riders,0,1,Shubman Gill,Narendra Modi Stadium,Umpire A,Umpire B
+1064,2025,Jaipur,2025-03-26,Rajasthan Royals,Gujarat Titans,Gujarat Titans,bat,wickets,0,Rajasthan Royals,0,8,Shimron Hetmyer,Sawai Mansingh Stadium,Umpire A,Umpire B
+1065,2025,Ahmedabad,2025-03-27,Gujarat Titans,Punjab Kings,Gujarat Titans,bat,runs,0,Gujarat Titans,7,0,David Miller,Narendra Modi Stadium,Umpire A,Umpire B
+1066,2025,Lucknow,2025-03-28,Lucknow Super Giants,Chennai Super Kings,Chennai Super Kings,field,runs,0,Lucknow Super Giants,16,0,Ayush Badoni,BRSABV Ekana Cricket Stadium,Umpire A,Umpire B
+1067,2025,Hyderabad,2025-03-29,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,bat,runs,0,Punjab Kings,8,0,Mayank Agarwal,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+1068,2025,Mohali,2025-03-30,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,bat,runs,0,Punjab Kings,13,0,Chris Gayle,Punjab Cricket Association Stadium,Umpire A,Umpire B
+1069,2025,Ahmedabad,2025-03-31,Gujarat Titans,Punjab Kings,Punjab Kings,field,wickets,0,Punjab Kings,0,7,Chris Gayle,Narendra Modi Stadium,Umpire A,Umpire B
+1070,2025,Mohali,2025-04-01,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,field,runs,0,Royal Challengers Bangalore,16,0,Virat Kohli,Punjab Cricket Association Stadium,Umpire A,Umpire B
+1071,2025,Mohali,2025-04-02,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,bat,runs,0,Punjab Kings,10,0,KL Rahul,Punjab Cricket Association Stadium,Umpire A,Umpire B
+1072,2025,Jaipur,2025-04-03,Rajasthan Royals,Punjab Kings,Rajasthan Royals,bat,runs,0,Rajasthan Royals,6,0,Sanju Samson,Sawai Mansingh Stadium,Umpire A,Umpire B
+1073,2025,Hyderabad,2025-04-04,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,bat,wickets,0,Delhi Capitals,0,9,Rishabh Pant,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+1074,2025,Hyderabad,2025-04-05,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,wickets,0,Rajasthan Royals,0,9,Yashasvi Jaiswal,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+1075,2025,Hyderabad,2025-04-06,Sunrisers Hyderabad,Gujarat Titans,Gujarat Titans,bat,runs,0,Gujarat Titans,42,0,Abhinav Manohar,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+1076,2025,Ahmedabad,2025-04-07,Gujarat Titans,Chennai Super Kings,Gujarat Titans,field,wickets,1,Gujarat Titans,0,8,Hardik Pandya,Narendra Modi Stadium,Umpire A,Umpire B
+1077,2025,Chennai,2025-04-08,Chennai Super Kings,Gujarat Titans,Chennai Super Kings,bat,runs,0,Chennai Super Kings,3,0,MS Dhoni,MA Chidambaram Stadium,Umpire A,Umpire B
+1078,2025,Kolkata,2025-04-09,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,wickets,0,Sunrisers Hyderabad,0,9,David Warner,Eden Gardens,Umpire A,Umpire B
+1079,2025,Bangalore,2025-04-10,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,7,0,Faf du Plessis,M.Chinnaswamy Stadium,Umpire A,Umpire B
+1080,2025,Jaipur,2025-04-11,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,runs,0,Rajasthan Royals,21,0,Jos Buttler,Sawai Mansingh Stadium,Umpire A,Umpire B
+1081,2025,Chennai,2025-04-12,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,wickets,0,Delhi Capitals,0,4,Mitchell Marsh,MA Chidambaram Stadium,Umpire A,Umpire B
+1082,2025,Jaipur,2025-04-13,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,wickets,0,Kolkata Knight Riders,0,7,Dinesh Karthik,Sawai Mansingh Stadium,Umpire A,Umpire B
+1083,2025,Hyderabad,2025-04-14,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,62,0,Nicholas Pooran,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+1084,2025,Chennai,2025-04-15,Chennai Super Kings,Gujarat Titans,Gujarat Titans,field,runs,1,Chennai Super Kings,19,0,Ruturaj Gaikwad,MA Chidambaram Stadium,Umpire A,Umpire B
+1085,2025,Jaipur,2025-04-16,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,wickets,1,Mumbai Indians,0,1,Kieron Pollard,Sawai Mansingh Stadium,Umpire A,Umpire B
+1086,2025,Delhi,2025-04-17,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,runs,0,Delhi Capitals,29,0,Rishabh Pant,Arun Jaitley Stadium,Umpire A,Umpire B
+1087,2025,Delhi,2025-04-18,Delhi Capitals,Lucknow Super Giants,Delhi Capitals,field,wickets,0,Delhi Capitals,0,8,Mitchell Marsh,Arun Jaitley Stadium,Umpire A,Umpire B
+1088,2025,Ahmedabad,2025-04-19,Gujarat Titans,Punjab Kings,Punjab Kings,field,wickets,0,Punjab Kings,0,4,KL Rahul,Narendra Modi Stadium,Umpire A,Umpire B
+1089,2025,Mumbai,2025-04-20,Mumbai Indians,Lucknow Super Giants,Lucknow Super Giants,bat,wickets,1,Mumbai Indians,0,9,Suryakumar Yadav,Wankhede Stadium,Umpire A,Umpire B
+1090,2025,Kolkata,2025-04-21,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,runs,0,Kolkata Knight Riders,48,0,Venkatesh Iyer,Eden Gardens,Umpire A,Umpire B
+1091,2025,Mumbai,2025-04-22,Mumbai Indians,Gujarat Titans,Gujarat Titans,bat,runs,0,Gujarat Titans,12,0,David Miller,Wankhede Stadium,Umpire A,Umpire B
+1092,2025,Jaipur,2025-04-23,Rajasthan Royals,Lucknow Super Giants,Rajasthan Royals,field,wickets,0,Rajasthan Royals,0,5,Yashasvi Jaiswal,Sawai Mansingh Stadium,Umpire A,Umpire B
+1093,2025,Chennai,2025-04-24,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,wickets,0,Chennai Super Kings,0,5,MS Dhoni,MA Chidambaram Stadium,Umpire A,Umpire B
+1094,2025,Mohali,2025-04-25,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,field,wickets,0,Punjab Kings,0,5,Liam Livingstone,Punjab Cricket Association Stadium,Umpire A,Umpire B
+1095,2025,Bangalore,2025-04-26,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,bat,wickets,0,Rajasthan Royals,0,6,Jos Buttler,M.Chinnaswamy Stadium,Umpire A,Umpire B
+1096,2025,Hyderabad,2025-04-27,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,field,wickets,0,Sunrisers Hyderabad,0,7,David Warner,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+1097,2025,Jaipur,2025-04-28,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,field,runs,0,Royal Challengers Bangalore,78,0,Dinesh Karthik,Sawai Mansingh Stadium,Umpire A,Umpire B
+1098,2025,Jaipur,2025-04-29,Rajasthan Royals,Lucknow Super Giants,Lucknow Super Giants,field,runs,0,Rajasthan Royals,26,0,Devdutt Padikkal,Sawai Mansingh Stadium,Umpire A,Umpire B
+1099,2025,Mohali,2025-04-30,Punjab Kings,Gujarat Titans,Gujarat Titans,bat,runs,0,Gujarat Titans,16,0,Shubman Gill,Punjab Cricket Association Stadium,Umpire A,Umpire B
+1100,2025,Mohali,2025-05-01,Punjab Kings,Gujarat Titans,Punjab Kings,bat,wickets,0,Gujarat Titans,0,8,Shubman Gill,Punjab Cricket Association Stadium,Umpire A,Umpire B
+1101,2025,Lucknow,2025-05-02,Lucknow Super Giants,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,runs,0,Sunrisers Hyderabad,49,0,Nicholas Pooran,BRSABV Ekana Cricket Stadium,Umpire A,Umpire B
+1102,2025,Delhi,2025-05-03,Delhi Capitals,Mumbai Indians,Delhi Capitals,bat,runs,0,Delhi Capitals,51,0,Shikhar Dhawan,Arun Jaitley Stadium,Umpire A,Umpire B
+1103,2025,Delhi,2025-05-04,Delhi Capitals,Gujarat Titans,Delhi Capitals,bat,wickets,0,Gujarat Titans,0,3,Wriddhiman Saha,Arun Jaitley Stadium,Umpire A,Umpire B
+1104,2025,Mumbai,2025-05-05,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,runs,0,Mumbai Indians,30,0,Hardik Pandya,Wankhede Stadium,Umpire A,Umpire B
+1105,2025,Mumbai,2025-05-06,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat,runs,0,Chennai Super Kings,2,0,Ambati Rayudu,Wankhede Stadium,Umpire A,Umpire B
+1106,2025,Mohali,2025-05-07,Punjab Kings,Delhi Capitals,Delhi Capitals,field,wickets,0,Delhi Capitals,0,7,Mitchell Marsh,Punjab Cricket Association Stadium,Umpire A,Umpire B
+1107,2025,Bangalore,2025-05-08,Royal Challengers Bangalore,Gujarat Titans,Gujarat Titans,field,runs,0,Royal Challengers Bangalore,35,0,AB de Villiers,M.Chinnaswamy Stadium,Umpire A,Umpire B
+1108,2025,Hyderabad,2025-05-09,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,wickets,0,Chennai Super Kings,0,4,Devon Conway,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+1109,2025,Lucknow,2025-05-10,Lucknow Super Giants,Mumbai Indians,Mumbai Indians,field,runs,0,Lucknow Super Giants,1,0,Quinton de Kock,BRSABV Ekana Cricket Stadium,Umpire A,Umpire B
+1110,2025,Mumbai,2025-05-11,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,runs,0,Mumbai Indians,55,0,Kieron Pollard,Wankhede Stadium,Umpire A,Umpire B
+1111,2025,Lucknow,2025-05-12,Lucknow Super Giants,Mumbai Indians,Lucknow Super Giants,field,runs,0,Mumbai Indians,15,0,Rohit Sharma,BRSABV Ekana Cricket Stadium,Umpire A,Umpire B
+1112,2025,Chennai,2025-05-13,Chennai Super Kings,Lucknow Super Giants,Chennai Super Kings,field,runs,0,Lucknow Super Giants,26,0,Quinton de Kock,MA Chidambaram Stadium,Umpire A,Umpire B
+1113,2025,Ahmedabad,2025-05-14,Gujarat Titans,Punjab Kings,Punjab Kings,field,wickets,0,Punjab Kings,0,1,KL Rahul,Narendra Modi Stadium,Umpire A,Umpire B
+1114,2025,Hyderabad,2025-05-15,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,runs,0,Rajasthan Royals,50,0,Yashasvi Jaiswal,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+1115,2025,Jaipur,2025-05-16,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,bat,wickets,0,Delhi Capitals,0,9,David Warner,Sawai Mansingh Stadium,Umpire A,Umpire B
+1116,2025,Bangalore,2025-05-17,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,7,Virat Kohli,M.Chinnaswamy Stadium,Umpire A,Umpire B
+1117,2025,Ahmedabad,2025-05-18,Gujarat Titans,Sunrisers Hyderabad,Gujarat Titans,bat,wickets,0,Sunrisers Hyderabad,0,5,Manish Pandey,Narendra Modi Stadium,Umpire A,Umpire B
+1118,2025,Bangalore,2025-05-19,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,wickets,0,Rajasthan Royals,0,2,Jos Buttler,M.Chinnaswamy Stadium,Umpire A,Umpire B
+1119,2025,Ahmedabad,2025-05-20,Gujarat Titans,Kolkata Knight Riders,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,29,0,Eoin Morgan,Narendra Modi Stadium,Umpire A,Umpire B
+1120,2025,Mohali,2025-05-21,Punjab Kings,Lucknow Super Giants,Punjab Kings,field,wickets,0,Punjab Kings,0,1,Mayank Agarwal,Punjab Cricket Association Stadium,Umpire A,Umpire B
+1121,2025,Mumbai,2025-05-22,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,wickets,0,Delhi Capitals,0,9,David Warner,Wankhede Stadium,Umpire A,Umpire B
+1122,2025,Delhi,2025-05-23,Delhi Capitals,Rajasthan Royals,Delhi Capitals,bat,runs,0,Delhi Capitals,82,0,David Warner,Arun Jaitley Stadium,Umpire A,Umpire B
+1123,2025,Hyderabad,2025-05-24,Sunrisers Hyderabad,Lucknow Super Giants,Sunrisers Hyderabad,field,runs,1,Lucknow Super Giants,38,0,Ayush Badoni,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+1124,2025,Mohali,2025-05-25,Punjab Kings,Mumbai Indians,Mumbai Indians,field,runs,0,Punjab Kings,20,0,Mayank Agarwal,Punjab Cricket Association Stadium,Umpire A,Umpire B
+1125,2025,Mumbai,2025-05-26,Mumbai Indians,Gujarat Titans,Gujarat Titans,field,wickets,1,Gujarat Titans,0,7,Shubman Gill,Wankhede Stadium,Umpire A,Umpire B
+1126,2025,Ahmedabad,2025-05-27,Gujarat Titans,Lucknow Super Giants,Gujarat Titans,bat,wickets,0,Lucknow Super Giants,0,9,Deepak Hooda,Narendra Modi Stadium,Umpire A,Umpire B
+1127,2025,Chennai,2025-05-28,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,wickets,1,Rajasthan Royals,0,9,Devdutt Padikkal,MA Chidambaram Stadium,Umpire A,Umpire B
+1128,2025,Kolkata,2025-05-29,Kolkata Knight Riders,Lucknow Super Giants,Lucknow Super Giants,field,wickets,0,Lucknow Super Giants,0,8,Deepak Hooda,Eden Gardens,Umpire A,Umpire B
+1129,2025,Hyderabad,2025-05-30,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,35,0,Venkatesh Iyer,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+1130,2025,Mumbai,2025-05-31,Mumbai Indians,Punjab Kings,Mumbai Indians,bat,wickets,0,Punjab Kings,0,7,Nicholas Pooran,Wankhede Stadium,Umpire A,Umpire B
+1131,2025,Jaipur,2025-06-01,Rajasthan Royals,Lucknow Super Giants,Rajasthan Royals,bat,runs,0,Rajasthan Royals,8,0,Devdutt Padikkal,Sawai Mansingh Stadium,Umpire A,Umpire B
+1132,2025,Chennai,2025-06-02,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,runs,0,Chennai Super Kings,56,0,MS Dhoni,MA Chidambaram Stadium,Umpire A,Umpire B
+1133,2025,Chennai,2025-06-03,Chennai Super Kings,Punjab Kings,Chennai Super Kings,field,wickets,0,Chennai Super Kings,0,1,MS Dhoni,MA Chidambaram Stadium,Umpire A,Umpire B
+1134,2025,Delhi,2025-06-04,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,wickets,0,Delhi Capitals,0,4,Axar Patel,Arun Jaitley Stadium,Umpire A,Umpire B
+1135,2025,Hyderabad,2025-06-05,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,bat,wickets,0,Sunrisers Hyderabad,0,1,Jonny Bairstow,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+1136,2025,Chennai,2025-06-06,Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,runs,0,Delhi Capitals,25,0,Mitchell Marsh,MA Chidambaram Stadium,Umpire A,Umpire B
+1137,2026,Ahmedabad,2026-03-25,Gujarat Titans,Royal Challengers Bangalore,Gujarat Titans,bat,wickets,0,Royal Challengers Bangalore,0,3,Dinesh Karthik,Narendra Modi Stadium,Umpire A,Umpire B
+1138,2026,Kolkata,2026-03-26,Kolkata Knight Riders,Lucknow Super Giants,Lucknow Super Giants,bat,runs,0,Lucknow Super Giants,10,0,KL Rahul,Eden Gardens,Umpire A,Umpire B
+1139,2026,Lucknow,2026-03-27,Lucknow Super Giants,Delhi Capitals,Delhi Capitals,bat,runs,0,Delhi Capitals,47,0,Rishabh Pant,BRSABV Ekana Cricket Stadium,Umpire A,Umpire B
+1140,2026,Hyderabad,2026-03-28,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,runs,0,Rajasthan Royals,11,0,Devdutt Padikkal,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+1141,2026,Mohali,2026-03-29,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,bat,wickets,0,Sunrisers Hyderabad,0,1,Jonny Bairstow,Punjab Cricket Association Stadium,Umpire A,Umpire B
+1142,2026,Lucknow,2026-03-30,Lucknow Super Giants,Punjab Kings,Lucknow Super Giants,field,runs,0,Punjab Kings,53,0,KL Rahul,BRSABV Ekana Cricket Stadium,Umpire A,Umpire B
+1143,2026,Ahmedabad,2026-03-31,Gujarat Titans,Mumbai Indians,Gujarat Titans,field,wickets,0,Gujarat Titans,0,2,Shubman Gill,Narendra Modi Stadium,Umpire A,Umpire B
+1144,2026,Bangalore,2026-04-01,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,29,0,Faf du Plessis,M.Chinnaswamy Stadium,Umpire A,Umpire B
+1145,2026,Mumbai,2026-04-02,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,bat,wickets,0,Sunrisers Hyderabad,0,8,Manish Pandey,Wankhede Stadium,Umpire A,Umpire B
+1146,2026,Mumbai,2026-04-03,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,bat,runs,0,Mumbai Indians,21,0,Kieron Pollard,Wankhede Stadium,Umpire A,Umpire B
+1147,2026,Mohali,2026-04-04,Punjab Kings,Chennai Super Kings,Chennai Super Kings,bat,runs,0,Chennai Super Kings,27,0,MS Dhoni,Punjab Cricket Association Stadium,Umpire A,Umpire B
+1148,2026,Mumbai,2026-04-05,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,wickets,0,Rajasthan Royals,0,1,Devdutt Padikkal,Wankhede Stadium,Umpire A,Umpire B
+1149,2026,Mumbai,2026-04-06,Mumbai Indians,Delhi Capitals,Delhi Capitals,bat,wickets,0,Mumbai Indians,0,2,Kieron Pollard,Wankhede Stadium,Umpire A,Umpire B
+1150,2026,Mumbai,2026-04-07,Mumbai Indians,Delhi Capitals,Delhi Capitals,bat,runs,0,Delhi Capitals,55,0,Axar Patel,Wankhede Stadium,Umpire A,Umpire B
+1151,2026,Kolkata,2026-04-08,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,runs,0,Kolkata Knight Riders,51,0,Dinesh Karthik,Eden Gardens,Umpire A,Umpire B
+1152,2026,Ahmedabad,2026-04-09,Gujarat Titans,Chennai Super Kings,Gujarat Titans,field,wickets,0,Gujarat Titans,0,9,Shubman Gill,Narendra Modi Stadium,Umpire A,Umpire B
+1153,2026,Chennai,2026-04-10,Chennai Super Kings,Gujarat Titans,Chennai Super Kings,bat,wickets,0,Gujarat Titans,0,3,David Miller,MA Chidambaram Stadium,Umpire A,Umpire B
+1154,2026,Hyderabad,2026-04-11,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,runs,0,Rajasthan Royals,25,0,Sanju Samson,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+1155,2026,Mumbai,2026-04-12,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,5,Dinesh Karthik,Wankhede Stadium,Umpire A,Umpire B
+1156,2026,Bangalore,2026-04-13,Royal Challengers Bangalore,Gujarat Titans,Gujarat Titans,field,wickets,0,Gujarat Titans,0,5,Hardik Pandya,M.Chinnaswamy Stadium,Umpire A,Umpire B
+1157,2026,Lucknow,2026-04-14,Lucknow Super Giants,Royal Challengers Bangalore,Lucknow Super Giants,bat,runs,0,Lucknow Super Giants,2,0,Quinton de Kock,BRSABV Ekana Cricket Stadium,Umpire A,Umpire B
+1158,2026,Kolkata,2026-04-15,Kolkata Knight Riders,Gujarat Titans,Gujarat Titans,bat,runs,0,Gujarat Titans,12,0,Wriddhiman Saha,Eden Gardens,Umpire A,Umpire B
+1159,2026,Ahmedabad,2026-04-16,Gujarat Titans,Sunrisers Hyderabad,Sunrisers Hyderabad,field,runs,0,Gujarat Titans,38,0,Shubman Gill,Narendra Modi Stadium,Umpire A,Umpire B
+1160,2026,Chennai,2026-04-17,Chennai Super Kings,Punjab Kings,Punjab Kings,bat,runs,0,Punjab Kings,21,0,Mayank Agarwal,MA Chidambaram Stadium,Umpire A,Umpire B
+1161,2026,Kolkata,2026-04-18,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,wickets,0,Punjab Kings,0,8,Chris Gayle,Eden Gardens,Umpire A,Umpire B
+1162,2026,Jaipur,2026-04-19,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,wickets,0,Kolkata Knight Riders,0,6,Eoin Morgan,Sawai Mansingh Stadium,Umpire A,Umpire B
+1163,2026,Mumbai,2026-04-20,Mumbai Indians,Lucknow Super Giants,Mumbai Indians,field,wickets,0,Mumbai Indians,0,8,Kieron Pollard,Wankhede Stadium,Umpire A,Umpire B
+1164,2026,Hyderabad,2026-04-21,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,bat,wickets,0,Mumbai Indians,0,5,Suryakumar Yadav,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+1165,2026,Bangalore,2026-04-22,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,3,0,AB de Villiers,M.Chinnaswamy Stadium,Umpire A,Umpire B
+1166,2026,Delhi,2026-04-23,Delhi Capitals,Chennai Super Kings,Delhi Capitals,field,runs,0,Chennai Super Kings,4,0,MS Dhoni,Arun Jaitley Stadium,Umpire A,Umpire B
+1167,2026,Hyderabad,2026-04-24,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,bat,wickets,0,Sunrisers Hyderabad,0,6,Kane Williamson,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+1168,2026,Lucknow,2026-04-25,Lucknow Super Giants,Rajasthan Royals,Lucknow Super Giants,bat,runs,0,Lucknow Super Giants,13,0,Quinton de Kock,BRSABV Ekana Cricket Stadium,Umpire A,Umpire B
+1169,2026,Kolkata,2026-04-26,Kolkata Knight Riders,Gujarat Titans,Gujarat Titans,field,runs,0,Kolkata Knight Riders,17,0,Andre Russell,Eden Gardens,Umpire A,Umpire B
+1170,2026,Kolkata,2026-04-27,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,runs,0,Mumbai Indians,23,0,Suryakumar Yadav,Eden Gardens,Umpire A,Umpire B
+1171,2026,Kolkata,2026-04-28,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,bat,runs,0,Mumbai Indians,12,0,Kieron Pollard,Eden Gardens,Umpire A,Umpire B
+1172,2026,Mohali,2026-04-29,Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,runs,0,Kolkata Knight Riders,29,0,Dinesh Karthik,Punjab Cricket Association Stadium,Umpire A,Umpire B
+1173,2026,Chennai,2026-04-30,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,wickets,0,Royal Challengers Bangalore,0,8,AB de Villiers,MA Chidambaram Stadium,Umpire A,Umpire B
+1174,2026,Hyderabad,2026-05-01,Sunrisers Hyderabad,Gujarat Titans,Gujarat Titans,field,runs,0,Sunrisers Hyderabad,17,0,Nicholas Pooran,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+1175,2026,Jaipur,2026-05-02,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,runs,0,Rajasthan Royals,30,0,Jos Buttler,Sawai Mansingh Stadium,Umpire A,Umpire B
+1176,2026,Jaipur,2026-05-03,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,runs,0,Rajasthan Royals,16,0,Yashasvi Jaiswal,Sawai Mansingh Stadium,Umpire A,Umpire B
+1177,2026,Delhi,2026-05-04,Delhi Capitals,Lucknow Super Giants,Delhi Capitals,bat,runs,0,Delhi Capitals,52,0,Mitchell Marsh,Arun Jaitley Stadium,Umpire A,Umpire B
+1178,2026,Hyderabad,2026-05-05,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,field,runs,0,Kolkata Knight Riders,27,0,Eoin Morgan,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+1179,2026,Jaipur,2026-05-06,Rajasthan Royals,Punjab Kings,Punjab Kings,field,wickets,0,Punjab Kings,0,6,Chris Gayle,Sawai Mansingh Stadium,Umpire A,Umpire B
+1180,2026,Delhi,2026-05-07,Delhi Capitals,Rajasthan Royals,Delhi Capitals,field,wickets,0,Delhi Capitals,0,4,Rishabh Pant,Arun Jaitley Stadium,Umpire A,Umpire B
+1181,2026,Hyderabad,2026-05-08,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,field,runs,0,Chennai Super Kings,17,0,MS Dhoni,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+1182,2026,Chennai,2026-05-09,Chennai Super Kings,Gujarat Titans,Chennai Super Kings,bat,wickets,0,Gujarat Titans,0,6,David Miller,MA Chidambaram Stadium,Umpire A,Umpire B
+1183,2026,Delhi,2026-05-10,Delhi Capitals,Gujarat Titans,Gujarat Titans,bat,wickets,1,Delhi Capitals,0,3,Mitchell Marsh,Arun Jaitley Stadium,Umpire A,Umpire B
+1184,2026,Delhi,2026-05-11,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,runs,0,Delhi Capitals,35,0,Axar Patel,Arun Jaitley Stadium,Umpire A,Umpire B
+1185,2026,Jaipur,2026-05-12,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,wickets,0,Rajasthan Royals,0,4,Jos Buttler,Sawai Mansingh Stadium,Umpire A,Umpire B
+1186,2026,Mohali,2026-05-13,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,runs,0,Punjab Kings,17,0,KL Rahul,Punjab Cricket Association Stadium,Umpire A,Umpire B
+1187,2026,Hyderabad,2026-05-14,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,bat,wickets,0,Sunrisers Hyderabad,0,8,Nicholas Pooran,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+1188,2026,Mumbai,2026-05-15,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,wickets,0,Mumbai Indians,0,1,Suryakumar Yadav,Wankhede Stadium,Umpire A,Umpire B
+1189,2026,Hyderabad,2026-05-16,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,runs,0,Sunrisers Hyderabad,30,0,Nicholas Pooran,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+1190,2026,Delhi,2026-05-17,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,wickets,0,Sunrisers Hyderabad,0,3,Manish Pandey,Arun Jaitley Stadium,Umpire A,Umpire B
+1191,2026,Ahmedabad,2026-05-18,Gujarat Titans,Rajasthan Royals,Gujarat Titans,field,runs,0,Rajasthan Royals,10,0,Devdutt Padikkal,Narendra Modi Stadium,Umpire A,Umpire B
+1192,2026,Kolkata,2026-05-19,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,runs,0,Kolkata Knight Riders,16,0,Eoin Morgan,Eden Gardens,Umpire A,Umpire B
+1193,2026,Chennai,2026-05-20,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,bat,runs,0,Chennai Super Kings,25,0,Faf du Plessis,MA Chidambaram Stadium,Umpire A,Umpire B
+1194,2026,Mohali,2026-05-21,Punjab Kings,Mumbai Indians,Punjab Kings,bat,runs,0,Punjab Kings,24,0,Nicholas Pooran,Punjab Cricket Association Stadium,Umpire A,Umpire B
+1195,2026,Delhi,2026-05-22,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,bat,runs,0,Kolkata Knight Riders,3,0,Eoin Morgan,Arun Jaitley Stadium,Umpire A,Umpire B
+1196,2026,Lucknow,2026-05-23,Lucknow Super Giants,Mumbai Indians,Mumbai Indians,field,wickets,0,Mumbai Indians,0,7,Rohit Sharma,BRSABV Ekana Cricket Stadium,Umpire A,Umpire B
+1197,2026,Bangalore,2026-05-24,Royal Challengers Bangalore,Lucknow Super Giants,Lucknow Super Giants,bat,wickets,0,Royal Challengers Bangalore,0,7,AB de Villiers,M.Chinnaswamy Stadium,Umpire A,Umpire B
+1198,2026,Bangalore,2026-05-25,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,runs,0,Royal Challengers Bangalore,38,0,Dinesh Karthik,M.Chinnaswamy Stadium,Umpire A,Umpire B
+1199,2026,Delhi,2026-05-26,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,runs,0,Delhi Capitals,12,0,David Warner,Arun Jaitley Stadium,Umpire A,Umpire B
+1200,2026,Mohali,2026-05-27,Punjab Kings,Chennai Super Kings,Punjab Kings,field,runs,0,Chennai Super Kings,11,0,Ambati Rayudu,Punjab Cricket Association Stadium,Umpire A,Umpire B
+1201,2026,Mohali,2026-05-28,Punjab Kings,Gujarat Titans,Punjab Kings,bat,wickets,0,Gujarat Titans,0,5,Wriddhiman Saha,Punjab Cricket Association Stadium,Umpire A,Umpire B
+1202,2026,Hyderabad,2026-05-29,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,runs,0,Delhi Capitals,3,0,Mitchell Marsh,Rajiv Gandhi Intl. Cricket Stadium,Umpire A,Umpire B
+1203,2026,Jaipur,2026-05-30,Rajasthan Royals,Punjab Kings,Rajasthan Royals,bat,runs,0,Rajasthan Royals,12,0,Sanju Samson,Sawai Mansingh Stadium,Umpire A,Umpire B
+1204,2026,Kolkata,2026-05-31,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,wickets,0,Kolkata Knight Riders,0,4,Andre Russell,Eden Gardens,Umpire A,Umpire B
+1205,2026,Lucknow,2026-06-01,Lucknow Super Giants,Chennai Super Kings,Lucknow Super Giants,bat,runs,0,Lucknow Super Giants,50,0,Deepak Hooda,BRSABV Ekana Cricket Stadium,Umpire A,Umpire B
+1206,2026,Jaipur,2026-06-02,Rajasthan Royals,Punjab Kings,Punjab Kings,bat,wickets,0,Rajasthan Royals,0,9,Sanju Samson,Sawai Mansingh Stadium,Umpire A,Umpire B
+1207,2026,Chennai,2026-06-03,Chennai Super Kings,Punjab Kings,Punjab Kings,field,runs,0,Chennai Super Kings,6,0,Ambati Rayudu,MA Chidambaram Stadium,Umpire A,Umpire B
+1208,2026,Mumbai,2026-06-04,Mumbai Indians,Gujarat Titans,Mumbai Indians,bat,runs,0,Mumbai Indians,23,0,Hardik Pandya,Wankhede Stadium,Umpire A,Umpire B
+1209,2026,Mohali,2026-06-05,Punjab Kings,Gujarat Titans,Punjab Kings,bat,runs,0,Punjab Kings,12,0,Nicholas Pooran,Punjab Cricket Association Stadium,Umpire A,Umpire B
+1210,2026,Bangalore,2026-06-06,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,bat,runs,0,Royal Challengers Bangalore,45,0,Dinesh Karthik,M.Chinnaswamy Stadium,Umpire A,Umpire B
