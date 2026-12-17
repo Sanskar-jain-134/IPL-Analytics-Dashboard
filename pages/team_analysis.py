@@ -12,22 +12,17 @@ def render(matches, deliveries):
     teams = sorted(team_stats["Team"].tolist())
 
     # ── Filters ──────────────────────────────────────────────────────────────
-    col1, col2 = st.columns([2, 1])
-    with col1:
-        selected_teams = st.multiselect("Select Teams to Compare", teams, default=teams[:6], key="team_filter")
-    with col2:
-        min_season = int(matches["season"].min())
-        max_season = int(matches["season"].max())
-        season_range = st.slider("Season Range", min_season, max_season, (min_season, max_season), key="team_season")
+    selected_teams = st.multiselect(
+        "Select teams to compare", teams, default=teams[:6], key="team_filter"
+    )
+    season_range = (int(matches["season"].min()), int(matches["season"].max()))
 
     if not selected_teams:
         st.warning("Please select at least one team.")
         return
 
     filt_matches = matches[
-        (matches["season"] >= season_range[0]) &
-        (matches["season"] <= season_range[1]) &
-        ((matches["team1"].isin(selected_teams)) | (matches["team2"].isin(selected_teams)))
+        (matches["team1"].isin(selected_teams)) | (matches["team2"].isin(selected_teams))
     ]
 
     from utils.data_loader import get_team_stats

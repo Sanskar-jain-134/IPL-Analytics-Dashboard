@@ -68,8 +68,8 @@ def _build_dataset_context(matches, deliveries):
         f"deliveries: {len(deliveries)}. "
         f"Season match counts: {season_counts}. "
         f"Teams with most recorded wins: {team_summary}. "
-        f"All-time leading run scorers in this dataset: {all_time_batters}. "
-        f"All-time leading wicket takers in this dataset: {all_time_bowlers}. "
+        f"Leading run scorers across the selected seasons: {all_time_batters}. "
+        f"Leading wicket takers across the selected seasons: {all_time_bowlers}. "
         f"Top run scorers in {latest_season}: {latest_batters}. "
         f"Top wicket takers in {latest_season}: {latest_bowlers}."
     )

@@ -11,10 +11,8 @@ import numpy as np
 def render_toss(matches, deliveries):
     st.markdown('<h2 class="section-title">🪙 Toss Analysis</h2>', unsafe_allow_html=True)
 
-    min_season = int(matches["season"].min())
-    max_season = int(matches["season"].max())
-    season_range = st.slider("Season Range", min_season, max_season, (min_season, max_season), key="toss_season")
-    df = matches[(matches["season"] >= season_range[0]) & (matches["season"] <= season_range[1])].copy()
+    season_range = (int(matches["season"].min()), int(matches["season"].max()))
+    df = matches.copy()
     df["toss_match_winner"] = df["toss_winner"] == df["winner"]
 
     won_toss_won_match = df["toss_match_winner"].sum()
@@ -252,10 +250,13 @@ def render_season(matches, deliveries):
     st.markdown("#### 📋 Season-by-Season Summary")
     show = ss_df[["Season","Champion","Matches","Total Runs","Total Wickets","Orange Cap","Orange Runs","Purple Cap","Purple Wickets"]]
     st.dataframe(
-        show.style.applymap(lambda _: "background-color: rgba(251,146,60,0.15)",
-                            subset=["Orange Cap", "Orange Runs"])
-                 .applymap(lambda _: "background-color: rgba(167,139,250,0.15)",
-                           subset=["Purple Cap", "Purple Wickets"]),
+        show.style.apply(
+            lambda values: ["background-color: rgba(251,146,60,0.15)" for _ in values],
+            subset=["Orange Cap", "Orange Runs"],
+        ).apply(
+            lambda values: ["background-color: rgba(167,139,250,0.15)" for _ in values],
+            subset=["Purple Cap", "Purple Wickets"],
+        ),
         width="stretch",
         hide_index=True,
         alt="Season champions, match counts, runs, wickets, Orange Cap, and Purple Cap leaders.",

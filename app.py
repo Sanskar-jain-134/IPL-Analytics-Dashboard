@@ -204,8 +204,8 @@ st.markdown("""
 with st.spinner("Loading IPL data..."):
     matches, deliveries = load_data()
 
-first_season = int(matches["season"].min())
-latest_season = int(matches["season"].max())
+dataset_first_season = int(matches["season"].min())
+dataset_latest_season = int(matches["season"].max())
 
 # ── Sidebar ───────────────────────────────────────────────────────────────────
 with st.sidebar:
@@ -246,6 +246,18 @@ with st.sidebar:
         st.button(label, key=f"nav_{key}", on_click=set_active_page, args=(key,))
 
     st.markdown("---")
+    season_range = st.slider(
+        "Season range",
+        min_value=dataset_first_season,
+        max_value=dataset_latest_season,
+        value=(dataset_first_season, dataset_latest_season),
+        step=1,
+        key="analysis_season_range",
+    )
+    matches = matches[matches["season"].between(*season_range)].copy()
+    deliveries = deliveries[deliveries["match_id"].isin(matches["id"])].copy()
+    first_season = int(matches["season"].min())
+    latest_season = int(matches["season"].max())
     st.markdown('<div class="nav-section-title">📈 Quick Stats</div>', unsafe_allow_html=True)
     total_matches   = len(matches)
     total_seasons   = matches["season"].nunique()
@@ -260,7 +272,7 @@ with st.sidebar:
     """, unsafe_allow_html=True)
 
     st.markdown("---")
-    st.caption(f"Coverage: {first_season}–{latest_season} · {total_matches:,} matches")
+    st.caption(f"Analysis range: {first_season}–{latest_season} · {total_matches:,} matches")
     st.caption("Source: [Cricsheet IPL data](https://cricsheet.org/downloads/) · ODC-BY 1.0")
 
 # ── Main Content ──────────────────────────────────────────────────────────────
@@ -280,7 +292,12 @@ if page == "overview":
     c1, c2, c3, c4, c5 = st.columns(5)
     total_runs = int(deliveries["total_runs"].sum())
     total_wkts = int(deliveries["wicket_count"].sum())
-    title_counts = pd.Series(SEASON_CHAMPIONS).value_counts()
+    selected_seasons = set(matches["season"])
+    title_counts = pd.Series({
+        season: champion
+        for season, champion in SEASON_CHAMPIONS.items()
+        if season in selected_seasons
+    }).value_counts()
     most_titles = title_counts.index[0]
     kpis = [
         ("🏏 Total Matches",   f"{total_matches:,}",  f"{first_season}–{latest_season}"),
@@ -301,7 +318,7 @@ if page == "overview":
 
     col_a, col_b = st.columns(2)
     with col_a:
-        st.markdown("#### 🏆 All-Time Wins Leaderboard")
+        st.markdown("#### 🏆 Wins in Selected Seasons")
         wins = matches.groupby("winner").size().reset_index(name="Wins").sort_values("Wins", ascending=True).tail(10)
         fig = px.bar(wins, x="Wins", y="winner", orientation="h",
                      color="Wins", color_continuous_scale="RdYlGn",
@@ -324,7 +341,7 @@ if page == "overview":
 
     col_c, col_d = st.columns(2)
     with col_c:
-        st.markdown("#### 🏏 Top 10 Run Scorers (All Time)")
+        st.markdown("#### 🏏 Top 10 Run Scorers in Selected Seasons")
         bat_top = deliveries.groupby("batsman")["batsman_runs"].sum().reset_index(name="Runs").sort_values("Runs", ascending=False).head(10)
         fig3 = px.bar(bat_top, x="batsman", y="Runs", color="Runs",
                       color_continuous_scale="Oranges", template="plotly_dark", text_auto=True)
@@ -334,7 +351,7 @@ if page == "overview":
         st.plotly_chart(fig3, width="stretch", alt="Leading IPL batters ranked by runs scored.")
 
     with col_d:
-        st.markdown("#### 🎳 Top 10 Wicket Takers (All Time)")
+        st.markdown("#### 🎳 Top 10 Wicket Takers in Selected Seasons")
         bowl_top = deliveries.groupby("bowler")["credited_wickets"].sum().reset_index(name="Wickets") \
             .sort_values("Wickets", ascending=False).head(10)
         fig4 = px.bar(bowl_top, x="bowler", y="Wickets", color="Wickets",
@@ -344,7 +361,7 @@ if page == "overview":
                            xaxis_tickangle=-30, margin=dict(l=10, r=10, t=10, b=80))
         st.plotly_chart(fig4, width="stretch", alt="Bowlers ranked by wickets credited to them.")
 
-    st.markdown("#### 🔥 Run Rate Trend — Powerplay vs Death Overs (All Seasons)")
+    st.markdown("#### 🔥 Run Rate by Season — Powerplay vs Death Overs (Selected Seasons)")
     regular_deliveries = deliveries[deliveries["is_super_over"].eq(0)].copy()
     regular_deliveries["season"] = regular_deliveries["match_id"].map(
         matches.set_index("id")["season"]
