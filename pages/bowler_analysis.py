@@ -58,14 +58,37 @@ def render(matches, deliveries):
     with col_b:
         st.markdown("#### 📉 Economy vs Wickets")
         sig = bowl_stats[bowl_stats["Wickets"] >= 10].copy()
-        fig2 = px.scatter(sig, x="Wickets", y="Economy",
-                          size="Overs", color="Average", text="Player",
-                          color_continuous_scale="RdBu_r", template="plotly_dark")
-        fig2.update_traces(textposition="top center", textfont_size=9)
+        fig2 = px.scatter(
+            sig,
+            x="Wickets",
+            y="Economy",
+            color="Average",
+            hover_name="Player",
+            hover_data={
+                "Wickets": True,
+                "Economy": ":.2f",
+                "Average": ":.2f",
+                "Overs": ":.1f",
+            },
+            labels={
+                "Wickets": "Wickets taken",
+                "Economy": "Economy (runs per over)",
+                "Average": "Bowling average",
+            },
+            color_continuous_scale="RdBu_r",
+            template="plotly_dark",
+            opacity=0.75,
+        )
+        fig2.update_traces(marker=dict(size=9, line=dict(width=0.6, color="#1a2235")))
         fig2.update_layout(height=500, plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
-                           font_color="#e0e0e0", coloraxis_showscale=False,
+                           font_color="#e0e0e0",
+                           coloraxis_colorbar=dict(title="Bowling average", thickness=14),
                            margin=dict(l=10, r=10, t=10, b=10))
-        st.plotly_chart(fig2, width="stretch", alt="Economy rate and wickets for bowlers with at least ten wickets.")
+        st.plotly_chart(
+            fig2,
+            width="stretch",
+            alt="Economy rate against wickets for qualifying bowlers, with bowling average shown by color.",
+        )
 
     # ── Dismissal type pie ────────────────────────────────────────────────────
     col_c, col_d = st.columns(2)
@@ -83,14 +106,37 @@ def render(matches, deliveries):
     with col_d:
         st.markdown("#### 🎳 Bowling Average vs SR")
         q = bowl_stats[bowl_stats["Wickets"] >= 15].copy()
-        fig4 = px.scatter(q, x="Average", y="SR", size="Wickets",
-                          color="Economy", text="Player",
-                          color_continuous_scale="Turbo", template="plotly_dark")
-        fig4.update_traces(textposition="top center", textfont_size=9)
+        fig4 = px.scatter(
+            q,
+            x="Average",
+            y="SR",
+            color="Economy",
+            hover_name="Player",
+            hover_data={
+                "Average": ":.2f",
+                "SR": ":.2f",
+                "Wickets": True,
+                "Economy": ":.2f",
+            },
+            labels={
+                "Average": "Runs conceded per wicket",
+                "SR": "Balls per wicket",
+                "Economy": "Economy (runs per over)",
+            },
+            color_continuous_scale="Turbo",
+            template="plotly_dark",
+            opacity=0.75,
+        )
+        fig4.update_traces(marker=dict(size=9, line=dict(width=0.6, color="#1a2235")))
         fig4.update_layout(height=380, plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
-                           font_color="#e0e0e0", coloraxis_showscale=False,
+                           font_color="#e0e0e0",
+                           coloraxis_colorbar=dict(title="Economy", thickness=14),
                            margin=dict(l=10, r=10, t=10, b=10))
-        st.plotly_chart(fig4, width="stretch", alt="Bowling average and strike rate for bowlers with at least fifteen wickets.")
+        st.plotly_chart(
+            fig4,
+            width="stretch",
+            alt="Bowling average against strike rate for qualifying bowlers, with economy shown by color.",
+        )
 
     # ── Comparison Radar ──────────────────────────────────────────────────────
     if len(compare_bowlers) >= 2:

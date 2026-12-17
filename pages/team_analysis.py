@@ -97,15 +97,45 @@ def render(matches, deliveries):
             loser = row["team2"] if row["winner"] == row["team1"] else row["team1"]
             if loser in selected_teams:
                 h2h.loc[row["winner"], loser] += 1
+    heatmap_values = h2h.astype(float)
+    heatmap_text = h2h.astype(str).values
+    for i, team in enumerate(selected_teams):
+        heatmap_values.loc[team, team] = None
+        heatmap_text[i, i] = "—"
+
+    # Keep annotations readable for small selections; use hover for larger matrices.
+    show_cell_values = len(selected_teams) <= 10
+    axis_font_size = max(9, min(12, 180 // max(len(selected_teams), 1)))
     fig4 = go.Figure(data=go.Heatmap(
-        z=h2h.values, x=h2h.columns.tolist(), y=h2h.index.tolist(),
-        colorscale="YlOrRd", text=h2h.values,
-        texttemplate="%{text}", textfont={"size": 13},
+        z=heatmap_values.values,
+        x=h2h.columns.tolist(),
+        y=h2h.index.tolist(),
+        colorscale="YlOrRd",
+        zmin=0,
+        text=heatmap_text,
+        texttemplate="%{text}" if show_cell_values else None,
+        textfont={"size": axis_font_size},
+        xgap=2,
+        ygap=2,
+        hoverongaps=False,
+        colorbar={"title": "Wins", "thickness": 14},
+        hovertemplate="%{y} beat %{x}<br>Wins: %{z}<extra></extra>",
     ))
-    fig4.update_layout(height=420, template="plotly_dark",
-                       plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
-                       font_color="#e0e0e0", margin=dict(l=10, r=10, t=10, b=10))
-    st.plotly_chart(fig4, width="stretch", alt="Match wins for each selected team against the other selected teams.")
+    fig4.update_layout(
+        height=max(460, min(850, 36 * len(selected_teams) + 180)),
+        template="plotly_dark",
+        plot_bgcolor="rgba(0,0,0,0)",
+        paper_bgcolor="rgba(0,0,0,0)",
+        font_color="#e0e0e0",
+        margin=dict(l=10, r=30, t=20, b=100),
+        xaxis=dict(title="Opponent", tickangle=-35, tickfont=dict(size=axis_font_size), automargin=True),
+        yaxis=dict(title="Team", tickfont=dict(size=axis_font_size), automargin=True),
+    )
+    st.plotly_chart(
+        fig4,
+        width="stretch",
+        alt="Head-to-head wins for each selected team against the other selected teams; values are shown in cells for up to ten teams and on hover for larger selections.",
+    )
 
     # ── Full Stats Table ──────────────────────────────────────────────────────
     st.markdown("#### 📋 Complete Team Statistics")

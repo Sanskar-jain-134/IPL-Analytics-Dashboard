@@ -58,15 +58,40 @@ def render(matches, deliveries):
 
     with col_b:
         st.markdown(f"#### ⚡ Strike Rate vs Runs")
-        fig2 = px.scatter(bat_stats[bat_stats["Runs"] >= 200], x="Runs", y="Strike Rate",
-                          size="Innings", color="Average", text="Player",
-                          color_continuous_scale="Viridis", template="plotly_dark",
-                          hover_data=["Fours", "Sixes"])
-        fig2.update_traces(textposition="top center", textfont_size=9)
+        qualifying_batters = bat_stats[bat_stats["Runs"] >= 200]
+        fig2 = px.scatter(
+            qualifying_batters,
+            x="Runs",
+            y="Strike Rate",
+            color="Average",
+            hover_name="Player",
+            hover_data={
+                "Runs": ":,",
+                "Strike Rate": ":.1f",
+                "Average": ":.1f",
+                "Innings": True,
+                "Fours": True,
+                "Sixes": True,
+            },
+            labels={
+                "Runs": "Runs scored",
+                "Strike Rate": "Strike rate",
+                "Average": "Batting average",
+            },
+            color_continuous_scale="Viridis",
+            template="plotly_dark",
+            opacity=0.72,
+        )
+        fig2.update_traces(marker=dict(size=9, line=dict(width=0.6, color="#1a2235")))
         fig2.update_layout(height=500, plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
-                           font_color="#e0e0e0", coloraxis_showscale=False,
+                           font_color="#e0e0e0",
+                           coloraxis_colorbar=dict(title="Batting average", thickness=14),
                            margin=dict(l=10, r=10, t=10, b=10))
-        st.plotly_chart(fig2, width="stretch", alt="Runs, strike rate, innings, and average for qualifying IPL batters.")
+        st.plotly_chart(
+            fig2,
+            width="stretch",
+            alt="Player strike rates against runs scored, with batting average shown by color.",
+        )
 
     # ── Boundaries ────────────────────────────────────────────────────────────
     st.markdown(f"#### 🎯 Fours & Sixes — Top {top_n}")
